@@ -3,10 +3,10 @@
  "nome": "Estatuto da Criança e do Adolescente",
  "numero": "Lei nº 8.069/1990",
  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
- "versao": "2026-09-29",
- "hash": "1639fd85aeec17df9ec99c4659c61b98fa00683cd0aba6062c5721d5b7a34459",
- "etag": "\"81d05-65c2367921504\"",
- "last_modified": "Wed, 23 Sep 2026 09:49:51 GMT",
+ "versao": "2026-11-28",
+ "hash": "a7353e7ea9304ee71b640ae8ce7a057c153572e4ee27c6304723b0673b788283",
+ "etag": "\"82213-6613f012f77a3\"",
+ "last_modified": "Fri, 27 Nov 2026 09:51:30 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "LEI Nº 8.069, DE 13 DE JULHO DE 1990.",
@@ -20,7 +20,7 @@
   "Título I",
   "Das Disposições Preliminares"
  ],
- "ultimo_download_completo": "2026-11-10T12:09:53-03:00",
+ "ultimo_download_completo": "2026-11-28T11:53:19-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1º Esta Lei dispõe sobre a proteção integral à criança e ao adolescente.",
@@ -348,8 +348,8 @@
    "ordem": 64
   },
   "54": {
-   "texto": "Art. 54. É dever do Estado assegurar à criança e ao adolescente:\nI - ensino fundamental, obrigatório e gratuito, inclusive para os que a ele não tiveram acesso na idade própria;\nII - progressiva extensão da obrigatoriedade e gratuidade ao ensino médio;\nIII - atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino;\nIV – atendimento em creche e pré-escola às crianças de zero a cinco anos de idade; (Redação dada pela Lei nº 13.306, de 2016)\nV - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a capacidade de cada um;\nVI - oferta de ensino noturno regular, adequado às condições do adolescente trabalhador;\nVII - atendimento no ensino fundamental, através de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde.\n§ 1º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.\n§ 2º O não oferecimento do ensino obrigatório pelo poder público ou sua oferta irregular importa responsabilidade da autoridade competente.\n§ 3º Compete ao poder público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsável, pela freqüência à escola.",
-   "hash": "2484a5de4deffa6cbaa23d2ea7782820dbc361b31871449596a51eff58804b03",
+   "texto": "Art. 54. É dever do Estado assegurar à criança e ao adolescente:\nI – educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, assegurada sua oferta gratuita a todos que a ela não tiveram acesso na idade própria; (Redação dada pela Lei nº 15.555, de 2026)\nII – (revogado); (Redação dada pela Lei nº 15.555, de 2026)\nIII - atendimento educacional especializado aos portadores de deficiência, preferencialmente na rede regular de ensino;\nIV – atendimento em creche e pré-escola às crianças de zero a cinco anos de idade; (Redação dada pela Lei nº 13.306, de 2016)\nV - acesso aos níveis mais elevados do ensino, da pesquisa e da criação artística, segundo a capacidade de cada um;\nVI - oferta de ensino noturno regular, adequado às condições do adolescente trabalhador;\nVII – atendimento ao educando, em todas as etapas da educação básica, por meio de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde. (Redação dada pela Lei nº 15.555, de 2026)\n§ 1º O acesso ao ensino obrigatório e gratuito é direito público subjetivo.\n§ 2º O não oferecimento do ensino obrigatório pelo poder público ou sua oferta irregular importa responsabilidade da autoridade competente.\n§ 3º Compete ao poder público recensear os educandos da educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, fazer-lhes a chamada e zelar, juntamente com os pais ou o responsável, pela frequência à escola. (Redação dada pela Lei nº 15.555, de 2026)",
+   "hash": "8e2672ae90dfa5326ee431ce75cb88873f0dc99a422af728b2a359d3f987c212",
    "ordem": 65
   },
   "55": {
@@ -358,13 +358,13 @@
    "ordem": 66
   },
   "56": {
-   "texto": "Art. 56. Os dirigentes de estabelecimentos de ensino fundamental comunicarão ao Conselho Tutelar os casos de:\nI - maus-tratos envolvendo seus alunos;\nII - reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares;\nIII - elevados níveis de repetência.\nIV – negligência, abuso ou abandono na forma prevista nos arts. 4º e 5º desta Lei. (Incluído pela Lei nº 15.240, de 2025)",
-   "hash": "ed448cea9527b14c1ca72937d97126e630ea09dcbb5ebf68ef20fc0d9513a462",
+   "texto": "Art. 56. Os dirigentes de estabelecimentos de educação básica comunicarão ao Conselho Tutelar os casos de: (Redação dada pela Lei nº 15.555, de 2026)\nI - maus-tratos envolvendo seus alunos;\nII - reiteração de faltas injustificadas e de evasão escolar, esgotados os recursos escolares;\nIII - elevados níveis de repetência.\nIV – negligência, abuso ou abandono na forma prevista nos arts. 4º e 5º desta Lei. (Incluído pela Lei nº 15.240, de 2025)",
+   "hash": "0ca31d56fd2cbd1792ec1dcda84b1463c62540777d6302ce5715a20aaf8828ff",
    "ordem": 67
   },
   "57": {
-   "texto": "Art. 57. O poder público estimulará pesquisas, experiências e novas propostas relativas a calendário, seriação, currículo, metodologia, didática e avaliação, com vistas à inserção de crianças e adolescentes excluídos do ensino fundamental obrigatório.",
-   "hash": "f641478729c119c1785a6f174fcdd37d7e9dbd459f60aa89e5643527ac2df19f",
+   "texto": "Art. 57. O poder público estimulará pesquisas, experiências e novas propostas relativas a calendário, seriação, currículo, metodologia, didática e avaliação, com vistas à inserção de crianças e adolescentes excluídos da educação básica obrigatória. (Redação dada pela Lei nº 15.555, de 2026)",
+   "hash": "94bb72e4bbc6e7fc85b0f0365079e18060a1d8dadaed3d62a637d863dc362d07",
    "ordem": 68
   },
   "58": {
