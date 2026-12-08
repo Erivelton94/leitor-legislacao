@@ -315,18 +315,36 @@ async function importarEntradaDono() {
     const feitos = new Set(lerLS("entrada-feitos", []));
     const jaTem = new Set(lerLS("cadernos-locais", []).map(c => c.id));
     let n = 0;
+    const caminhos = lerLS("entrada-caminhos", {});                 // a pasta em que cada caderno foi posto por último
+    let mudou = false;
     for (const e of indice.cadernos || []) {
-      if (feitos.has(e.id) || jaTem.has(e.id)) { feitos.add(e.id); continue; }
+      const alvo = JSON.stringify(e.caminho || []);
+      if (feitos.has(e.id) || jaTem.has(e.id)) {
+        feitos.add(e.id);
+        // o índice mudou a pasta do caderno: muda de lugar uma vez (depois disso, se você mover, ele fica onde você pôs)
+        if (caminhos[e.id] !== alvo && estado.cadernos[e.id]) {
+          try { const pasta = (e.caminho || []).length ? await pastaPorCaminhoQ("questoes", e.caminho) : null; await moverParaPasta("questoes", e.id, pasta); mudou = true; } catch {}
+        }
+        caminhos[e.id] = alvo;
+        continue;
+      }
       try {
         const cad = await (await buscarComTempo("dados/questoes/entrada/" + e.arquivo, 30000)).json();
         const pasta = Array.isArray(e.caminho) && e.caminho.length ? await pastaPorCaminhoQ("questoes", e.caminho) : null;
         await salvarCadernoME(cad.titulo, { questoes: cad.questoes, materia: cad.materia, assuntos: cad.assuntos }, pasta, { id: e.id, recarregar: false });
-        feitos.add(e.id); n++;
+        feitos.add(e.id); caminhos[e.id] = alvo; n++;
       } catch {}
     }
+    if (mudou) {                                                     // apaga as pastas automáticas que ficaram vazias
+      for (let volta = 0; volta < 3; volta++)
+        for (const p of pastasDe("questoes").filter(p => !p.apagado && !p.lixeira && String(p.id).startsWith("pasta-entrada-")))
+          if (!pastasDe("questoes", p.id).some(f => !f.apagado) && !itensDaPasta("questoes", p.id).length) { try { await apagarItem(p.id); } catch {} }
+    }
     gravarLS("entrada-feitos", [...feitos]);
+    gravarLS("entrada-caminhos", caminhos);
     entradaConferida = true;                                        // uma conferência por vez que o app abre
+    if (mudou && !n) mostrarAvisoRapido("📁 Cadernos comentados organizados na pasta nova");
     if (n) mostrarAvisoRapido(`📥 ${n} caderno(s) novo(s) de questões comentadas na Múltipla Escolha`);
-    return n;
+    return n || (mudou ? 1 : 0);
   } finally { entradaRodando = false; }
 }
