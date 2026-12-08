@@ -1,0 +1,3251 @@
+{
+ "id": "pss-const-3-remedios-633aa93e",
+ "titulo": "Constitucional 3 - Remédios Constitucionais (comentado)",
+ "materia": "Direito Constitucional",
+ "versao": "2026-12-08",
+ "assuntos": [
+  "Habeas Corpus",
+  "Mandado de Segurança",
+  "Mandado de Injunção",
+  "Habeas Data",
+  "Ação Popular",
+  "Da Ação Popular (Lei nº 4.717/1965 e CF/1988)",
+  "Questões Mescladas de Remédios Constitucionais"
+ ],
+ "observacao": "Questões comentadas (PSS Ministério da Saúde 2027).",
+ "questoes": [
+  {
+   "enunciado": [
+    "Tereza é advogada recém-empossada em cargo integrante da estrutura da Fundação Prof. Dr. Manoel Pedro Pimentel e, de acordo com a distribuição interna de atribuições do setor jurídico, será responsável por impetrar habeas corpus em favor dos detentos assistidos pela entidade. Embora possua sólida capacitação técnica, ela não detém familiaridade prática com o tema, razão pela qual procura sua colega de trabalho, Fabiana, a fim de relembrar aspectos constitucionais relevantes acerca da ação.",
+    "Com base na situação hipotética, Fabiana poderá afirmar corretamente a Tereza que o habeas corpus"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é cabível em situações em que há risco potencial de cerceamento de liberdade."
+    },
+    {
+     "letra": "B",
+     "texto": "somente é cabível quando o ato de cerceamento de liberdade for praticado pelo poder público."
+    },
+    {
+     "letra": "C",
+     "texto": "é uma ação individual e, portanto, não pode ser impetrado de forma coletiva."
+    },
+    {
+     "letra": "D",
+     "texto": "não é cabível contra a pena de multa."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser impetrado por qualquer pessoa, desde que representada por advogado."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Não cabe HC contra **pena de multa** (Súmula 693 do STF): a multa não ameaça a liberdade de locomoção.",
+    "**A)** [ERRADA] O HC **preventivo** cabe justamente quando alguém **se achar ameaçado** de sofrer violência ou coação na liberdade (art. 5º, LXVIII).",
+    "**B)** [ERRADA] Cabe também contra ato de **particular** (ex.: internação forçada em clínica).",
+    "**C)** [ERRADA] O STF admite **HC coletivo** (HC 143.641, gestantes e mães presas).",
+    "**E)** [ERRADA] O HC pode ser impetrado por qualquer pessoa **sem advogado**."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Adv (FUNAP)",
+   "orgao": "FUNAP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Corpus",
+   "tipo": "ME",
+   "id": "q-d9a7e5aff74e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 1
+  },
+  {
+   "enunciado": [
+    "Em relação a punições disciplinares militares, a exemplo das penas de exclusão de militar ou perda de patente, ocorridas de forma legal, a Constituição Federal brasileira de 1988 impede expressamente a utilização do seguinte remédio constitucional:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mandado de injunção."
+    },
+    {
+     "letra": "B",
+     "texto": "habeas data."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas corpus."
+    },
+    {
+     "letra": "E",
+     "texto": "ação civil pública."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "> CF, art. 142, § 2º Não caberá **habeas corpus** em relação a **punições disciplinares militares**.",
+    "**D)** [CORRETA] Habeas corpus.",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] A vedação expressa é só do HC. Mesmo assim, o STF admite HC para examinar a **legalidade** da punição (competência, hipótese, pena), sem entrar no mérito."
+   ],
+   "banca": "VUNESP",
+   "cargo": "CFO - EsFCEx/Administração",
+   "orgao": "QC (EsFCEx)",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Corpus",
+   "tipo": "ME",
+   "id": "q-d9c42748f3fe",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "142",
+    "ate": "142"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "142"
+    }
+   ],
+   "ordem": 2
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988, o mandado de segurança coletivo"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser impetrado por qualquer partido político e por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos cinco anos, em defesa dos interesses de seus membros ou associados."
+    },
+    {
+     "letra": "B",
+     "texto": "será concedido para proteger direito líquido e certo, ainda que esse direito seja amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "C",
+     "texto": "será concedido para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for, exclusivamente, autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "pode ser impetrado por qualquer pessoa sempre que houver violação de direito líquido e certo de uma coletividade, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "E",
+     "texto": "pode ser impetrado por partido político com representação no Congresso Nacional, bem como por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "> CF, art. 5º, LXX - o mandado de segurança coletivo pode ser impetrado por: a) **partido político com representação no Congresso Nacional**; b) **organização sindical, entidade de classe ou associação** legalmente constituída e em funcionamento **há pelo menos um ano**, em defesa dos interesses de seus **membros ou associados**.",
+    "**E)** [CORRETA] Literal do inciso LXX.",
+    "**A)** [ERRADA] Não é ~~qualquer partido~~ nem ~~cinco anos~~.",
+    "**B)** [ERRADA] O MS é **residual**: só cabe se o direito ~~for~~ **não for** amparado por HC ou HD.",
+    "**C)** [ERRADA] Cabe também contra **agente de pessoa jurídica no exercício de atribuições do Poder Público**, e não ~~exclusivamente~~ autoridade pública.",
+    "**D)** [ERRADA] ~~Qualquer pessoa~~ não pode impetrar MS coletivo.",
+    "Atenção: o requisito de **1 ano** de funcionamento vale só para a **associação** (o STF entende que não se aplica a sindicatos e entidades de classe)."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana SPT (ARTESP)",
+   "orgao": "ARTESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-8d169d5b9e24",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 3
+  },
+  {
+   "enunciado": [
+    "Atenção: A questão deve ser respondida com base na Constituição Federal de 1988. Suponha que Violeta tenha impetrado mandado de segurança, perante o órgão competente, contra ato de Ministro de Estado, e que a decisão tenha sido denegatória.",
+    "Considerando apenas as informações fornecidas, nessa situação, Violeta"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá interpor qualquer recurso, uma vez que, nesses casos, o mandado de segurança é processado e julgado, originariamente, pelo Supremo Tribunal Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá interpor recurso ordinário para o Superior Tribunal de Justiça."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá interpor recurso ordinário para o Supremo Tribunal Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "somente poderá interpor recurso extraordinário, a ser julgado pelo Supremo Tribunal Federal, desde que comprove violação a dispositivo da Constituição Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "somente poderá interpor recurso especial para o Superior Tribunal de Justiça, desde que comprove violação a tratado ou lei federal."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "MS contra **Ministro de Estado** é julgado originariamente pelo **STJ** (art. 105, I, \"b\"). Se o STJ **denegar** a ordem em única instância, cabe **recurso ordinário** ao **STF** (art. 102, II, \"a\").",
+    "**C)** [CORRETA] Recurso ordinário para o STF.",
+    "**A)** [ERRADA] O MS contra Ministro de Estado não é do ~~STF~~.",
+    "**B)** [ERRADA] Não é recurso ordinário ~~para o STJ~~: o próprio STJ julgou.",
+    "**D)** e **E)** [ERRADAS] Não é caso de ~~recurso extraordinário~~ ou ~~especial~~."
+   ],
+   "banca": "FCC",
+   "cargo": "Of Jus (TJ CE)",
+   "orgao": "TJ CE",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-2208b7d112cf",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "102",
+    "ate": "102"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "102"
+    }
+   ],
+   "ordem": 4
+  },
+  {
+   "enunciado": [
+    "O Partido Político \"XY\", com representação no Congresso Nacional, pretende impetrar remédio constitucional para proteger direito líquido certo de seus filiados,",
+    "pertinentes às suas finalidades partidárias, em face de agente de pessoa jurídica no exercício de atribuições do Poder Público, que é o responsável pela ilegalidade.",
+    "Com base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, o Partido Político \"XY\""
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá impetrar somente mandado de segurança individual, desde que esse direito não seja amparado por mandado de injunção, habeas-corpus ou habeas- data."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá impetrar mandado de segurança coletivo, desde que esse direito não seja amparado por habeas-corpus ou habeas-data."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá impetrar mandado de segurança, seja individual ou coletivo, em razão de não ser, o responsável pela ilegalidade, autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá impetrar mandado de segurança coletivo, ainda que esse direito seja amparado por mandado de injunção, habeas-corpus ou habeas-data."
+    },
+    {
+     "letra": "E",
+     "texto": "não poderá impetrar mandado de segurança, seja individual ou coletivo, em razão da sua falta de legitimidade ativa."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Partido com representação no Congresso pode impetrar MS coletivo, contra autoridade **ou agente de pessoa jurídica** no exercício de função pública, para direito líquido e certo não amparado por HC ou HD.",
+    "**A)** [ERRADA] Não precisa ser ~~somente individual~~, e o MS não é afastado pelo ~~mandado de injunção~~.",
+    "**C)** [ERRADA] Cabe contra **agente de pessoa jurídica** no exercício de atribuições públicas.",
+    "**D)** [ERRADA] Se for amparado por HC ou HD, ~~cabe~~ **não cabe** MS.",
+    "**E)** [ERRADA] O partido **tem** legitimidade."
+   ],
+   "banca": "FCC",
+   "cargo": "ALegis (ALMS) - Jurídico",
+   "orgao": "ALMS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-95aaf1bbc4f8",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 5
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988, determinada associação, legalmente constituída e em funcionamento há dois anos, em defesa dos interesses dos seus associados, para proteger direito líquido e certo no caso de abuso de poder praticado por agente de pessoa jurídica no exercício de atribuições do Poder Público,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá propor ação popular, uma vez que o tempo de constituição que possui não a permite impetrar mandado de segurança coletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "não possui legitimidade para impetrar mandado de segurança coletivo."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá impetrar mandado de segurança coletivo, pois este é cabível exclusivamente no caso de abuso de poder praticado por autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá impetrar mandado de segurança coletivo, desde que o direito que visa assegurar não seja amparado por habeas corpus ou habeas data."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá impetrar mandado de segurança coletivo ou propor ação popular, se o ato atacado também tiver lesionado a moralidade administrativa."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Associação com mais de 1 ano pode impetrar MS coletivo para direito líquido e certo não amparado por HC ou HD.",
+    "**A)** e **B)** [ERRADAS] Dois anos ~~não impedem~~: o mínimo é **um** ano.",
+    "**C)** [ERRADA] Cabe também contra ~~exclusivamente autoridade pública~~ agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+    "**E)** [ERRADA] A associação ~~não pode propor ação popular~~: só o **cidadão** (Súmula 365 do STF)."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Leg (CM Pres Prudente)",
+   "orgao": "CM Pres Prudente",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-cbd0ffe28b8a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 6
+  },
+  {
+   "enunciado": [
+    "Em mandado de segurança julgado procedente em primeira instância para garantir a servidor público estadual aposentado a isenção de imposto de renda por doença grave, em conformidade com o previsto na legislação federal aplicável, houve recurso da Fazenda Pública. Distribuído o recurso no Tribunal de Justiça, o servidor vem a falecer. Nesse caso,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "proceder-se-á à habilitação de herdeiros."
+    },
+    {
+     "letra": "B",
+     "texto": "deverá ser declarada perda de objeto do recurso interposto pela Fazenda Estadual, em decorrência de fato superveniente, que poderá ser conhecido de ofício ou a requerimento da parte."
+    },
+    {
+     "letra": "C",
+     "texto": "em decorrência do falecimento, houve perda superveniente do interesse de agir. Por se tratar de ação de caráter mandamental, de natureza personalíssima, não é possível a sucessão de partes no mandado de segurança, devendo a ação ser extinta sem julgamento de mérito, com fundamento no art. 485, IX, do Código de Processo Civil."
+    },
+    {
+     "letra": "D",
+     "texto": "deverá ser decretada a suspensão do processo, por decisão judicial (Código de Processo Civil, art. 313, [), intimando-se o espólio para habilitação no prazo designado, nos termos do $ 2º, do art. 313 do Código de Processo Civil."
+    },
+    {
+     "letra": "E",
+     "texto": "em decorrência da natureza constitucional do mandado de segurança, deverá ser intimado o representante do Ministério Público, para a tomada das medidas cabíveis."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "O STF e o STJ entendem que o mandado de segurança tem natureza **personalíssima**: falecendo o impetrante, **não cabe habilitação de herdeiros**. O processo é extinto sem resolução do mérito, e os herdeiros podem buscar seus direitos nas vias ordinárias.",
+    "**C)** [CORRETA] Perda superveniente do interesse, extinção sem mérito (CPC, art. 485, IX).",
+    "**A)** e **D)** [ERRADAS] ~~Habilitação de herdeiros~~ e ~~suspensão para habilitação~~ não cabem no MS.",
+    "**B)** [ERRADA] Não é caso de ~~perda de objeto só do recurso~~: a ação toda é extinta.",
+    "**E)** [ERRADA] Intimar o ~~MP para medidas~~ não resolve a questão."
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (ALERR)",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-234cd8f27b1e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 7
+  },
+  {
+   "enunciado": [
+    "Maria e José pretendem impetrar, em conjunto, mandado de segurança coletivo em razão de abuso de poder praticado por agente de pessoa jurídica no exercício de atribuições do Poder Público, visando proteger direito líquido e certo de ambos e, com ele, também defender os interesses de determinada categoria, atingidos pela mesma violação. De acordo com a Constituição Federal de 1988, com base apenas nas informações fornecidas, Maria e José"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não possuem legitimidade para a impetração da medida por eles pretendida."
+    },
+    {
+     "letra": "B",
+     "texto": "têm legitimidade para a impetração da medida por eles pretendida, desde que o direito violado não seja amparado por habeas-data ou mandado de injunção."
+    },
+    {
+     "letra": "C",
+     "texto": "não podem impetrar a medida por eles pretendida, uma vez que somente os partidos políticos com representação no Congresso Nacional possuem legitimidade para ingressar com mandado de segurança coletivo."
+    },
+    {
+     "letra": "D",
+     "texto": "têm legitimidade para a impetração da medida por eles pretendida, desde que o direito violado não seja amparado por habeas-corpus ou habeas-data."
+    },
+    {
+     "letra": "E",
+     "texto": "não podem impetrar a medida por eles pretendida, uma vez que o mandado de segurança, individual ou coletivo, somente pode ser impetrado quando o responsável pelo abuso de poder for autoridade pública."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Pessoas físicas ~~não têm~~ legitimidade para MS **coletivo**. O rol do inciso LXX é taxativo: partido político com representação no Congresso, sindicato, entidade de classe e associação.",
+    "**B)** e **D)** [ERRADAS] Os requisitos de cabimento não suprem a falta de legitimidade.",
+    "**C)** [ERRADA] Não são ~~somente os partidos~~.",
+    "**E)** [ERRADA] Cabe também contra agente de pessoa jurídica no exercício de atribuições públicas.",
+    "Maria e José podem, cada um, impetrar **MS individual** para o próprio direito."
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (UNICAMP)",
+   "orgao": "UNICAMP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-ebb209bf2fcc",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 8
+  },
+  {
+   "enunciado": [
+    "O mandado de segurança"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "será concedido sempre que a falta de norma regulamentadora torne inviável o exercicio dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+    },
+    {
+     "letra": "B",
+     "texto": "será sempre gratuito, assim como as ações de habeas-corpus e habeas-data, e, na forma da lei, os atos necessários ao exercício da cidadania."
+    },
+    {
+     "letra": "C",
+     "texto": "coletivo pode ser Impetrado por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos cinco anos, em delesa dos interesses de seus membros ou associados."
+    },
+    {
+     "letra": "D",
+     "texto": "coletivo pode ser impetrado por partido político, com ou sem representação no Congresso Nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "será concedido para proteger direito líquido e certo, não amparado por habeas-corpus ou habeas-data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercicio de atribuições do Poder Público."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Literal do art. 5º, LXIX.",
+    "**A)** [ERRADA] Falta de norma regulamentadora é caso de ~~mandado de segurança~~ **mandado de injunção** (inciso LXXI).",
+    "**B)** [ERRADA] Gratuitos por força da CF são o **HC** e o **HD** (inciso LXXVII), não o ~~MS~~.",
+    "**C)** [ERRADA] O prazo da associação é ~~cinco anos~~ **um ano**.",
+    "**D)** [ERRADA] O partido precisa ter ~~\"com ou sem\"~~ **representação no Congresso Nacional**."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT15 - Administrativa/Sem Especialidade",
+   "orgao": "TRT 15",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-d6176927235c",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 9
+  },
+  {
+   "enunciado": [
+    "Suponha-se que um cidadão tenha sido demitido sumariamente de seu emprego público sem justa causa e sem direito à ampla defesa e ao contraditório. Qual seria a medida judicial adequada para contestar essa demissão e buscar a proteção de seus direitos?"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Habeas corpus."
+    },
+    {
+     "letra": "B",
+     "texto": "Ação popular."
+    },
+    {
+     "letra": "C",
+     "texto": "Habeas data."
+    },
+    {
+     "letra": "D",
+     "texto": "Ação civil pública."
+    },
+    {
+     "letra": "E",
+     "texto": "Mandado de segurança."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Ato ilegal de autoridade, com direito líquido e certo violado (demissão sem contraditório e ampla defesa) e não protegido por HC ou HD: **mandado de segurança**.",
+    "**A)** [ERRADA] ~~Habeas corpus~~ protege a liberdade de locomoção.",
+    "**B)** [ERRADA] ~~Ação popular~~ é para ato lesivo ao patrimônio público e à moralidade.",
+    "**C)** [ERRADA] ~~Habeas data~~ é para informações pessoais.",
+    "**D)** [ERRADA] ~~Ação civil pública~~ protege interesses difusos e coletivos."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Proc (FHGV)",
+   "orgao": "FHGV",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-f0e4e9a91776",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 10
+  },
+  {
+   "enunciado": [
+    "Penélope e Jade desejam impetrar, juntas, mandado de segurança coletivo para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data, em face de determinado agente de pessoa jurídica no exercício de atribuições do Poder Público, que é o responsável por abuso de poder que desejam combater. De acordo com a Constituição Federal, considerando apenas as informações fornecidas, com relação ao mandado de segurança coletivo, Penélope e Jade"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderão impetrá-lo, desde que comprovem a condição de cidadãs brasileiras."
+    },
+    {
+     "letra": "B",
+     "texto": "não poderão impetrá-lo, por faltar-lhes legitimidade."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderão impetrá-lo, em conjunto ou individualmente, pois não se trata de abuso de poder cometido por autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "poderão impetrá-lo, em conjunto, pois estão preenchidos, no caso, todos os requisitos para tanto."
+    },
+    {
+     "letra": "E",
+     "texto": "poderão impetrá-lo, em conjunto, apenas se estiverem representadas por associação legalmente constituída e em funcionamento há pelo menos seis meses."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Pessoas físicas ~~não podem~~ impetrar MS coletivo: falta legitimidade (inciso LXX).",
+    "**A)** [ERRADA] Ser ~~cidadã~~ não dá legitimidade para o MS coletivo (dá para a ação popular).",
+    "**C)** [ERRADA] Cabe MS contra agente de pessoa jurídica no exercício de função pública; e individualmente elas podem impetrar MS individual.",
+    "**D)** [ERRADA] Não estão preenchidos os requisitos.",
+    "**E)** [ERRADA] O prazo é de **um ano**, e quem impetra é a associação em nome próprio (substituição processual)."
+   ],
+   "banca": "FCC",
+   "cargo": "AFTri (J Guararapes)",
+   "orgao": "Pref J Guararapes",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-708f280b33e5",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 11
+  },
+  {
+   "enunciado": [
+    "Conforme o disposto expressamente na Constituição Federal, o mandado de segurança coletivo pode ser impetrado, entre outros, por"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "qualquer partido político e pelo Conselho Federal da Ordem dos Advogados do Brasil, em defesa do interesse público e da sociedade."
+    },
+    {
+     "letra": "B",
+     "texto": "organização sindical legalmente constituída e em funcionamento há pelo menos dois anos, em defesa dos interesses de seus membros, e pela Ordem dos Advogados do Brasil, em defesa da sociedade."
+    },
+    {
+     "letra": "C",
+     "texto": "entidade de classe legalmente constituída há pelo menos um ano, em defesa da sociedade, e pelo Ministério Público, em defesa do interesse público."
+    },
+    {
+     "letra": "D",
+     "texto": "partido político com representação no Congresso Nacional e por associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros."
+    },
+    {
+     "letra": "E",
+     "texto": "partido político com representação no Congresso Nacional e por associação legalmente constituída há pelo menos dois anos, em defesa do interesse público."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Partido com representação no Congresso e associação com pelo menos um ano, em defesa de seus membros (inciso LXX).",
+    "**A)** e **B)** [ERRADAS] A ~~OAB~~ não está no rol do inciso LXX, e não é ~~qualquer partido~~.",
+    "**B)** [ERRADA] Também erra o prazo de ~~dois anos~~.",
+    "**C)** [ERRADA] O ~~Ministério Público~~ não está no rol, e a defesa é dos membros, não ~~da sociedade~~.",
+    "**E)** [ERRADA] Prazo de ~~dois anos~~ e ~~interesse público~~ errados."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Esc (TJ SP)",
+   "orgao": "TJ SP",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-61df80dacfb8",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 12
+  },
+  {
+   "enunciado": [
+    "A respeito da garantia constitucional do mandado de segurança, é correto afirmar que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pode ser repressivo, preventivo, individual ou coletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "não se sujeita a prazo de prescrição ou de decadência."
+    },
+    {
+     "letra": "C",
+     "texto": "pode ser impetrado, independentemente do pagamento de taxas."
+    },
+    {
+     "letra": "D",
+     "texto": "não pode ser impetrado por pessoas jurídicas de direito público."
+    },
+    {
+     "letra": "E",
+     "texto": "admite ampla produção probatória, quando a medida for necessária para assegurar um direito fundamental."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] O MS pode ser **repressivo** (contra ato já praticado) ou **preventivo** (diante de ameaça), **individual** ou **coletivo**.",
+    "**B)** [ERRADA] Há prazo **decadencial de 120 dias** (Lei 12.016/2009, art. 23).",
+    "**C)** [ERRADA] A gratuidade constitucional é do HC e do HD, ~~não do MS~~.",
+    "**D)** [ERRADA] Pessoas jurídicas de direito público **podem** impetrar MS (ex.: município contra ato de outro ente).",
+    "**E)** [ERRADA] O MS exige **prova pré-constituída** (direito líquido e certo) e ~~não admite~~ dilação probatória."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Aux (Pref Aparecida (SP)) - Serviços Jurídicos",
+   "orgao": "Pref Aparecida (SP)",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-8ca978809744",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 13
+  },
+  {
+   "enunciado": [
+    "Determinada associação da sociedade civil que defende os produtores locais pretende ingressar com Mandado de Segurança coletivo contra ato coator de autoridade pública de saúde municipal.",
+    "Nos termos da Constituição Federal, é correto afirmar que a ação deve ser impetrada:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Na justiça federal, haja vista o exercício de atividade delegada federal, bastando, como requisito formal, que esteja legalmente constituída."
+    },
+    {
+     "letra": "B",
+     "texto": "Na justiça federal, haja vista o exercício de atividade delegada federal, e deve demonstrar que está em funcionamento há, no mínimo, seis meses."
+    },
+    {
+     "letra": "C",
+     "texto": "Na justiça estadual, bastando, como requisito formal, que esteja legalmente constituída."
+    },
+    {
+     "letra": "D",
+     "texto": "Na justiça estadual, e deve demonstrar que está em funcionamento há pelo menos um ano, e que a ação será para defender os interesses dos munícipes em geral."
+    },
+    {
+     "letra": "E",
+     "texto": "Na justiça estadual, e deve demonstrar que está em funcionamento há pelo menos um ano, e que a ação será para defesa dos interesses de seus membros ou associados."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Ato de autoridade municipal: **justiça estadual**. A associação precisa estar em funcionamento há pelo menos **um ano** e agir em defesa de seus **membros ou associados**.",
+    "**A)** e **B)** [ERRADAS] Saúde municipal não é ~~atividade delegada federal~~.",
+    "**C)** [ERRADA] Falta o requisito de **um ano** de funcionamento.",
+    "**D)** [ERRADA] A defesa é dos **associados**, não dos ~~munícipes em geral~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Adv (CUUN)",
+   "orgao": "CUUN",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Segurança",
+   "tipo": "ME",
+   "id": "q-726e3d2b118b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 14
+  },
+  {
+   "enunciado": [
+    "A empresa X pretende implementar um projeto de recuperação de áreas degradadas utilizando uma técnica inovadora de sequestro de carbono. No entanto, a fruição de incentivos fiscais especificamente previstos no texto constitucional (hipótese fictícia) depende de regulamentação que defina os critérios de \"adicionalidade ambiental\" e os parâmetros de mensuração do benefício. Diante da inércia do Congresso Nacional, que já perdura por cinco anos após a promulgação da norma constitucional de eficácia limitada, a empresa impetrou Mandado de Injunção perante o tribunal competente. Neste cenário,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "caso o Poder Judiciário reconheça a mora legislativa, a decisão deverá, obrigatoriamente e de imediato, estabelecer as condições em que a empresa poderá exercer o seu direito, não sendo permitido ao magistrado apenas assinar prazo para que o órgão omisso elabore a norma, sob pena de violação ao princípio da inafastabilidade da jurisdição."
+    },
+    {
+     "letra": "B",
+     "texto": "o Mandado de Injunção não é a via adequada para o caso descrito."
+    },
+    {
+     "letra": "C",
+     "texto": "reconhecida a mora legislativa, deferir-se-á a injunção para determinar prazo razoável para que o impetrado promova a edição da norma regulamentadora e, somente após o transcurso do prazo sem a edição da norma, é que passará a produzir efeitos a decisão que estabelece as condições de exercício do direito."
+    },
+    {
+     "letra": "D",
+     "texto": "a empresa impetrante não possui legitimidade para o Mandado de Injunção, uma vez que o direito ao meio ambiente e aos incentivos a ele correlatos possui natureza difusa, exigindo obrigatoriamente a substituição processual por entidades de classe ou pelo Ministério Público."
+    },
+    {
+     "letra": "E",
+     "texto": "decisão judicial proferida no Mandado de Injunção será prejudicada em caso de norma regulamentadora superveniente, a qual gerará efeitos ex tunc (retroativos)."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "Pela **Lei 13.300/2016** (Lei do Mandado de Injunção), reconhecida a mora, o juiz **primeiro dá prazo razoável** para editar a norma. Só se o prazo passar em branco a decisão estabelece as condições de exercício do direito (art. 8º). O prazo é dispensado se o impetrado já descumpriu prazo anterior.",
+    "**C)** [CORRETA] É o procedimento do art. 8º da Lei 13.300/2016.",
+    "**A)** [ERRADA] O juiz ~~não está proibido de apenas assinar prazo~~: pela lei, o prazo para editar a norma vem **primeiro**.",
+    "**B)** [ERRADA] O MI é **a via adequada**: falta de norma que torna inviável um direito constitucional.",
+    "**D)** [ERRADA] A empresa titular do direito ~~não tem legitimidade~~ errado: tem (MI individual).",
+    "**E)** [ERRADA] A norma superveniente produz efeitos ~~ex tunc~~ **ex nunc** (só para frente), salvo se for mais favorável (art. 11 da lei)."
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (ALERR)",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-83084350461e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 15
+  },
+  {
+   "enunciado": [
+    "O remédio constitucional adequado para ser utilizado quando a falta de norma regulamentadora torna inviável o exercício de direitos e liberdades constitucionais, nos termos das Constituição Federal, é o(a)"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "habeas corpus."
+    },
+    {
+     "letra": "B",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de injunção."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas data."
+    },
+    {
+     "letra": "E",
+     "texto": "ação popular."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Mandado de injunção (art. 5º, LXXI).",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Cada remédio tem sua finalidade: HC (locomoção), MS (direito líquido e certo), HD (informações pessoais), ação popular (patrimônio público e moralidade)."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ana Trans (DETRAN RN) - Administração de Banco de Dados",
+   "orgao": "DETRAN RN",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-af5d1d16e86a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 16
+  },
+  {
+   "enunciado": [
+    "Suponha que o sindicato de determinada categoria de servidores públicos de Mato Grosso tenha impetrado mandado de injunção, perante o Tribunal de Justiça estadual, contra suposta omissão do Governador do Estado, dado que, quando da regulamentação por lei da remuneração dos servidores em questão, teria sido concedido aumento a apenas uma das classes da categoria, e não a todas. O sindicato requereu, assim, que fosse concedida a ordem, para o fim de determinar que o aumento concedido a uma fosse estendido às demais classes da categoria.",
+    "Considerados esses elementos à luz da Constituição Federal, da Constituição estadual e da jurisprudência do Supremo Tribunal Federal, o mandado de injunção é"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "admissível, quanto ao objeto, diante da existência de omissão inconstitucional a ser suprida, ademais de ser o Tribunal de Justiça competente para seu julgamento, devendo, no mérito, ser julgado procedente e concedida a ordem requerida."
+    },
+    {
+     "letra": "B",
+     "texto": "inadmissível, quanto ao objeto, diante da inexistência de omissão inconstitucional a ser suprida, ademais de o Tribunal de Justiça não possuir competência para julgamento de mandado de injunção; no mérito, não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
+    },
+    {
+     "letra": "C",
+     "texto": "inadmissível, a despeito da existência de omissão inconstitucional a ser suprida, uma vez que a hipótese seria a de cabimento de ação direta de inconstitucionalidade por omissão; nesta, deveria ser declarada a inconstitucionalidade, com ciência ao Governador do Estado para adoção das providências necessárias, considerando que o aumento da remuneração de servidores é matéria legislativa de iniciativa privativa do chefe do Executivo."
+    },
+    {
+     "letra": "D",
+     "texto": "inadmissível, quanto ao objeto, diante da inexistência de omissão inconstitucional a ser suprida, em que pese o Tribunal de Justiça possuir competência para julgar, originariamente, mandado de injunção; no mérito, não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
+    },
+    {
+     "letra": "E",
+     "texto": "admissível, quanto ao objeto, diante da existência de omissão inconstitucional a ser suprida, ademais de ser o Tribunal de Justiça competente para seu julgamento, embora, no mérito, deva ser julgado improcedente, denegando-se a ordem requerida."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "O pedido é estender o aumento a todas as classes com base na **isonomia**. Não há omissão: a lei existe. O que se quer é **aumentar vencimentos pelo Judiciário**, o que a **Súmula Vinculante 37** proíbe.",
+    "**D)** [CORRETA] Inadmissível pelo objeto (não há omissão); o TJ tem competência para MI contra omissão estadual (constituição estadual); e no mérito não cabe aumentar vencimentos por isonomia.",
+    "**A)** e **E)** [ERRADAS] ~~Existência de omissão~~ não há.",
+    "**B)** [ERRADA] O TJ ~~não possui competência~~ errado: possui.",
+    "**C)** [ERRADA] Também ~~não cabe ADO~~: não há omissão.",
+    "> Súmula Vinculante 37: Não cabe ao Poder Judiciário, que não tem função legislativa, aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (PGE MT) - 1X",
+   "orgao": "PGE MT",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-bf982b24bf89",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 17
+  },
+  {
+   "enunciado": [
+    "Atenção: Para responder à questão, considere a Constituição Federal de 1988.",
+    "Conceder-se-á mandado de injunção"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais ou para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, competindo sempre ao Supremo Tribunal Federal processá-lo e julgá-lo originariamente."
+    },
+    {
+     "letra": "B",
+     "texto": "sempre que a falta de norma regulamentadora torne inviável o exercícios dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania, competindo ao Supremo Tribunal Federal processá-lo e julgá-lo, originariamente, dentre outras hipóteses, quando a elaboração da norma regulamentadora for atribuição da Câmara dos Deputados."
+    },
+    {
+     "letra": "C",
+     "texto": "sempre que a falta de norma regulamentadora torne inviável o exercícios dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania, competindo ao Superior Tribunal de Justiça processá-la e julgá-lo, originariamente, dentre outras hipóteses, quando a elaboração da norma regulamentadora for atribuição do Senado Federal."
+    },
+    {
+     "letra": "D",
+     "texto": "para ser declarada a Inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, sendo dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando e órgão administrativo, para fazê-lo em até vinte dias, competindo sempre ao Supremo Tribunal Federal processá-lo e julgá-lo originariamente."
+    },
+    {
+     "letra": "E",
+     "texto": "para ser declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, sendo dada ciência ao Poder competente para a adoção das providências necessárias, competindo ao Superior Tribunal de Justiça processá-lo e julgá-lo, originariamente, dentre outras hipóteses, quando a elaboração da norma regulamentadora for atribuição do Congresso Nacional."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Conceito do MI (art. 5º, LXXI) e competência originária do STF quando a norma for atribuição da **Câmara dos Deputados** (art. 102, I, \"q\").",
+    "**A)** [ERRADA] Conhecer informações da própria pessoa é ~~MI~~ **habeas data**, e a competência ~~não é sempre do STF~~.",
+    "**C)** [ERRADA] Norma do Senado, da Câmara, do Congresso ou do Presidente: o MI é do ~~STJ~~ **STF**.",
+    "**D)** e **E)** [ERRADAS] Declarar inconstitucionalidade por omissão com ciência ao Poder é a ~~ADO~~ (art. 103, § 2º), não o MI."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT20 - Judiciária/Oficial de Justiça Avaliador Federal",
+   "orgao": "TRT 20",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-31673cebd39b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "102",
+    "ate": "102"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "102"
+    }
+   ],
+   "ordem": 18
+  },
+  {
+   "enunciado": [
+    "Os chamados remédios constitucionais são instrumentos ou ferramentas jurídicas, previstos na Constituição Federal com a finalidade de impedir ou evitar ilegalidades ou abuso de poder. Segundo previsão constitucional, o remédio constitucional cabível para a falta de norma regulamentadora que torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania denomina-se:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Mandado de injunção."
+    },
+    {
+     "letra": "B",
+     "texto": "Habeas data."
+    },
+    {
+     "letra": "C",
+     "texto": "Mandado de segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "Habeas corpus."
+    },
+    {
+     "letra": "E",
+     "texto": "Ação civil pública."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Mandado de injunção.",
+    "**B)**, **C)**, **D)** e **E)** [ERRADAS] Não são o remédio para falta de norma regulamentadora."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ana Gest (CAU BA)",
+   "orgao": "CAU BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-913ff668797e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 19
+  },
+  {
+   "enunciado": [
+    "De acordo com o art. 5º da Constituição Federal, conceder- se-á mandado de injunção:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo."
+    },
+    {
+     "letra": "B",
+     "texto": "sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+    },
+    {
+     "letra": "C",
+     "texto": "para anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural."
+    },
+    {
+     "letra": "D",
+     "texto": "para proteger direito líquido e certo, não amparado por “habeas-corpus” ou “habeas-data”, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "E",
+     "texto": "para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Literal do art. 5º, LXXI.",
+    "**A)** e **E)** [ERRADAS] Descrevem o ~~habeas data~~ (inciso LXXII).",
+    "**C)** [ERRADA] Descreve a ~~ação popular~~ (inciso LXXIII).",
+    "**D)** [ERRADA] Descreve o ~~mandado de segurança~~ (inciso LXIX)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "FPM (Pref SP)",
+   "orgao": "Pref SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-c1ad7f6f28b4",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 20
+  },
+  {
+   "enunciado": [
+    "A falta de norma regulamentadora que torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania deve ser atacada por meio de"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "habeas data."
+    },
+    {
+     "letra": "B",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de injunção,"
+    },
+    {
+     "letra": "D",
+     "texto": "habeas corpus."
+    },
+    {
+     "letra": "E",
+     "texto": "ação popular."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Mandado de injunção.",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Outros remédios."
+   ],
+   "banca": "FCC",
+   "cargo": "Ass TD (DPE AM) - Assistente Técnico Administrativo",
+   "orgao": "DPE AM",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-14d4921c653e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 21
+  },
+  {
+   "enunciado": [
+    "Leia o texto a seguir.",
+    "Sem tolerância com a intolerância",
+    "STF equipara ofensas contra pessoas LGBTQIA+ a crime de injúria racial.",
+    "23 de agosto de 2023",
+    "\"[...] o Tribunal havia reconhecido a omissão do Congresso Nacional em criminalizar a discriminação por identidade de gênero e orientação sexual e determinado o enquadramento da homotransfobia no tipo penal definido na Lei do Racismo (Lei nº 7.716/1989), até que o Legislativo edite lei sobre a matéria [...]\"",
+    "(Fonte: Conjur, 23/08/2023)",
+    "Como no exemplo trazido por meio do excerto, sempre que a ausência de norma regulamentadora torne inviável o exercício de direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania, conceder-se-á"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "B",
+     "texto": "mandado de injunção."
+    },
+    {
+     "letra": "C",
+     "texto": "ação popular."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas corpus."
+    },
+    {
+     "letra": "E",
+     "texto": "habeas data."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "A criminalização da homotransfobia foi decidida pelo STF na **ADO 26** e no **MI 4.733**. Entre as opções, o instrumento é o **mandado de injunção**, que combate a falta de norma que inviabiliza direitos.",
+    "**B)** [CORRETA] Mandado de injunção.",
+    "**A)**, **C)**, **D)** e **E)** [ERRADAS] Não tratam de omissão normativa."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana (Pref SBO) - Gestão Municipal",
+   "orgao": "Pref SBO",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-ed30d5334fe4",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 22
+  },
+  {
+   "enunciado": [
+    "Reconhecendo a ausência de regulamentação do benefício previsto na Lei nº 10.835/2004 (Institui a renda básica de cidadania e dá outras providências), em 2021, o Supremo Tribunal Federal (STF) determinou ao governo federal implementar, a partir de 2022, o pagamento do programa de renda básica de cidadania para os brasileiros em situação de extrema pobreza e pobreza. O instrumento processual impetrado junto ao STF e que originou essa decisão foi o seguinte:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "habeas data."
+    },
+    {
+     "letra": "B",
+     "texto": "ação popular."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "D",
+     "texto": "mandado de injunção."
+    },
+    {
+     "letra": "E",
+     "texto": "habeas corpus."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "A renda básica de cidadania (Lei 10.835/2004) nunca foi regulamentada. O STF, no **MI 7.300**, reconheceu a omissão e determinou a implementação a partir de 2022.",
+    "**D)** [CORRETA] Mandado de injunção.",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] Não são instrumentos contra omissão regulamentadora."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Sold (PM SP) - 22 Classe",
+   "orgao": "PM SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Mandado de Injunção",
+   "tipo": "ME",
+   "id": "q-a6f1e8313ad1",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 23
+  },
+  {
+   "enunciado": [
+    "Assinale a alternativa que corresponde ao remédio constitucional adequado para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Habeas corpus."
+    },
+    {
+     "letra": "B",
+     "texto": "Mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "Habeas data."
+    },
+    {
+     "letra": "D",
+     "texto": "Ação popular."
+    },
+    {
+     "letra": "E",
+     "texto": "Mandado de injunção."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Habeas data (art. 5º, LXXII, \"a\").",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Não são o remédio para conhecer dados da própria pessoa."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ass Trans (DETRAN RN) - Administração",
+   "orgao": "DETRAN RN",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Data",
+   "tipo": "ME",
+   "id": "q-66fad0aad849",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 24
+  },
+  {
+   "enunciado": [
+    "Considere que João foi convidado a ocupar um cargo em comissão no município X, mas foi informado, pelo setor de pessoal, que não poderia tomar posse, pois constava o registro de que teve suas contas rejeitadas, enquanto ordenador de despesas, pelo Tribunal de Contas. Convicto de que não tinha qualquer relação com o caso, após uma breve investigação, constatou tratar-se de um erro do tribunal. Ele apresentou um pedido administrativo para a retificação dos dados, que permaneceu sem resposta, o que o motivou a propor uma ação judicial para resolver o problema.",
+    "De acordo com a Constituição Federal, o remédio constitucional adequado para viabilizar a retificação dos dados é"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o habeas data."
+    },
+    {
+     "letra": "B",
+     "texto": "a ação civil pública."
+    },
+    {
+     "letra": "C",
+     "texto": "o habeas corpus."
+    },
+    {
+     "letra": "D",
+     "texto": "o mandado de segurança."
+    },
+    {
+     "letra": "E",
+     "texto": "o mandado de injunção."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "João quer **retificar** um dado errado sobre sua própria pessoa em registro de entidade pública (o Tribunal de Contas). É o **habeas data**, na modalidade retificação (art. 5º, LXXII, \"b\").",
+    "**A)** [CORRETA] Habeas data.",
+    "**B)**, **C)**, **D)** e **E)** [ERRADAS] Não são o instrumento específico para retificar dados pessoais."
+   ],
+   "banca": "VUNESP",
+   "cargo": "ACE (TCE SP) - Administração",
+   "orgao": "TCE SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Data",
+   "tipo": "ME",
+   "id": "q-83d998ddfbe3",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 25
+  },
+  {
+   "enunciado": [
+    "Atenção: Para responder à questão, considere a Constituição Federal de 1988.",
+    "Para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, conceder-se-á"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mandado de segurança, sendo que compete ao Supremo Tribunal Federal processá-lo e julgá-lo, originariamente, quando interposto contra atos de Ministro de Estado."
+    },
+    {
+     "letra": "B",
+     "texto": "habeas data, sendo que compete ao Superior Tribunal de Justiça processá-lo e julgá-lo, originariamente, quando interposto contra atos do Tribunal de Contas da União."
+    },
+    {
+     "letra": "C",
+     "texto": "habeas data, sendo que compete ao Supremo Tribunal Federal processá-lo e julgá-lo, originariamente, quando interposto contra atos da Mesa da Câmara dos Deputados."
+    },
+    {
+     "letra": "D",
+     "texto": "mandado de segurança, sendo que compete ao Superior Tribunal de Justiça processá-lo e julgá-lo, originariamente, contra atos da Mesa da Câmara dos Deputados."
+    },
+    {
+     "letra": "E",
+     "texto": "habeas data, sendo que compete ao Superior Tribunal de Justiça processá-lo e julgá-lo, originariamente, quando interposto contra atos da Mesa do Senado Federal."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Habeas data. O STF julga originariamente HD contra atos do Presidente, das **Mesas da Câmara e do Senado**, do TCU, do PGR e do próprio STF (art. 102, I, \"d\").",
+    "**A)** e **D)** [ERRADAS] O remédio é o ~~mandado de segurança~~ habeas data.",
+    "**B)** [ERRADA] Contra ato do **TCU**, o HD é julgado pelo ~~STJ~~ **STF**.",
+    "**E)** [ERRADA] Contra ato da Mesa do Senado, também é o ~~STJ~~ **STF**. O STJ julga HD contra Ministro de Estado, Comandantes das Forças Armadas e o próprio STJ (art. 105, I, \"b\")."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT20 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 20",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Data",
+   "tipo": "ME",
+   "id": "q-2e03d407aaef",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "102",
+    "ate": "102"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "102"
+    }
+   ],
+   "ordem": 26
+  },
+  {
+   "enunciado": [
+    "Josafá não possuía acesso às informações sobre sua pessoa contidas no banco de dados de determinada entidade de caráter público. Josafá requereu, então, a essa entidade, que lhe fosse dado acesso àqueles dados cujo teor desconhecia, o que lhe foi expressamente negado sob o fundamento de serem sigilosas essas informações. Nesse caso, de acordo com a Constituição Federal, Josafá"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá impetrar mandado de injunção para que lhe seja assegurado o conhecimento das informações relativas à sua pessoa."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá impetrar habeas corpus, pois se trata de um direito líquido e certo obter o conhecimento das informações relativas à sua pessoa."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá ter conhecimento dessas informações, dado o caráter sigiloso que elas possuem, não podendo, portanto, solicitar judicialmente o seu acesso."
+    },
+    {
+     "letra": "D",
+     "texto": "não poderá solicitar judicialmente o acesso às informações relativas à sua pessoa, pois a entidade governamental possui autonomia nas suas decisões."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá impetrar habeas data para que lhe seja assegurado o conhecimento das informações relativas à sua pessoa."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Habeas data: houve pedido administrativo e **recusa**, requisito para o HD (Súmula 2 do STJ).",
+    "**A)** [ERRADA] ~~Mandado de injunção~~ é para falta de norma.",
+    "**B)** [ERRADA] ~~Habeas corpus~~ protege a locomoção.",
+    "**C)** e **D)** [ERRADAS] O titular tem direito de conhecer as informações **sobre si**, e o sigilo não pode ser oposto a ele."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT18 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 18",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Data",
+   "tipo": "ME",
+   "id": "q-9d177e6a4cef",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 27
+  },
+  {
+   "enunciado": [
+    "Segundo a Constituição Federal de 1988, caberá habeas data para"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "retificação de dados constantes em registros ou bancos de entidades governamentais ou de caráter público."
+    },
+    {
+     "letra": "B",
+     "texto": "inclusão de dados constantes em registros ou bancos de entidades governamentais ou de caráter público."
+    },
+    {
+     "letra": "C",
+     "texto": "concessão de liberdade à pessoa presa irregularmente, em casos que não configuram estado de flagrante."
+    },
+    {
+     "letra": "D",
+     "texto": "concessão de salvo-conduto para que pessoa possa viajar sem a autorização de seu representante legal."
+    },
+    {
+     "letra": "E",
+     "texto": "retificação e inclusão de dados constantes em registros de entidades privadas voltadas a serviços para consumidores."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "> CF, art. 5º, LXXII - conceder-se-á habeas data: a) para assegurar o **conhecimento** de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público; b) para a **retificação** de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo.",
+    "**A)** [CORRETA] Retificação de dados.",
+    "**B)** [ERRADA] A CF fala em conhecimento e retificação. A ~~inclusão~~ (anotação) está na **Lei 9.507/1997**, não na CF.",
+    "**C)** e **D)** [ERRADAS] Liberdade e salvo-conduto são ~~habeas corpus~~.",
+    "**E)** [ERRADA] Entidades ~~privadas voltadas a consumidores~~ só se tiverem caráter público (bancos de dados de proteção ao crédito são considerados de caráter público pelo CDC)."
+   ],
+   "banca": "FCC",
+   "cargo": "Ass TD (DPE AM) - Assistente Técnico Administrativo",
+   "orgao": "DPE AM",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Habeas Data",
+   "tipo": "ME",
+   "id": "q-19463cfcf606",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 28
+  },
+  {
+   "enunciado": [
+    "Suponha que um agente público municipal tenha praticado ato lesivo ao patrimônio público municipal.",
+    "Nessa situação, um cidadão interessado em contestar a validade do ato praticado poderia propor"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ação popular, ação esta que qualquer cidadão é parte legítima para propor, devendo provar a condição de cidadão por meio de título eleitoral ou documento que a ele corresponda."
+    },
+    {
+     "letra": "B",
+     "texto": "ação popular, a qual visa a revogar ato lesivo ao patrimônio público ou de entidade pública considerado inconveniente, inoportuno ou atentatório à moralidade administrativa."
+    },
+    {
+     "letra": "C",
+     "texto": "ação de improbidade administrativa de competência compartilhada com o Ministério Público Federal e Estadual, bem como com a Defensoria dos Estados e da União."
+    },
+    {
+     "letra": "D",
+     "texto": "ação civil pública, ação esta que qualquer cidadão é parte legítima para propor, devendo provar a condição de cidadão por meio de título eleitoral ou documento que a ele corresponda."
+    },
+    {
+     "letra": "E",
+     "texto": "ação civil pública, a qual sujeita o autor ao pagamento de custas e honorários advocatícios em caso de não provimento da ação."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Ação popular, por qualquer cidadão, que prova a cidadania com o **título eleitoral** ou documento correspondente (Lei 4.717/1965, art. 1º, § 3º).",
+    "**B)** [ERRADA] A ação popular visa **anular** ato lesivo, e não ~~revogar ato inconveniente ou inoportuno~~ (o Judiciário não controla o mérito).",
+    "**C)** [ERRADA] O cidadão ~~não tem legitimidade~~ para ação de improbidade.",
+    "**D)** e **E)** [ERRADAS] O cidadão ~~não propõe ação civil pública~~ (os legitimados estão na Lei 7.347/1985: MP, Defensoria, entes públicos, associações etc.)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "AFTM (Pref SJRP)",
+   "orgao": "Pref SJRP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-6730ab7c0e9b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 29
+  },
+  {
+   "enunciado": [
+    "Caleb é cidadão brasileiro e, estando de boa-fé, pretende propor ação para anular ato lesivo ao patrimônio de entidade de que o Estado participa.",
+    "De acordo com a Constituição Federal de 1988, com base apenas nessas informações, com relação ao cabimento de ação popular, Caleb"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá propô-la, ficando isento somente de custas judiciais."
+    },
+    {
+     "letra": "B",
+     "texto": "não poderá propô-la, pois não se trata de ato lesivo ao patrimônio público."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá propô-la, não ficando isento de custas judiciais nem do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "não poderá propô-la, pois a legitimidade para a propositura dessa ação é exclusiva do Ministério Público."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá propô-la, ficando isento de custas judiciais e do ônus da sucumbência."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "> CF, art. 5º, LXXIII - **qualquer cidadão** é parte legítima para propor ação popular que vise a anular ato lesivo ao **patrimônio público ou de entidade de que o Estado participe**, à **moralidade administrativa**, ao **meio ambiente** e ao **patrimônio histórico e cultural**, ficando o autor, **salvo comprovada má-fé**, isento de custas judiciais e do ônus da sucumbência.",
+    "**E)** [CORRETA] Pode propor e, de boa-fé, fica isento de custas e da sucumbência.",
+    "**A)** [ERRADA] Não é ~~somente~~ de custas: também da sucumbência.",
+    "**B)** [ERRADA] Patrimônio de entidade de que o Estado participe **está incluído**.",
+    "**C)** [ERRADA] Ele ~~não fica isento~~ errado: fica.",
+    "**D)** [ERRADA] A legitimidade é do **cidadão**, não ~~exclusiva do MP~~."
+   ],
+   "banca": "FCC",
+   "cargo": "TLegis (ALMS) - Administrativa",
+   "orgao": "ALMS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-b5e269a3a72b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 30
+  },
+  {
+   "enunciado": [
+    "Acauã, cidadão brasileiro, 40 anos de idade, jornalista, teve conhecimento de que o Prefeito de sua cidade praticou um ato lesivo ao meio ambiente. Como ele faz parte de uma associação denominada \"Associação Protetores do Meio Ambiente\", levou a ela essa situação para que pudessem tomar as medidas judiciais cabíveis, tendo sido informado por um de seus membros, que é advogado, que seria possível a propositura de ação popular com a finalidade de anular referido ato lesivo. Nessa situação hipotética, com base apenas nas informações fornecidas, levando em consideração que tanto Acauã quanto a mencionada Associação estão de boa-fé, de acordo com a Constituição Federal de 1988, a ação popular"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá ser proposta apenas pela \"Associação Protetores do Meio Ambiente\", que deverá efetuar o pagamento das custas judiciais necessárias para a propositura dessa ação."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá ser proposta apenas por Acauã, que ficará isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá ser proposta apenas por Acauã, que deverá efetuar o pagamento das custas judiciais necessárias para a propositura dessa ação, salvo se comprovar que não possui condições financeiras para tanto."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá ser proposta por Acauã e também pela \"Associação Protetores do Meio Ambiente\", sendo que somente a referida Associação ficará isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "não poderá ser proposta nem por Acauã nem pela \"Associação Protetores do Meio Ambiente\", por não possuírem legitimidade para a propositura de referida ação."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Só Acauã (cidadão) pode propor ação popular, isento de custas e sucumbência, salvo má-fé.",
+    "**A)**, **D)** e **E)** [ERRADAS] A associação, pessoa jurídica, ~~não tem legitimidade~~ (Súmula 365 do STF).",
+    "**C)** [ERRADA] Ele ~~não precisa pagar custas~~."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag Trib (SEFAZ PI) - Geral",
+   "orgao": "SEFAZ PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-0c4b1eb5d03f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 31
+  },
+  {
+   "enunciado": [
+    "Alberto, que é cidadão brasileiro e engenheiro de profissão, ficou sabendo que um administrador público praticou um ato lesivo ao patrimônio histórico do Município e pretende tomar alguma medida para anular o referido ato administrativo. Considerando essa situação hipotética, e nos termos do que estabelece a Constituição Federal, é correto afirmar que Alberto"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não tem competência para ajuizar qualquer ação judicial, por não ser advogado, mas poderá comunicar o Ministério Público que poderá ajuizar ação civil pública."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá ajuizar ação civil pública, mas terá que desembolsar as custas judiciais e poderá ser condenado no ônus da sucumbência."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá propor ação popular, ficando, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá impetrar um mandado de segurança, mas terá que desembolsar as custas judiciais e ficará sujeito ao pagamento do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá impetrar um mandado de segurança, ficando, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Ato lesivo ao patrimônio histórico: ação popular, com isenção salvo má-fé.",
+    "**A)** [ERRADA] Ele é **cidadão** e tem legitimidade (precisa de advogado para a capacidade postulatória, mas a legitimidade é dele).",
+    "**B)** [ERRADA] O cidadão ~~não propõe ação civil pública~~.",
+    "**D)** e **E)** [ERRADAS] Não é caso de ~~mandado de segurança~~: não há direito líquido e certo próprio."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Eng (Pref Campinas) - Civil",
+   "orgao": "Pref Campinas",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-805d96db0be2",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 32
+  },
+  {
+   "enunciado": [
+    "Considere a Constituição Federal de 1988 para responder à questão.",
+    "O estrangeiro que, embora residente no Brasil, não seja cidadão brasileiro e que deseja, através de advogado legalmente constituído, propor ação popular para anular ato do Prefeito de determinado Município que seja lesivo ao patrimônio público"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá propô-la, ficando isento apenas de custas judiciais, salvo, quanto a estas, se comprovada má-fé, devendo arcar com o ônus da sucumbência, independentemente de boa ou má-fé."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá propô-la, ficando, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência,"
+    },
+    {
+     "letra": "C",
+     "texto": "poderá propô-la, não ficando, em nenhuma hipótese, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá propô-la, ficando isento de custas judiciais e do ônus da sucumbência, independentemente de boa-fé."
+    },
+    {
+     "letra": "E",
+     "texto": "não poderá propô-la."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Ação popular é exclusiva do **cidadão** (eleitor). Estrangeiro não é cidadão brasileiro, logo ~~não pode~~ propor.",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] Partem da premissa errada de que ele poderia propor.",
+    "Exceção doutrinária: o **português equiparado** (art. 12, § 1º) que exerça direitos políticos no Brasil pode propor ação popular."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT6 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 6",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-4308c9b20081",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 33
+  },
+  {
+   "enunciado": [
+    "Alexandre, engenheiro, cidadão brasileiro no gozo dos seus direitos políticos, pretende propor ação popular que vise a anular ato lesivo ao patrimônio de entidade de que o Estado participe. Com base apenas nas informações fornecidas,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Alexandre é parte legitima para propor a ação pretendida."
+    },
+    {
+     "letra": "B",
+     "texto": "a ação pretendida não poderá ser proposta, tendo em vista ser ela possível apenas para anular ato lesivo ao patrimônio histórico e cultural."
+    },
+    {
+     "letra": "C",
+     "texto": "Alexandre não é parte legítima para propor a ação pretendida."
+    },
+    {
+     "letra": "D",
+     "texto": "a ação pretendida poderá ser proposta por Alexandre, assim como pelo Ministério Público Federal."
+    },
+    {
+     "letra": "E",
+     "texto": "a ação pretendida não poderá ser proposta, tendo em vista ser ela possível apenas para anular ato lesivo ao patrimônio público."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Cidadão no gozo dos direitos políticos é parte legítima.",
+    "**B)** e **E)** [ERRADAS] A ação popular protege patrimônio público, de entidade de que o Estado participe, moralidade, meio ambiente e patrimônio histórico e cultural, não ~~apenas~~ um deles.",
+    "**C)** [ERRADA] Ele ~~não é~~ errado: é parte legítima.",
+    "**D)** [ERRADA] O MP ~~não propõe~~ ação popular: atua como fiscal da lei e pode assumir a ação se o autor desistir (Lei 4.717/1965, art. 9º)."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT2 - Judiciária/\"Sem Especialidade",
+   "orgao": "TRT 2",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-6090ce4d5c94",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 34
+  },
+  {
+   "enunciado": [
+    "Para responder à questão abaixo, considere a Constituição Federal de 1988.",
+    "Firmino é Vereador em exercício em determinado Município localizado na Região Sul do País e, inconformado com a notícia de que o Prefeito da cidade havia praticado ato lesivo ao meio ambiente, Firmino, de boa-fé, buscou uma conhecida associação. denominada \"Associação Natureza Viva - ANV\", para que ela tomasse as medidas judiciais cabíveis para anular referido ato. Firmino, então, lá foi informado que, para tal fim, seria possível propor ação popular. Com base apenas nas informações fornecidas, nessa situação, poderá propor referida ação"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Firmino e também a \"Associação Natureza Viva - ANV\", que ficarão isentos de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Firmino, que ficará isento do ônus da sucumbência, mas deverá arcar com as custas judiciais, não possuindo legitimidade para propô-la a Associação referida."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas Firmino, que ficará isento de custas judiciais e do ônus da sucumbência, não possuindo legitimidade para propô-la a Associação referida."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas a \"Associação Natureza Viva - ANV\", desde que tenha pelo menos um ano de funcionamento, que ficará isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas a \"Associação Natureza Viva - ANV', Independentemente do seu tempo de funcionamento, que deverá arcar com as custas judiciais e com o ónus da sucumbência,"
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Só Firmino (cidadão), isento de custas e sucumbência por estar de boa-fé. A associação não tem legitimidade.",
+    "**A)**, **D)** e **E)** [ERRADAS] A ~~associação~~ não propõe ação popular.",
+    "**B)** [ERRADA] A isenção alcança ~~só a sucumbência~~ as custas também."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRF4 - Judiciária/\"Sem Especialidade",
+   "orgao": "TRF 4",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-ee1afea7bc50",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 35
+  },
+  {
+   "enunciado": [
+    "De acordo com o Artigo 5 da CF/88, a ação popular “que vise anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural” pode ser proposta"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pelo IBAMA."
+    },
+    {
+     "letra": "B",
+     "texto": "pelos senadores e deputados."
+    },
+    {
+     "letra": "C",
+     "texto": "por qualquer cidadão."
+    },
+    {
+     "letra": "D",
+     "texto": "pelo Presidente da República."
+    },
+    {
+     "letra": "E",
+     "texto": "pelo Procurador Geral da República."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Qualquer cidadão (art. 5º, LXXIII).",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Órgãos e autoridades ~~não são~~ os legitimados da ação popular. (Um parlamentar ou o Presidente podem propô-la apenas **como cidadãos**.)"
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ana Amb (IMASUL) - Direito",
+   "orgao": "IMASUL",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-19c87ff14a4c",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 36
+  },
+  {
+   "enunciado": [
+    "Stefani é cidadã brasileira, domiciliada no Município de Sorocaba, e teve conhecimento da prática de um ato lesivo ao patrimônio histórico e cultural da Cidade.",
+    "Nessa situação hipotética, é correto afirmar que Stefani terá à sua disposição o seguinte remédio constitucional para tentar anular o referido ato:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ação civil pública, ficando a autora, salvo comprovada má-fé, isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "B",
+     "texto": "ação popular, ficando a autora, independentemente de boa-fé, isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de segurança, ficando a autora, independentemente de boa-fé, isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "ação popular, ficando a autora, salvo comprovada má-fé, isenta de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "mandado de segurança, ficando a autora, salvo comprovada má-fé, isenta de custas judiciais e do ônus da sucumbência."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Ação popular, isenta de custas e sucumbência **salvo comprovada má-fé**.",
+    "**A)** [ERRADA] Cidadão ~~não propõe ação civil pública~~.",
+    "**B)** [ERRADA] A isenção ~~independe de boa-fé~~ errado: há a ressalva da má-fé.",
+    "**C)** e **E)** [ERRADAS] Não é caso de ~~mandado de segurança~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "TCA (Pref Sorocaba)",
+   "orgao": "Pref Sorocaba",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-77caa009c1c6",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 37
+  },
+  {
+   "enunciado": [
+    "Considera-se parte legítima para pleitear a declaração de nulidade ou a anulação de atos lesivos ao patrimônio municipal"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a Procuradoria do Município, somente,"
+    },
+    {
+     "letra": "B",
+     "texto": "a Procuradoria do Município ou qualquer servidor público municipal, somente."
+    },
+    {
+     "letra": "C",
+     "texto": "os vereadores, a Procuradoria do Município ou o Ministério Público Estadual, mas não os servidores municipais."
+    },
+    {
+     "letra": "D",
+     "texto": "o Ministério Público Estadual e a Procuradoria do Município, mas não os vereadores."
+    },
+    {
+     "letra": "E",
+     "texto": "qualquer cidadão."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Qualquer cidadão pode propor ação popular para anular atos lesivos ao patrimônio municipal (art. 5º, LXXIII; Lei 4.717/1965, art. 1º).",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] Limitam indevidamente os legitimados."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Age Fisc (Pref Osasco) - Posturas e Abastecimento",
+   "orgao": "Pref Osasco",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-338ab14e6d00",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 38
+  },
+  {
+   "enunciado": [
+    "A associação dos funcionários públicos do Município X propôs ação popular contra o Prefeito José, alegando que este teria ofendido a moralidade administrativa por ter postado vídeos em sua rede social se vangloriando por não ter concedido, no exercício anterior, qualquer aumento de remuneração dos funcionários públicos municipais que, segundo as palavras do prefeito, “ganham muito e trabalham pouco”.",
+    "Acerca do caso hipotético apresentado, pode-se, corretamente, afirmar:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a ação popular deve ser conhecida e provida."
+    },
+    {
+     "letra": "B",
+     "texto": "não há legitimidade para a pessoa jurídica ajuizar ação popular."
+    },
+    {
+     "letra": "C",
+     "texto": "como não há prova de dano material ao ente municipal, não cabe ação popular."
+    },
+    {
+     "letra": "D",
+     "texto": "a ação popular deve ser suspensa até que seja apurada, no juízo criminal, eventual conduta ilícita do prefeito."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Pessoa jurídica **não tem legitimidade** para ação popular (**Súmula 365 do STF**).",
+    "**A)** [ERRADA] A ação nem deve ser conhecida.",
+    "**C)** [ERRADA] O STF admite ação popular por ofensa à **moralidade** mesmo ~~sem dano material~~ (Tema 836).",
+    "**D)** [ERRADA] Não há essa ~~suspensão~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Adv CREAS (Pref Lins)",
+   "orgao": "Pref Lins",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-6c8620c5a258",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 39
+  },
+  {
+   "enunciado": [
+    "Juvenal teve conhecimento de que o Prefeito de sua cidade, em quem votou na última eleição e em quem iria votar nas que se aproximam, pois que candidato à reeleição, praticou ato lesivo ao meio ambiente. Diante dessa situação, Juvenal e sua colega Miriam, que é alemã, mas reside regularmente no Brasil, pretendem contratar advogado para entrar com ação popular com o fim de anular referido ato. Com base apenas nas informações fornecidas, de acordo com a Constituição Federal, nesse caso, o advogado esclarecerá aos interessados que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Juvenal e Miriam são partes legítimas para propor referida ação, ficando, salvo comprovada má-fé, Isentos de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Juvenal é parte legítima para propor referida ação, devendo arcar com o pagamento de custas judiciais e do ônus da sucumbência, inclusive se estiver de boa-fé."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas Juvenal é parte legítima para propor referida ação, ficando, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "Juvenal e Miriam são partes legítimas para propor referida ação, devendo arcar com o pagamento de custas judiciais e do ônus da sucumbência, inclusive se estiverem de boa-fé."
+    },
+    {
+     "letra": "E",
+     "texto": "nenhum dos dois pode propor referida ação, porquanto a tutela judicial do meio ambiente é objeto de ação civil pública, cuja propositura cabe exclusivamente ao Ministério Público."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Só Juvenal (cidadão). Miriam, estrangeira, não tem legitimidade.",
+    "**A)** e **D)** [ERRADAS] Miriam ~~não é~~ parte legítima.",
+    "**B)** [ERRADA] De boa-fé, ele ~~arca com custas~~ errado: fica isento.",
+    "**E)** [ERRADA] Meio ambiente pode ser defendido por ação popular, e a ACP ~~não é exclusiva do MP~~."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana Prev (IPREM SP)",
+   "orgao": "IPREM SP",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Ação Popular",
+   "tipo": "ME",
+   "id": "q-0a5b98194e76",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 40
+  },
+  {
+   "enunciado": [
+    "Sobre a ação popular, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A desistência da ação pelo Autor popular é equiparada à lide temerária, impondo ao autor o pagamento do décuplo das custas."
+    },
+    {
+     "letra": "B",
+     "texto": "Se no curso da ação ficar demonstrada a ocorrência de falta disciplinar passível de demissão, o magistrado, ex officio, aplicará a medida, como efeito secundário da condenação."
+    },
+    {
+     "letra": "C",
+     "texto": "A sentença julgada improcedente por deficiência de prova faz coisa julgada oponível erga omnes."
+    },
+    {
+     "letra": "D",
+     "texto": "Qualquer cidadão é parte legítima para recorrer em face da sentença de procedência ou improcedência da ação popular."
+    },
+    {
+     "letra": "E",
+     "texto": "Mesmo que determinado Município tenha contestado a ação popular, poderá executar a sentença em qualquer tempo e, no que o beneficiar, contra os demais réus."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "Questão sobre a Lei da Ação Popular (Lei 4.717/1965).",
+    "**E)** [CORRETA] Mesmo que tenha contestado, a pessoa jurídica de direito público pode promover a execução da sentença contra os demais réus, no que a beneficiar (art. 17).",
+    "**A)** [ERRADA] Se o autor desistir, ~~não há pena de décuplo~~: o MP ou outro cidadão podem prosseguir (art. 9º). O décuplo das custas é para a lide **manifestamente temerária** (art. 13).",
+    "**B)** [ERRADA] O juiz ~~não aplica demissão de ofício~~ na ação popular.",
+    "**C)** [ERRADA] Improcedência **por deficiência de prova** ~~faz~~ **não faz** coisa julgada erga omnes: qualquer cidadão pode propor nova ação com nova prova (art. 18).",
+    "**D)** [ERRADA] A lei permite recurso de qualquer cidadão e do MP contra as sentenças **e decisões proferidas contra o autor** (art. 19, § 2º). A alternativa amplia indevidamente."
+   ],
+   "banca": "VUNESP",
+   "cargo": "PJur (Piracicaba)",
+   "orgao": "Pref Piracicaba",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Da Ação Popular (Lei nº 4.717/1965 e CF/1988)",
+   "tipo": "ME",
+   "id": "q-a067158d2046",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 41
+  },
+  {
+   "enunciado": [
+    "Considere os seguintes relatos de casos reais, referentes a sentenças proferidas no âmbito das ações judiciais descritas:",
+    "I. Ação ajuizada por um vereador de determinada Câmara Municipal, na condição de cidadão, visava a anular lei municipal que concedia a ex-vereadores e familiares o direito de aderirem a plano de saúde oferecido pelo órgão, sob o fundamento de que a lei em questão teria sido aprovada sem observância das regras",
+    "procedimentais relativas à espécie legislativa em comento, A ação foi extinta, sem julgamento do mérito, diante da inadequação da via processual eleita para atingir os fins pretendidos.",
+    "II. Ação ajuizada pelo IBAMA (autarquia federal vinculada ao Ministério do Meio Ambiente) visava a condenar um fazendeiro a recuperar cerca de 130 hectares de floresta desmatada em imóvel de sua propriedade, inserido na Amazônia Legal, bem como ao pagamento de indenização por danos materiais e morais difusos. A ação foi considerada cabível e julgada procedente, tendo sido acolhidos os pedidos formulados pela autarquia.",
+    "Tomados esses elementos à luz da disciplina pertinente às ações constitucionais na Constituição Federal vigente, os relatos referem-se ao ajuizamento de ação"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "civil pública, em ambos os casos, visando à tutela do patrimônio público, em I, e do meio ambiente, em II."
+    },
+    {
+     "letra": "B",
+     "texto": "civil pública, no caso I, em que se considerou ser hipótese de cabimento de ação direta de inconstitucionalidade; e ação popular, no caso II, para tutela do meio ambiente."
+    },
+    {
+     "letra": "C",
+     "texto": "popular, no caso I, em que se considerou ser hipótese de cabimento de ação direta de inconstitucionalidade; e ação civil pública, no caso II, para tutela do meio ambiente."
+    },
+    {
+     "letra": "D",
+     "texto": "popular, no caso I, em que se considerou ser hipótese de cabimento de ação civil pública; e ação civil pública, no caso II, para tutela do meio ambiente."
+    },
+    {
+     "letra": "E",
+     "texto": "popular, em ambos os casos, visando à tutela do patrimônio público, em I, e do meio ambiente, em II."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**I** Ação do **cidadão** para anular **lei** por vício no processo legislativo: era **ação popular**, extinta porque ação popular ~~não serve para atacar lei em tese~~ (o caminho seria a **ação direta de inconstitucionalidade**).",
+    "**II** Ação do **IBAMA** para recuperar floresta e indenizar danos difusos: **ação civil pública** (autarquia é legitimada, Lei 7.347/1985).",
+    "**C)** [CORRETA] Popular em I (inadequada, era caso de ADI) e civil pública em II.",
+    "**A)** e **B)** [ERRADAS] Vereador como cidadão ~~não propõe ação civil pública~~.",
+    "**D)** [ERRADA] Em I, a via adequada seria ~~ação civil pública~~ a ADI.",
+    "**E)** [ERRADA] Autarquia ~~não propõe ação popular~~."
+   ],
+   "banca": "FCC",
+   "cargo": "Cons Leg (ALERR) - Área 4",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-48a3ea5d7592",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 42
+  },
+  {
+   "enunciado": [
+    "Os remédios constitucionais são instrumentos de proteção de direitos fundamentais. Considerando sua finalidade, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O habeas corpus protege direito líquido e certo."
+    },
+    {
+     "letra": "B",
+     "texto": "O mandado de segurança protege liberdade de locomoção."
+    },
+    {
+     "letra": "C",
+     "texto": "O habeas corpus destina-se à proteção da liberdade de locomoção."
+    },
+    {
+     "letra": "D",
+     "texto": "O habeas data protege direitos coletivos."
+    },
+    {
+     "letra": "E",
+     "texto": "O mandado de injunção substitui ação penal."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] HC protege a **liberdade de locomoção** (art. 5º, LXVIII).",
+    "**A)** [ERRADA] Direito líquido e certo é ~~habeas corpus~~ **mandado de segurança**.",
+    "**B)** [ERRADA] Locomoção é ~~mandado de segurança~~ **habeas corpus**.",
+    "**D)** [ERRADA] Habeas data protege informações **pessoais** do impetrante, não ~~direitos coletivos~~.",
+    "**E)** [ERRADA] MI ~~não substitui ação penal~~: supre falta de norma."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ana Trans (DETRAN RN) - Direito",
+   "orgao": "DETRAN RN",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-20c3dfed9a8f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 43
+  },
+  {
+   "enunciado": [
+    "Em conformidade com a Constituição Federal de 1988, considere as seguintes situações:",
+    "I. Sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.",
+    "II. Para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público,",
+    "Para as situações I e II são cabíveis:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mandado de injunção e mandado de segurança, respectivamente."
+    },
+    {
+     "letra": "B",
+     "texto": "habeas-data, em ambas as situações."
+    },
+    {
+     "letra": "C",
+     "texto": "habeas-data e mandado de injunção, respectivamente."
+    },
+    {
+     "letra": "D",
+     "texto": "mandado de injunção e habeas-data, respectivamente."
+    },
+    {
+     "letra": "E",
+     "texto": "mandado de segurança, em ambas as situações."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**I** Falta de norma regulamentadora: **mandado de injunção** (inciso LXXI).",
+    "**II** Conhecimento de informações pessoais: **habeas data** (inciso LXXII).",
+    "**D)** [CORRETA] Mandado de injunção e habeas data.",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] Trocam os remédios."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Leg (ALERR) - Assistente Legislativo",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-cae9ac6af529",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 44
+  },
+  {
+   "enunciado": [
+    "Considere:",
+    "I. Pode ser impetrado por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+    "II. Pode ser proposta por qualquer cidadão, visando a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência.",
+    "III. Será concedido sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania.",
+    "Em conformidade com a Constituição Federal de 1988, os itens I, II e III referem-se respectivamente ao mandado de"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "injunção, à ação civil pública e ao mandado de segurança."
+    },
+    {
+     "letra": "B",
+     "texto": "segurança coletivo, à ação civil pública e ao mandado de injunção."
+    },
+    {
+     "letra": "C",
+     "texto": "segurança coletivo, à ação popular e ao mandado de injunção."
+    },
+    {
+     "letra": "D",
+     "texto": "injunção, à ação popular e ao mandado de segurança coletivo."
+    },
+    {
+     "letra": "E",
+     "texto": "injunção, à ação civil pública e ao habeas corpus."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**I** Sindicato, entidade de classe, associação com 1 ano: **mandado de segurança coletivo** (inciso LXX).",
+    "**II** Qualquer cidadão, anular ato lesivo: **ação popular** (inciso LXXIII).",
+    "**III** Falta de norma regulamentadora: **mandado de injunção** (inciso LXXI).",
+    "**C)** [CORRETA] MS coletivo, ação popular e mandado de injunção.",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Trocam os remédios."
+   ],
+   "banca": "FCC",
+   "cargo": "ATE (SEFAZ PI) - Geral",
+   "orgao": "SEFAZ PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-112c7c0c3abf",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 45
+  },
+  {
+   "enunciado": [
+    "Em decisão proferida em sede de ação submetida a julgamento perante o Supremo Tribunal Federal, o Ministro Relator consignou que a ação em tela constituía um",
+    "[... ] instrumento destinado a impedir o desprestígio da própria Constituição, consideradas as graves consequências que decorrem do desrespeito ao texto da Le, Fundamental, seja por ação do Estado, seja, como no caso, por omissão - e prolongada inércia - do Poder Público.",
+    "Isso significa, portanto, que [ ... ] deve ser visto e qualificado como instrumento de concretização das cláusulas constitucionais frustradas, em sua eficácia, pela inaceitável omissão do Poder Público, impedindo-se, desse modo, que se degrade, a Constituição, à inadmissível condição subalterna de um estatuto subordinado à vontade ordinária do legislador comum.",
+    "Na verdade, [ ... ] busca neutralizar as consequências lesivas decorrentes da ausência de regulamentação normativa de preceitos constitucionais [ ... ], cuja incidência - necessária ao exercício efetivo de determinados direitos neles diretamente fundados - depende, essencialmente, da intervenção concretizadora do legislador.",
+    "É preciso ter presente, pois, que o direito à legislação só pode ser invocado pelo interessado, quando também existir - simultaneamente imposta pelo próprio textc constitucional - a previsão do dever estatal de emanar normas legais. Isso significa, portanto, que o direito individual à atividade legislativa do Estado apenas se evidenciará naquelas estritas hipóteses em que o desempenho da função de legislar refletir, por efeito de exclusiva determinação constitucional, uma obrigação jurídica indeclinável imposta ao Poder Público [ ... ].",
+    "Nos trechos acima transcritos, a decisão refere-se à ação constitucional denominada"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "mandado de injunção, como instrumento voltado à concretização de normas constitucionais dotadas de eficácia limitada, capaz de assegurar, em última instância, a própria supremacia da Constituição."
+    },
+    {
+     "letra": "B",
+     "texto": "habeas data, como instrumento voltado à concretização de normas constitucionais programáticas, capaz de assegurar, em última instância, a própria supremacia da Constituição."
+    },
+    {
+     "letra": "C",
+     "texto": "mandado de segurança, como instrumento voltado à concretização de normas constitucionais dotadas de eficácia contida, capaz de assegurar, em última instância, a própria soberania popular."
+    },
+    {
+     "letra": "D",
+     "texto": "mandado de injunção, como instrumento voltado à concretização de normas constitucionais dotadas de eficácia contida, capaz de assegurar, em última instância, a própria soberania popular."
+    },
+    {
+     "letra": "E",
+     "texto": "mandado de segurança, como instrumento voltado à concretização de normas constitucionais dotadas de eficácia limitada, capaz de assegurar, em última instância, a própria supremacia da Constituição."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "\"Omissão\", \"ausência de regulamentação\", \"direito à legislação\" e \"concretização de cláusulas frustradas\": é o **mandado de injunção**, que torna efetivas normas de **eficácia limitada** (que dependem de lei).",
+    "**A)** [CORRETA] Mandado de injunção, para normas de eficácia limitada, preservando a supremacia da Constituição.",
+    "**B)**, **C)** e **E)** [ERRADAS] Não é ~~habeas data~~ nem ~~mandado de segurança~~.",
+    "**D)** [ERRADA] Normas de eficácia ~~contida~~ já produzem efeitos plenos (a lei só restringe). O MI é para as de eficácia **limitada**."
+   ],
+   "banca": "FCC",
+   "cargo": "AMCI (CGM SP) - Correição",
+   "orgao": "Pref SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-ead5233c2c04",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 46
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o mandado de segurança será concedido sempre que alguém sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder. situação em que será também cabível o habeas corpus, não sendo gratuita nenhuma das ações referidas."
+    },
+    {
+     "letra": "B",
+     "texto": "o habeas data será concedido para a retificação de dados, quando não se prefira fazê-lo processo sigiloso, judicial ou administrativo, tratando-se de uma ação constitucional não gratuita."
+    },
+    {
+     "letra": "C",
+     "texto": "o mandado de segurança coletivo pode ser impetrado por qualquer pessoa, desde que seja cidadão brasileiro, em defesa dos interesses de membros ou associados de determinada entidade de classe, para proteger direito liquido e certo, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "o habeas data será concedido para assegurar o conhecimento de informações relativas à pessoa do impetrante ou de seus familiares. constantes de registros ou banco de dados de entidades governamentais ou de caráter público. tratando-se de uma ação constitucional não gratuita."
+    },
+    {
+     "letra": "E",
+     "texto": "o mandado de injunção será concedido sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Literal do art. 5º, LXXI.",
+    "**A)** [ERRADA] Locomoção é ~~mandado de segurança~~ habeas corpus, e o HC **é gratuito**.",
+    "**B)** e **D)** [ERRADAS] O HD **é gratuito** (inciso LXXVII), e protege informações da **pessoa do impetrante**, não ~~de seus familiares~~.",
+    "**C)** [ERRADA] MS coletivo ~~por qualquer cidadão~~ não."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Min (MPE PD - Administrativa",
+   "orgao": "MPE PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-1676f3cf58cd",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 47
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é possível a impetração de habeas-data para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, sendo ele uma ação gratuita."
+    },
+    {
+     "letra": "B",
+     "texto": "o habeas-corpus será concedido exclusivamente na modalidade repressiva, ou seja, sempre que alguém sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder, vedada sua concessão de forma preventiva."
+    },
+    {
+     "letra": "C",
+     "texto": "o habeas-data será concedido sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+    },
+    {
+     "letra": "D",
+     "texto": "o mandado de segurança coletivo será concedido para proteger direito líquido e certo, não amparado por habeas-corpus ou habeas-data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público, podendo ser impetrado por qualquer pessoa, física ou jurídica."
+    },
+    {
+     "letra": "E",
+     "texto": "o mandado de injunção será concedido para a retificação de dados constantes de registros públicos, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Habeas data, ação gratuita (incisos LXXII e LXXVII).",
+    "**B)** [ERRADA] Cabe HC **preventivo** (\"se achar ameaçado\"), não ~~exclusivamente repressivo~~.",
+    "**C)** [ERRADA] Falta de norma é ~~habeas data~~ **mandado de injunção**.",
+    "**D)** [ERRADA] MS coletivo ~~por qualquer pessoa~~ não: só os legitimados do inciso LXX.",
+    "**E)** [ERRADA] Retificação de dados é ~~mandado de injunção~~ **habeas data**."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag Trib (SEFAZ PI) - Geral",
+   "orgao": "SEFAZ PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-7822fa190a7f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 48
+  },
+  {
+   "enunciado": [
+    "A respeito das ações constitucionais, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O autor da ação popular, inexistente situação de comprovada má-fé, bem como os impetrantes de habeas data não estão sujeitos ao pagamento de custas processuais."
+    },
+    {
+     "letra": "B",
+     "texto": "Mandado de segurança coletivo pode ser proposto por entidade sindical ou partido político com representação na assembleia legislativa."
+    },
+    {
+     "letra": "C",
+     "texto": "São gratuitas as ações de mandado de segurança e habeas corpus."
+    },
+    {
+     "letra": "D",
+     "texto": "Ocorrendo ilegalidade ou abuso de poder por autoridade pública que viole a liberdade de locomoção, a ação cabível será o mandado de segurança."
+    },
+    {
+     "letra": "E",
+     "texto": "Na ação popular, salvo comprovada má-fé, tanto o autor popular como o réu estarão isentos do pagamento de custas processuais e ônus sucumbenciais."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] O autor popular de boa-fé e o impetrante de habeas data não pagam custas.",
+    "**B)** [ERRADA] O partido precisa ter representação no ~~Assembleia Legislativa~~ **Congresso Nacional**.",
+    "**C)** [ERRADA] Gratuitos são o ~~mandado de segurança~~ **habeas data** e o habeas corpus.",
+    "**D)** [ERRADA] Liberdade de locomoção: ~~mandado de segurança~~ **habeas corpus**.",
+    "**E)** [ERRADA] A isenção é só do **autor**, não do ~~réu~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Esc (TJ SP)",
+   "orgao": "TJ SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-2970af24095a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 49
+  },
+  {
+   "enunciado": [
+    "Os denominados remédios constitucionais são instrumentos jurídicos previstos na Constituição Federal para proteger os direitos fundamentais dos cidadãos, especialmente em situações de abuso, omissão ou ilegalidade. Esses institutos jurídicos são essenciais para garantir a eficácia dos direitos previstos constitucionalmente. Sobre eles, e com base nos dispositivos constitucionais, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O habeas corpus visa garantir o acesso à justiça em processos administrativos, enquanto o mandado de segurança protege o direito de liberdade de expressão."
+    },
+    {
+     "letra": "B",
+     "texto": "O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso Nacional, bem como por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados."
+    },
+    {
+     "letra": "C",
+     "texto": "Conceder-se-á mandado de segurança para proteger direito líquido e certo, mesmo que amparado por habeas corpus ou habeas data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "D",
+     "texto": "Conceder-se-á mandado de injunção para assegurar o conhecimento de informações relativas à pessoa do requerente, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público, bem como para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Literal do art. 5º, LXX.",
+    "**A)** [ERRADA] HC protege a **locomoção**, não o ~~acesso à justiça~~; e MS não é específico da ~~liberdade de expressão~~.",
+    "**C)** [ERRADA] O MS só cabe se o direito ~~for~~ **não for** amparado por HC ou HD.",
+    "**D)** [ERRADA] Conhecer e retificar informações é ~~mandado de injunção~~ **habeas data**."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Adv (CODECA)",
+   "orgao": "CODECA",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-e11a7e6663b4",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 50
+  },
+  {
+   "enunciado": [
+    "A Constituição Federal estabelece que ficará o seu autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência, quando da propositura da seguinte ação judicial:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ação popular."
+    },
+    {
+     "letra": "B",
+     "texto": "mandado de segurança."
+    },
+    {
+     "letra": "C",
+     "texto": "habeas data."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas corpus."
+    },
+    {
+     "letra": "E",
+     "texto": "ação civil pública."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Isenção de custas e sucumbência, salvo má-fé, é da **ação popular** (art. 5º, LXXIII).",
+    "**B)**, **C)**, **D)** e **E)** [ERRADAS] HC e HD são **gratuitos** por outra regra (inciso LXXVII). MS e ACP não têm essa isenção na CF."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Esc (TJ SP)",
+   "orgao": "TJ SP",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-2cfbc9bcaa5a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 51
+  },
+  {
+   "enunciado": [
+    "Florêncio, advogado, tem, dentre seus clientes, Florisbal, ex-Prefeito do Município ' X\" e atual industrial que, estando com todas as condições de elegibilidade atendidas, deseja se candidatar, nas próximas eleições, a Vereador do mesmo Município. Ocorre que, Florisbal procurou Florêncio com a finalidade de propor ação judicial contra Dito, atual Prefeito do Município \"X\", visando anular ato lesivo ao meio ambiente, dizendo que tem como comprovar que Dito praticou referido ato. Florêncio, então, esclarece, dentre outros fatos, que Florisbal"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá propor ação popular ou ação civil pública, não havendo, em ambos os casos, isenção de custas judiciais e do ônus da sucumbência, ainda que esteja de boa-fé."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá propor ação popular, ação civil pública ou mandado de segurança, ficando, em todos os casos, isento de custas judiciais e do ônus da sucumbência, independentemente de boa-fé."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá propor ação civil pública, pois, como candidato a cargo político, é o único legitimado para a propositura dessa ação."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá propor ação popular, ficando, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "não poderá propor ação popular, pois a legitimidade para a propositura dessa ação é exclusiva do Ministério Público."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "Florisbal é cidadão (pode se candidatar, logo tem direitos políticos) e quer anular ato do Prefeito lesivo ao patrimônio público: **ação popular**.",
+    "**D)** [CORRETA] Ação popular, com isenção salvo má-fé.",
+    "**A)** e **B)** [ERRADAS] O cidadão ~~não propõe ação civil pública~~, e na ação popular há isenção para quem está de boa-fé.",
+    "**C)** [ERRADA] Candidato ~~não é legitimado~~ para ACP.",
+    "**E)** [ERRADA] A ação popular é do **cidadão**, não ~~exclusiva do MP~~."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRF3 - Judiciária/\"Sem Especialidade",
+   "orgao": "TRF 3",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-d2992f2c6ffd",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 52
+  },
+  {
+   "enunciado": [
+    "Joana atentou contra sua vida após um desentendimento com seu companheiro João. Levada ao pronto-socorro, foi medicada pelo médico plantonista e encaminhada pela equipe de enfermagem a um hospital psiquiátrico conveniado. Não há prontuário médico de Joana, nem laudo médico que tenha indicado a necessidade de sua internação. O local não possui médico. Joana não pode sair desse local, que é cercado de grades e a entrada e saída são controladas por um enfermeiro. João procura um advogado para ajudá-lo a soltar Joana, o qual poderá propor:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "ação popular para anular ato lesivo à moralidade administrativa, com pedido liminar de liberação de Joana."
+    },
+    {
+     "letra": "B",
+     "texto": "mandado de injunção, diante da falta de previsão de ação judicial em que seja possível defender Joana."
+    },
+    {
+     "letra": "C",
+     "texto": "habeas corpus diante da violação ilegal da liberdade de locomoção de Joana, ainda que na esfera não criminal."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas data para obter informações sobre os motivos pelos quais Joana foi internada e obter cópia de seu prontuário."
+    },
+    {
+     "letra": "E",
+     "texto": "ação civil pública para fechamento do hospital psiquiátrico e indenização das pessoas internadas indevidamente."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "Joana está internada à força, sem laudo, sem médico e sem poder sair. É privação ilegal da **liberdade de locomoção**, ainda que fora da esfera criminal e praticada por particular (hospital conveniado).",
+    "**C)** [CORRETA] Habeas corpus.",
+    "**A)** [ERRADA] ~~Ação popular~~ não liberta ninguém.",
+    "**B)** [ERRADA] Não falta norma: o HC existe.",
+    "**D)** [ERRADA] ~~Habeas data~~ não resolve a privação de liberdade.",
+    "**E)** [ERRADA] ~~ACP~~ não é a via urgente para liberar Joana."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ (TJ AL) - Judiciária",
+   "orgao": "TJ AL",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-baa0367f7fce",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 53
+  },
+  {
+   "enunciado": [
+    "Segundo a Constituição Federal Brasileira de 1988, conceder-se-á mandado de segurança para"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público."
+    },
+    {
+     "letra": "B",
+     "texto": "anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural."
+    },
+    {
+     "letra": "C",
+     "texto": "alguém que sofre ou se se acha ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder."
+    },
+    {
+     "letra": "D",
+     "texto": "proteger direito líquido e certo, não amparado por habeas-corpus ou habeas-data, quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica de direito privado no exercício de atribuições do Poder Público."
+    },
+    {
+     "letra": "E",
+     "texto": "suprir falta de norma regulamentadora que torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] É o MS (art. 5º, LXIX). A banca escreveu \"pessoa jurídica de direito privado no exercício de atribuições do Poder Público\", que é justamente o agente delegado.",
+    "**A)** [ERRADA] Descreve o ~~habeas data~~.",
+    "**B)** [ERRADA] Descreve a ~~ação popular~~.",
+    "**C)** [ERRADA] Descreve o ~~habeas corpus~~.",
+    "**E)** [ERRADA] Descreve o ~~mandado de injunção~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana (Pref SP) - Planejamento e Desenvolvimento Organizacional/Ciências Contábeis",
+   "orgao": "Pref SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-c6cdc6084b70",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 54
+  },
+  {
+   "enunciado": [
+    "No que diz respeito às ações constitucionais, relacionadas aos Direitos e Deveres Individuais e Coletivos, a Carta Magna brasileira dispõe que é gratuita a ação de"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "habeas corpus e o mandado de injunção, e na ação de mandado de segurança, o autor ficará, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência,"
+    },
+    {
+     "letra": "B",
+     "texto": "habeas data e a ação de habeas corpus, e na ação popular, o autor ficará, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "C",
+     "texto": "habeas corpus e ação popular, e na ação de habeas data, o autor ficará, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "D",
+     "texto": "habeas corpus e ação civil pública, e na ação popular, o autor ficará, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    },
+    {
+     "letra": "E",
+     "texto": "mandado de injunção e ação de habeas corpus, e no habeas data, o autor ficará, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Gratuitos: **habeas data e habeas corpus** (LXXVII). Na **ação popular**, isenção salvo má-fé (LXXIII).",
+    "**A)** e **E)** [ERRADAS] O ~~mandado de injunção~~ não é gratuito pela CF.",
+    "**C)** [ERRADA] Trocou: a ação popular tem isenção condicionada à boa-fé; o HD é gratuito.",
+    "**D)** [ERRADA] A ~~ação civil pública~~ não é gratuita pela CF."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana Tec (Taubaté) - Legislativo",
+   "orgao": "Pref Taubaté",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-51fce116fb59",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 55
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988, a impetração, por uma associação legalmente constituída, de mandado de segurança coletivo para proteger direito liquido e certo de seus associados contra ato ilegal de agente de pessoa jurídica no exercício de atribuições do Poder Público"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é cabível, ainda que o direito seja amparável por habeas corpus ou o habeas data, por se trata de hipótese em que a própria Constituição autoriza o uso de mandado de segurança coletivo."
+    },
+    {
+     "letra": "B",
+     "texto": "é cabível, desde que a associação esteja em funcionamento há pelo menos um ano e que o direito que se visa proteger não seja amparado por habeas corpus ou habeas data."
+    },
+    {
+     "letra": "C",
+     "texto": "não é cabível, pois o agente responsável pela prática do ato ilegal não é autoridade pública."
+    },
+    {
+     "letra": "D",
+     "texto": "não é cabível, pois apenas a organização sindical e a entidade de classe estão legitimadas para o ajuizamento de mandado de segurança coletivo em defesa de seus membros."
+    },
+    {
+     "letra": "E",
+     "texto": "é cabível, independentemente do tempo de constituição da associação, pois visa proteger direito líquido e certo de seus associados."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Associação com pelo menos **um ano** de funcionamento e direito não amparado por HC ou HD.",
+    "**A)** [ERRADA] Se for amparável por HC ou HD, ~~cabe~~ **não cabe** MS.",
+    "**C)** [ERRADA] Cabe também contra **agente de pessoa jurídica** no exercício de atribuições públicas.",
+    "**D)** [ERRADA] A **associação** também é legitimada.",
+    "**E)** [ERRADA] Para a associação, ~~independentemente do tempo~~ não: exige-se **um ano**."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ (TJ BA) - Administrativa/Administrador",
+   "orgao": "TJ BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Questões Mescladas de Remédios Constitucionais",
+   "tipo": "ME",
+   "id": "q-c3ea7d0bab20",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "5",
+    "ate": "5"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "5"
+    }
+   ],
+   "ordem": 56
+  }
+ ]
+}

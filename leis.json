@@ -987,6 +987,16 @@
   "ano": 2018
  },
  {
+  "id": "lei-4320",
+  "nome": "Normas Gerais de Direito Financeiro (Lei 4.320/1964)",
+  "numero": "Lei nº 4.320/1964",
+  "area": "Administrativo",
+  "apelidos": "orçamento direito financeiro finanças públicas afo",
+  "tipo": "lei",
+  "n": 4320,
+  "ano": 1964
+ },
+ {
   "id": "lrf",
   "nome": "Lei de Responsabilidade Fiscal",
   "numero": "Lei Complementar nº 101/2000",

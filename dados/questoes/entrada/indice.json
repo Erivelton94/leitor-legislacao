@@ -1,0 +1,115 @@
+{
+ "atualizadoEm": "2026-12-08",
+ "cadernos": [
+  {
+   "id": "pss-const-1-principios-0d7d4d08",
+   "titulo": "Constitucional 1 - Princípios Fundamentais (comentado)",
+   "materia": "Direito Constitucional",
+   "arquivo": "pss-const-1-principios-0d7d4d08.json",
+   "qtd": 47,
+   "caminho": [
+    "Direito Constitucional",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-const-2-art5-5c858b3f",
+   "titulo": "Constitucional 2 - Direitos e Deveres Individuais e Coletivos, Art. 5º (comentado)",
+   "materia": "Direito Constitucional",
+   "arquivo": "pss-const-2-art5-5c858b3f.json",
+   "qtd": 158,
+   "caminho": [
+    "Direito Constitucional",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-const-3-remedios-633aa93e",
+   "titulo": "Constitucional 3 - Remédios Constitucionais (comentado)",
+   "materia": "Direito Constitucional",
+   "arquivo": "pss-const-3-remedios-633aa93e.json",
+   "qtd": 56,
+   "caminho": [
+    "Direito Constitucional",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-const-4-sociais-55cf9cea",
+   "titulo": "Constitucional 4 - Direitos Sociais e dos Trabalhadores, Arts. 6º a 11 (comentado)",
+   "materia": "Direito Constitucional",
+   "arquivo": "pss-const-4-sociais-55cf9cea.json",
+   "qtd": 101,
+   "caminho": [
+    "Direito Constitucional",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-const-5-nacionalidade-f8934e58",
+   "titulo": "Constitucional 5 - Nacionalidade (comentado)",
+   "materia": "Direito Constitucional",
+   "arquivo": "pss-const-5-nacionalidade-f8934e58.json",
+   "qtd": 38,
+   "caminho": [
+    "Direito Constitucional",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-fin-1-atividade-061ade1d",
+   "titulo": "Finanças 1 - Atividade Financeira do Estado e Funções de Governo (comentado)",
+   "materia": "Finanças Públicas",
+   "arquivo": "pss-fin-1-atividade-061ade1d.json",
+   "qtd": 19,
+   "caminho": [
+    "Finanças Públicas",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-fin-2-principios-9cb4d602",
+   "titulo": "Finanças 2 - Princípios Orçamentários (comentado)",
+   "materia": "Finanças Públicas",
+   "arquivo": "pss-fin-2-principios-9cb4d602.json",
+   "qtd": 153,
+   "caminho": [
+    "Finanças Públicas",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-fin-3-ppa-ldo-loa-797cc9eb",
+   "titulo": "Finanças 3 - PPA, LDO e LOA (comentado)",
+   "materia": "Finanças Públicas",
+   "arquivo": "pss-fin-3-ppa-ldo-loa-797cc9eb.json",
+   "qtd": 129,
+   "caminho": [
+    "Finanças Públicas",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-fin-4-vedacoes-1a778641",
+   "titulo": "Finanças 4 - Vedações Orçamentárias, Art. 167 da CF (comentado)",
+   "materia": "Finanças Públicas",
+   "arquivo": "pss-fin-4-vedacoes-1a778641.json",
+   "qtd": 31,
+   "caminho": [
+    "Finanças Públicas",
+    "PSS Ministério da Saúde"
+   ]
+  },
+  {
+   "id": "pss-fin-5-receita-b0b3eb88",
+   "titulo": "Finanças 5 - Receita Pública: Conceitos e Classificação (comentado)",
+   "materia": "Finanças Públicas",
+   "arquivo": "pss-fin-5-receita-b0b3eb88.json",
+   "qtd": 68,
+   "caminho": [
+    "Finanças Públicas",
+    "PSS Ministério da Saúde"
+   ]
+  }
+ ]
+}

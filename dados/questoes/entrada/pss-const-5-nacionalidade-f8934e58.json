@@ -1,0 +1,2180 @@
+{
+ "id": "pss-const-5-nacionalidade-f8934e58",
+ "titulo": "Constitucional 5 - Nacionalidade (comentado)",
+ "materia": "Direito Constitucional",
+ "versao": "2026-12-08",
+ "assuntos": [
+  "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)"
+ ],
+ "observacao": "Questões comentadas (PSS Ministério da Saúde 2027).",
+ "questoes": [
+  {
+   "enunciado": [
+    "Eugênio é estrangeiro, originário de país que não é de língua portuguesa e vive no Brasil há 18 anos ininterruptos, onde sempre trabalhou como auxiliar de limpeza em uma empresa privada e não tem condenação penal. Ele tem uma filha, Eva, que nasceu no Brasil e é estudante. Giovanna, mãe de Eva, também é estrangeira e estava no Brasil fazendo faculdade quando Eva nasceu.",
+    "Eugênio pretende requerer a nacionalidade brasileira e Eva pretende, no futuro, tornar-se Senadora no Brasil. Nessa situação, considerando apenas as informações fornecidas, Eugênio"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá se tomar brasileiro naturalizado, pois para adquirir a nacionalidade como pretende é necessário residir no Brasil há mais de 20 anos ininterruptos, e Eva é brasileira nata e poderá vir a exercer o cargo que pretende, sendo que esse cargo é privativo de brasileiro nato."
+    },
+    {
+     "letra": "B",
+     "texto": "não poderá se tomar brasileiro naturalizado, pois para adquirir a nacionalidade como pretende é necessário residir no Brasil há mais de 20 anos ininterruptos, e Eva não é brasileira nata, não podendo, portanto, vir a exercer o cargo que pretende, pois ele é privativo de brasileiro nato."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá se tornar brasileiro naturalizado, pois para adquirir a nacionalidade como pretende é necessário residir no Brasil há mais de 20 anos ininterruptos, e Eva é brasileira nata e poderá vir a exercer o cargo que pretende, sendo que esse cargo não é privativo de brasileiro nato."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá tornar-se brasileiro naturalizado se requerer a nacionalidade brasileira, pois preenche os requisitos para tanto, € Eva é brasileira nata e poderá vir a exercer o cargo que pretende, sendo que esse cargo é privativo de brasileiro nato."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá tornar-se brasileiro naturalizado se requerer à nacionalidade brasileira, pois preenche os requisitos para tanto, e Eva é brasileira nata e poderá vir a exercer o cargo que pretende, sendo que esse cargo não é privativo de brasileiro nato."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "> CF, art. 12, II - são brasileiros naturalizados: [...] b) os estrangeiros de **qualquer nacionalidade**, residentes no Brasil há **mais de quinze anos ininterruptos** e **sem condenação penal**, desde que requeiram a nacionalidade brasileira.",
+    "**E)** [CORRETA] Eugênio (18 anos no Brasil, sem condenação) pode se naturalizar (naturalização **extraordinária**). Eva nasceu no Brasil de pais estrangeiros **que não estavam a serviço de seu país**: é **brasileira nata**. E **Senador** ~~não é~~ cargo privativo de nato (só o **Presidente do Senado** é).",
+    "**A)**, **B)** e **C)** [ERRADAS] O prazo é de **mais de 15 anos**, não ~~20~~.",
+    "**B)** [ERRADA] Eva **é** nata.",
+    "**D)** [ERRADA] Senador ~~é privativo de nato~~ não.",
+    "Cargos privativos de brasileiro nato (art. 12, § 3º), macete **\"MP3.COM\"**: **M**inistro do STF, **P**residente e Vice da República, **P**residente da Câmara, **P**residente do Senado, **C**arreira diplomática, **O**ficial das Forças Armadas, **M**inistro de Estado da Defesa."
+   ],
+   "banca": "FCC",
+   "cargo": "AJP (FUNAPE)",
+   "orgao": "FUNAPE",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-f33dc93d81b2",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 1
+  },
+  {
+   "enunciado": [
+    "Pierre, filho de franceses, nasceu no Brasil quando seus pais aqui estavam visitando parentes, Thaís, filha de brasileiros, nasceu na Argentina quando seus pais lá estavam passando férias, tendo sido registrada em repartição brasileira competente. Pierre gostaria de um dia ser Ministro do Supremo Tribunal Federal e Thaís tem o sonho de futuramente ocupar cargo da carreira diplomática no Brasil. Com base apenas nas informações fornecidas, em conformidade com a Constituição Federal de 1988,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nenhum dos dois é brasileiro nato e apenas Thaís poderá seguir a carreira pretendida."
+    },
+    {
+     "letra": "B",
+     "texto": "Pierre e Thaís são brasileiros natos e ambos poderão seguir as carreiras pretendidas."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas Pierre é brasileiro nato e poderá seguir a carreira pretendida."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas Pierre é brasileiro nato, mas tanto ele quanto Thaís poderão seguir as carreiras pretendidas."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas Thaís é brasileira nata e poderá seguir a carreira pretendida."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Pierre nasceu no Brasil de pais estrangeiros que **não estavam a serviço da França**: é nato (critério do solo, art. 12, I, \"a\"). Thaís nasceu no exterior, filha de brasileiros, e foi **registrada em repartição brasileira**: é nata (art. 12, I, \"c\"). Ministro do STF e carreira diplomática exigem nato: os dois podem.",
+    "**A)**, **C)**, **D)** e **E)** [ERRADAS] Negam a condição de nato de um ou de ambos."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Leg (ALERR) - Assistente Legislativo",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-8b0a09a0e72e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 2
+  },
+  {
+   "enunciado": [
+    "Sobre as normas constitucionais e correlatas aplicáveis à nacionalidade, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Ao estrangeiro, originário de país de língua portuguesa, que pretenda se tornar brasileiro naturalizado, será exigida a comprovação de residência no país, por 02 (dois) anos ininterruptos, bem como idoneidade moral, ao passo que, aos estrangeiros de outras nacionalidades, exige-se a residência no país por mais de 15 (quinze) anos ininterruptos, bem como idoneidade moral."
+    },
+    {
+     "letra": "B",
+     "texto": "Aos portugueses com residência permanente no Brasil, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos na Constituição, ao que se denomina de nacionalidade equiparada ou quase nacionalidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Os nascidos no estrangeiro, de pai e mãe brasileiros, desde que ambos estejam a serviço da República Federativa do Brasil, serão considerados como brasileiros natos."
+    },
+    {
+     "letra": "D",
+     "texto": "Será considerado como brasileiro nato aquele que tenha nascido no território brasileiro, ainda que de pais estrangeiros, desde que qualquer um deles esteja a serviço do seu respectivo país."
+    },
+    {
+     "letra": "E",
+     "texto": "Será considerado brasileiro nato o nascido no estrangeiro, de pai e mãe brasileiros, desde que seja registrado em repartição brasileira competente ou venha a residir na República Federativa do Brasil e opte, a qualquer tempo, depois de atingidos 21 (vinte e um) anos de idade, pela nacionalidade brasileira."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Art. 12, § 1º: é a **quase nacionalidade** do português, que exige **residência permanente** e **reciprocidade**.",
+    "**A)** [ERRADA] Para originários de países de língua portuguesa: residência por **um ano** ininterrupto e idoneidade moral (art. 12, II, \"a\"), não ~~dois anos~~.",
+    "**C)** [ERRADA] Basta **pai ou mãe** brasileiro a serviço do Brasil, não ~~ambos~~ (art. 12, I, \"b\").",
+    "**D)** [ERRADA] Se os pais estrangeiros estão a serviço do **seu** país, o filho ~~é~~ **não é** brasileiro nato.",
+    "**E)** [ERRADA] A opção é **depois de atingida a maioridade** (18 anos), e não ~~21~~ (art. 12, I, \"c\")."
+   ],
+   "banca": "VUNESP",
+   "cargo": "JS (TJ RJ)",
+   "orgao": "TJ RJ",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-527363a2f2a0",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 3
+  },
+  {
+   "enunciado": [
+    "Atenção: Para responder à questão, considere a Constituição Federal de 1988.",
+    "Alfred e Frida são alemães, mas optaram por morar no Brasil, onde sempre trabalharam como vendedores de roupas, aqui nascendo o único filho do casal, Murilo. Murilo, ainda criança, foi morar na Alemanha, e hoje, já adulto, continua lá residindo, possuindo a nacionalidade alemã. Sem intenção de voltar para o Brasil, Murilo está confuso com relação a sua nacionalidade brasileira.",
+    "Com base apenas nas informações fornecidas, Murilo"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é brasileiro, podendo adquirir a nacionalidade brasileira por meio da naturalização, desde que venha a residir no Brasil por mais de um ano ininterrupto e tenha idoneidade moral."
+    },
+    {
+     "letra": "B",
+     "texto": "não é brasileiro, podendo adquirir a nacionalidade brasileira por meio da naturalização, desde que venha a residir no Brasil por mais de quinze anos ininterruptos e não tenha condenação criminal."
+    },
+    {
+     "letra": "C",
+     "texto": "é brasileiro nato, e, por essa razão, não poderá renunciar à nacionalidade brasileira."
+    },
+    {
+     "letra": "D",
+     "texto": "é brasileiro nato, sendo-lhe permitido fazer pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente, impedindo, essa renúncia, que, posteriormente, Murilo readquira a nacionalidade brasileira."
+    },
+    {
+     "letra": "E",
+     "texto": "é brasileiro nato, sendo-lhe permitido fazer pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente, não impedindo, essa renúncia, que, posteriormente, Murilo readquira a nacionalidade brasileira, nos termos da lei."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Murilo é nato (nasceu no Brasil, pais estrangeiros não estavam a serviço da Alemanha). Pela **EC 131/2023**, perde a nacionalidade quem faz **pedido expresso** perante autoridade brasileira, e **pode readquiri-la** nos termos da lei (art. 12, § 4º, II, e § 5º).",
+    "**A)** e **B)** [ERRADAS] Ele ~~não é brasileiro~~ errado: é nato.",
+    "**C)** [ERRADA] Ele **pode** renunciar.",
+    "**D)** [ERRADA] A renúncia ~~impede~~ **não impede** a reaquisição.",
+    "Atenção: depois da EC 131/2023, **adquirir outra nacionalidade não faz mais perder** a brasileira. A perda só ocorre por pedido expresso ou cancelamento da naturalização por fraude ou atentado à ordem constitucional."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana Min (MPE AP) - Administração",
+   "orgao": "MPE AP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-66ff55d32150",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 4
+  },
+  {
+   "enunciado": [
+    "Alessandra nasceu no Brasil, quando seus pais, espanhóis, aqui estavam a serviço da Espanha. Matheus nasceu na Inglaterra, quando seus pais, brasileiros, lá residiam, pois seu pai estava a serviço do Brasil. Valentim, argentino, naturalizou-se brasileiro após 17 anos ininterruptos vivendo no Brasil. Todos residem no Brasil e Alessandra e Matheus têm o sonho de um dia aqui seguir carreira diplomática, enquanto Valentim deseja, no futuro, também aqui no Brasil, ser oficial das Forças Armadas. Considerando exclusivamente as informações fornecidas, apenas"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Alessandra e Matheus são brasileiros natos e, por essa razão, ambos poderão vir a seguir a carreira que desejam, e Valentim, mesmo sendo brasileiro naturalizado, também poderá vir a seguir a carreira que deseja."
+    },
+    {
+     "letra": "B",
+     "texto": "Matheus é brasileiro nato, sendo que ele e Valentim poderão vir a seguir a carreira que desejam, e Alessandra não poderá Vir a seguir a carreira pretendida."
+    },
+    {
+     "letra": "C",
+     "texto": "Matheus é brasileiro nato, sendo que ele, Alessandra e Valentim poderão vir a seguir a carreira que desejam."
+    },
+    {
+     "letra": "D",
+     "texto": "Matheus é brasileiro nato e, por essa razão, somente ele poderá vir a seguir a carreira que deseja."
+    },
+    {
+     "letra": "E",
+     "texto": "Alessandra e Matheus são brasileiros natos e, por essa razão, somente os dois poderão vir a seguir a carreira que desejam."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Só Matheus é nato (nasceu no exterior, pai brasileiro a serviço do Brasil). Alessandra não é nata (pais espanhóis a serviço da **Espanha**). Valentim é naturalizado e não pode ser **oficial das Forças Armadas** (privativo de nato).",
+    "**A)**, **C)** e **E)** [ERRADAS] Alessandra ~~é nata~~ não, e Valentim ~~pode~~ não pode.",
+    "**B)** [ERRADA] Valentim não pode seguir a carreira militar de oficial."
+   ],
+   "banca": "FCC",
+   "cargo": "Ges Gov (SAD PE) - Administrativa/\"Sem Especialidade",
+   "orgao": "SAD PE",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-874af18ea7ea",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 5
+  },
+  {
+   "enunciado": [
+    "Fátima, filha de mãe brasileira e pai inglês, nasceu na Alemanha enquanto sua mãe lá estava a serviço do Brasil e seu pai lá trabalhava como vendedor. Já seu irmão bilateral, Otto, nasceu no Brasil, enquanto seus pais estavam de férias visitando a família de sua mãe. Considerando que Fátima e Otto já possuem a cidadania inglesa, com relação à nacionalidade brasileira, de acordo com a Constituição Federal de 1988, Fátima"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "e Otto são estrangeiros, podendo requerer a nacionalidade brasileira se vierem a residir no Brasil por mais de quinze anos ininterruptos e não tiverem nenhuma condenação penal."
+    },
+    {
+     "letra": "B",
+     "texto": "e Otto são brasileiros natos e, portanto, não poderão ter declarada a perda da nacionalidade brasileira, ainda que façam pedido expresso de perda dessa nacionalidade perante autoridade brasileira."
+    },
+    {
+     "letra": "C",
+     "texto": "e Otto são brasileiros natos e poderão ter declarada a perda da nacionalidade brasileira se fizerem pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente, não podendo readquiri-la, por expressa vedação legal."
+    },
+    {
+     "letra": "D",
+     "texto": "e Otto são brasileiros natos e poderão ter declarada a perda da nacionalidade brasileira se fizerem pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente, podendo readquiri-la, nos termos da lei."
+    },
+    {
+     "letra": "E",
+     "texto": "é estrangeira e Otto é brasileiro nato, podendo ele ter declarada a perda da nacionalidade brasileira se fizer pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente, podendo readquiri-la, nos termos da lei."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Fátima é nata (nasceu no exterior, **mãe a serviço do Brasil**). Otto é nato (nasceu no Brasil, pais não estavam a serviço da Inglaterra). Podem perder por pedido expresso e **readquirir** nos termos da lei (EC 131/2023).",
+    "**A)** e **E)** [ERRADAS] Ambos ~~são estrangeiros~~ ou só um nato: errado.",
+    "**B)** [ERRADA] Eles **podem** pedir a perda.",
+    "**C)** [ERRADA] A readquisição ~~é vedada~~ errado: é possível."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana (MPE AL) - Jurídica",
+   "orgao": "MPE AL",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-5c29731e87c0",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 6
+  },
+  {
+   "enunciado": [
+    "Matt, filho de canadenses, nasceu no Brasil quando seus pais estavam a serviço da Venezuela e pretende, um dia, seguir carreira diplomática no Brasil; Ana Paula, filha de pai brasileiro e mãe chilena, nasceu na Espanha quando seu pai lá estava a serviço do Brasil e pretende, um dia, ser Ministra de Estado de Defesa no Brasil; Ralph, filho de ingleses, nasceu no Brasil quando seus pais aqui estavam passando as férias e pretende, um dia, ser Presidente da Câmara dos Deputados no Brasil.",
+    "Com base apenas nas informações fornecidas, em conformidade com a Constituição Federal de 1988,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nenhum dos três é brasileiro nato, porém poderão seguir as carreiras pretendidas apenas Matt e Ralph, caso se naturalizem brasileiros."
+    },
+    {
+     "letra": "B",
+     "texto": "nenhum dos três é brasileiro nato, porém poderá seguir a carreira pretendida apenas Ralph, caso se naturalize brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Matt, Ana Paula e Ralph são brasileiros natos e os três poderão seguir as carreiras pretendidas."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas Ana Paula e Ralph são brasileiros natos e podem seguir as carreiras pretendidas."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas Matt e Ralph são brasileiros natos e podem seguir as carreiras pretendidas."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Matt nasceu no Brasil, filho de canadenses a serviço da **Venezuela**: os pais **não estavam a serviço do seu país** (Canadá), então Matt é nato. Ana Paula é nata (pai a serviço do Brasil). Ralph é nato (nasceu no Brasil, pais em férias). Os três podem seguir carreiras privativas de nato.",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Negam a condição de nato de algum deles.",
+    "Pegadinha: a exceção do art. 12, I, \"a\" só vale se os pais estrangeiros estiverem a serviço do **seu próprio** país."
+   ],
+   "banca": "FCC",
+   "cargo": "ALegis (ALMS) - Administrador",
+   "orgao": "ALMS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-c5c0b5e7a7c2",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 7
+  },
+  {
+   "enunciado": [
+    "Tício nasceu na Itália. Sua mãe é brasileira nata, mas, na ocasião do nascimento, residia naquele país por razões particulares, sem estar a serviço da República Federativa do Brasil. O nascimento de Tício não foi registrado em repartição brasileira competente. Aos 20 anos de idade, ele passou a residir no Brasil e manifestou interesse em obter o reconhecimento da nacionalidade brasileira. Considerando as disposições da Constituição Federal, assinale a afirmativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Tício poderá ser reconhecido como brasileiro nato se, após fixar residência no Brasil, optar pela nacionalidade brasileira."
+    },
+    {
+     "letra": "B",
+     "texto": "Tício é brasileiro nato desde o nascimento, independentemente de registro, residência no Brasil ou manifestação de vontade."
+    },
+    {
+     "letra": "C",
+     "texto": "Tício somente poderá adquirir a nacionalidade brasileira por naturalização, pois não foi registrado em repartição brasileira no exterior."
+    },
+    {
+     "letra": "D",
+     "texto": "Tício será considerado brasileiro naturalizado após um ano de residência ininterrupta no Brasil e comprovação de idoneidade moral."
+    },
+    {
+     "letra": "E",
+     "texto": "Tício não poderá adquirir a nacionalidade brasileira originária porque passou a residir no Brasil depois de atingir a maioridade."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Filho de mãe brasileira, nascido no exterior, sem registro: é nato se **vier a residir no Brasil e optar**, a qualquer tempo, **depois de atingida a maioridade**, pela nacionalidade brasileira (art. 12, I, \"c\"). É a **nacionalidade potestativa**.",
+    "**B)** [ERRADA] Sem registro, ~~não é nato automaticamente~~: depende de residência e opção.",
+    "**C)** e **D)** [ERRADAS] Não é caso de ~~naturalização~~: a CF dá a via da opção como nato."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "AET (DETRAN SP)",
+   "orgao": "DETRAN SP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-5abd0d284c01",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 8
+  },
+  {
+   "enunciado": [
+    "Atenção: A questão deve ser respondida com base na Constituição Federal de 1988.",
+    "Fiorella nasceu na Itália enquanto seus pais, brasileiros, lá estavam a serviço do Brasil. Dez anos mais tarde, todos voltaram ao Brasil e os pais de Fiorella se divorciaram, vindo sua mãe a se casar, no Brasil, com um italiano, que aqui era empresário, nascendo, dessa nova união, em território brasileiro, Giuseppe. Giuseppe, que já tem a cidadania italiana, quer viver na Itália e Fiorella deseja, um dia, preenchidos os requisitos, tornar-se Governadora do Estado em que reside, no Brasil. Nessa situação, com base apenas nas informações fornecidas, Giuseppe"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "é brasileiro nato e poderá fazer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente. Fiorella é brasileira nata e poderá vir a exercer o cargo de Governadora, cargo este que pode ser exercido por brasileiro nato ou naturalizado."
+    },
+    {
+     "letra": "B",
+     "texto": "e Fiorella não são considerados brasileiros natos, e Fiorella, ainda que preencha os demais requisitos, não poderá vir a exercer o cargo de Governadora, pois esse cargo é privativo de brasileiro nato."
+    },
+    {
+     "letra": "C",
+     "texto": "é brasileiro nato e poderá fazer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente. Fiorella é brasileira nata e poderá vir a exercer o cargo de Governadora, cargo este privativo de brasileiro nato."
+    },
+    {
+     "letra": "D",
+     "texto": "é brasileiro nato e, por tal razão, não poderá fazer pedido expresso de perda da nacionalidade brasileira. Fiorella é brasileira nata e poderá vir a exercer o cargo de Governadora, cargo este privativo de brasileiro nato."
+    },
+    {
+     "letra": "E",
+     "texto": "e Fiorella não são considerados brasileiros natos, mas Fiorella poderá vir a exercer o cargo de Governadora se se naturalizar brasileira, pois esse cargo pode ser exercido por brasileiro nato ou naturalizado."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Fiorella é nata (nasceu no exterior, pais a serviço do Brasil). Giuseppe é nato (nasceu no Brasil, de mãe brasileira e pai italiano que não estava a serviço da Itália) e pode pedir a perda da nacionalidade (EC 131/2023). **Governador** não é cargo privativo de nato.",
+    "**B)** e **E)** [ERRADAS] Os dois **são** natos.",
+    "**C)** e **D)** [ERRADAS] Governador ~~é privativo de nato~~ não; e **D)** ainda nega o pedido de perda."
+   ],
+   "banca": "FCC",
+   "cargo": "Of Jus (TJ CE)",
+   "orgao": "TJ CE",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-dd77e386f3ae",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 9
+  },
+  {
+   "enunciado": [
+    "João nasceu na França durante o período em que sua mãe, diplomata brasileira de carreira, encontrava-se em missão oficial naquele país. Após atingir a maioridade, João passou a residir definitivamente no Brasil, o que gerou dúvida acerca de sua condição de nacionalidade.",
+    "À luz da Constituição Federal, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "João é brasileiro nato, por ter nascido no estrangeiro de mãe brasileira que estava a serviço do Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "João poderá adquirir a nacionalidade brasileira mediante naturalização extraordinária."
+    },
+    {
+     "letra": "C",
+     "texto": "João será brasileiro nato caso venha a residir no Brasil e opte, após a maioridade, pela nacionalidade brasileira."
+    },
+    {
+     "letra": "D",
+     "texto": "João será brasileiro naturalizado caso resida no Brasil por mais de 15 anos ininterruptos."
+    },
+    {
+     "letra": "E",
+     "texto": "João dependerá de tratado internacional para adquirir a nacionalidade brasileira."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Nascido no exterior, de **mãe brasileira a serviço do Brasil**: nato (art. 12, I, \"b\"), sem precisar de registro ou opção.",
+    "**B)** e **D)** [ERRADAS] Não precisa de ~~naturalização~~.",
+    "**C)** [ERRADA] A opção é para quem nasceu no exterior de pais brasileiros **não** a serviço do Brasil e sem registro.",
+    "**E)** [ERRADA] Não depende de ~~tratado~~."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Pol Pen (SEAP RN)",
+   "orgao": "SEAP RN",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-bc96cced06f5",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 10
+  },
+  {
+   "enunciado": [
+    "Eleyse é filha de pai inglês e mãe brasileira e nasceu na Alemanha, quando seus pais lá estavam a turismo, não tendo sido registrada em repartição brasileira. Interessada pelo país de sua mãe, Eleyse, hoje com 25 anos de idade, fixou residência no Brasil há cinco anos ininterruptos. Nessa situação, com base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, Eleyse"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá optar pela nacionalidade brasileira somente até 10 anos após completar a maioridade, desde que faça também o registro tardio em repartição brasileira na Alemanha, caso em que será considerada brasileira nata."
+    },
+    {
+     "letra": "B",
+     "texto": "não é brasileira nata e somente se tornará brasileira por meio da naturalização, desde que ela tenha idoneidade moral."
+    },
+    {
+     "letra": "C",
+     "texto": "é brasileira nata em razão da nacionalidade de sua mãe, não tendo que fazer opção pela nacionalidade brasileira ou realizar qualquer outro ato para obtê-la."
+    },
+    {
+     "letra": "D",
+     "texto": "não é brasileira nata, não poderá optar pela nacionalidade brasileira nem se naturalizar brasileira, pois não está há mais de quinze anos ininterruptos no Brasil."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá optar pela nacionalidade brasileira e, caso o faça, será considerada brasileira nata."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Filha de mãe brasileira, nascida no exterior, sem registro: se vier a residir no Brasil e **optar**, a qualquer tempo, após a maioridade, é **nata** (art. 12, I, \"c\").",
+    "**A)** [ERRADA] A opção é **a qualquer tempo**, sem ~~prazo de 10 anos~~.",
+    "**B)** e **D)** [ERRADAS] Ela pode ser nata pela opção.",
+    "**C)** [ERRADA] Sem registro, ~~não é nata automaticamente~~: precisa residir e optar."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Leg (CM Pres Prudente)",
+   "orgao": "CM Pres Prudente",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-2ab065609c5b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 11
+  },
+  {
+   "enunciado": [
+    "Daniela é filha de italianos e nasceu no Brasil quando seus pais aqui estavam visitando seus avós. Nicole, filha de brasileiros, nasceu na Alemanha quando seus pais lá estavam a serviço do Brasil. Considerando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Daniela e Nicole são brasileiras natas e, se também tiverem outra nacionalidade, podem fazer pedido expresso da perda da nacionalidade brasileira perante autoridade brasileira competente."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Nicole é brasileira nata e, se tiver também outra nacionalidade, pode fazer pedido expresso da perda da nacionalidade brasileira perante autoridade brasileira competente."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas Daniela é brasileira nata e pode fazer pedido expresso da perda da nacionalidade brasileira perante autoridade brasileira competente, independentemente de ter também outra nacionalidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Daniela e Nicole são brasileiras natas e podem fazer pedido expresso da perda da nacionalidade brasileira perante autoridade brasileira competente, independentemente de terem também outra nacionalidade."
+    },
+    {
+     "letra": "E",
+     "texto": "Daniela e Nicole são brasileiras natas e, por esse motivo, não podem fazer pedido expresso da perda da nacionalidade brasileira perante autoridade brasileira competente, independentemente de terem também outra nacionalidade."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Daniela (solo brasileiro, pais não estavam a serviço da Itália) e Nicole (pais a serviço do Brasil) são natas. Podem pedir a perda, **ressalvadas situações que acarretem apatridia** (art. 12, § 4º, II): por isso é preciso ter outra nacionalidade.",
+    "**B)** e **C)** [ERRADAS] As duas são natas.",
+    "**D)** [ERRADA] A perda ~~independe de outra nacionalidade~~ errado: não pode gerar **apatridia**.",
+    "**E)** [ERRADA] Elas **podem** pedir a perda."
+   ],
+   "banca": "FCC",
+   "cargo": "CI (CM P Prudente)",
+   "orgao": "CM Pres Prudente",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-6a016a0359f7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 12
+  },
+  {
+   "enunciado": [
+    "Izaú nasceu no Brasil, quando seus pais, alemães, aqui estavam para visitar seus parentes que moravam no Brasil. Erica nasceu no Chile, quando seus pais, brasileiros, lá residiam, pois seu pai estava ali a serviço do Brasil. Alessandra nasceu no Brasil, quando seus pais, italianos, aqui estavam a serviço da Itália.",
+    "Nessa situação, considerando apenas as informações fornecidas, em conformidade com a Constituição Federal de 1988,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas Erica é brasileira nata."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Izaú é brasileiro nato."
+    },
+    {
+     "letra": "C",
+     "texto": "Izaú, Erica e Alessandra são brasileiros natos."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas Izaú e Erica são brasileiros natos."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas Izaú e Alessandra são brasileiros natos."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Izaú é nato (solo, pais em visita). Erica é nata (pai a serviço do Brasil). Alessandra **não** é nata (pais a serviço da **Itália**, seu país).",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] Erram na situação de algum deles."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag FRT (ARTESP) - Sem Área",
+   "orgao": "ARTESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-4d0baf95f48c",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 13
+  },
+  {
+   "enunciado": [
+    "Osvald e Lilly, ingleses, estavam residindo no Brasil a serviço da Itália, quando Nicole nasceu.",
+    "Nessa situação, com base apenas nas informações fornecidas, de acordo com a Constituição Federal de 1988, Nicole"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é brasileira nata, mas poderá se naturalizar brasileira se residir no Brasil por, pelo menos, quinze anos ininterruptos e não tiver condenação penal."
+    },
+    {
+     "letra": "B",
+     "texto": "não é brasileira nata, pois seus pais aqui estavam a serviço da Itália."
+    },
+    {
+     "letra": "C",
+     "texto": "não é brasileira nata, pois seus pais são ingleses."
+    },
+    {
+     "letra": "D",
+     "texto": "é brasileira nata, pois nasceu no Brasil e seus pais não estavam aqui a serviço de seu país de origem."
+    },
+    {
+     "letra": "E",
+     "texto": "não é brasileira nata, mas poderá se naturalizar brasileira se residir no Brasil por um ano ininterrupto e tiver idoneidade moral."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Pais ingleses a serviço da **Itália** não estão a serviço do **seu** país: Nicole é nata.",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] Partem da premissa de que ela não é nata."
+   ],
+   "banca": "FCC",
+   "cargo": "TLegis (ALMS) - Administrativa",
+   "orgao": "ALMS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-6cf32f07361b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 14
+  },
+  {
+   "enunciado": [
+    "Mafalda nasceu na França enquanto sua mãe, brasileira, lá estava a serviço da República Federativa do Brasil. Como passou a maior parte de sua vida nesse outro país e já tendo adquirido a nacionalidade francesa, Mafalda não tem interesse na nacionalidade brasileira, pois não pretende vir a morar no Brasil.",
+    "Com base apenas nas informações fornecidas, de acordo com a Constituição Federal, Mafalda é"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "brasileira naturalizada, e não poderá perder a nacionalidade brasileira, salvo por sentença judicial, em virtude de atentado contra a ordem constitucional."
+    },
+    {
+     "letra": "B",
+     "texto": "estrangeira, não possuindo, portanto, a nacionalidade brasileira."
+    },
+    {
+     "letra": "C",
+     "texto": "brasileira nata e, portanto, não poderá ter declarada a perda de sua nacionalidade brasileira, em hipótese alguma."
+    },
+    {
+     "letra": "D",
+     "texto": "brasileira nata, mas poderá fazer pedido expresso de perda da nacionalidade brasileira, perante autoridade brasileira competente."
+    },
+    {
+     "letra": "E",
+     "texto": "brasileira naturalizada, e poderá ter cancelada sua naturalização por sentença judicial."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Mafalda é nata (mãe a serviço do Brasil). Adquirir a nacionalidade francesa não a faz perder a brasileira (EC 131/2023), mas ela pode fazer **pedido expresso** de perda.",
+    "**A)** e **E)** [ERRADAS] Ela não é ~~naturalizada~~.",
+    "**B)** [ERRADA] Ela ~~não é estrangeira~~.",
+    "**C)** [ERRADA] Ela **pode** pedir a perda."
+   ],
+   "banca": "FCC",
+   "cargo": "Of (PM AP) - Combatente",
+   "orgao": "PM AP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-103214a0ef76",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 15
+  },
+  {
+   "enunciado": [
+    "Para responder à questão, considere a Constituição Federal de 1988.",
+    "Marcel nasceu no Brasil enquanto seus pais, estrangeiros, estavam aqui para tratar de assuntos familiares, já que possuíam alguns parentes neste País. Atingida a maioridade, Marcel deseja viver no Brasil, estudar Direito e se tornar Ministro do Supremo Tribunal Federal. Considerando apenas as informações fomecidas, Marcel"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá vir a exercer o cargo que deseja, ainda que não se naturalize brasileiro, pois para se tomar Ministro do Supremo Tribunal Federal não é necessário ter a nacionalidade brasileira, bastando residir no Brasil por, pelo menos, 15 anos ininterruptos."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá vir a exercer o cargo que deseja, por ser brasileiro nato."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá vir a exercer o cargo que deseja, por não ser brasileiro nato."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá vir a exercer o cargo que deseja apenas se se naturalizar brasileiro, uma vez que é estrangeiro."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá vir a exercer o cargo que deseja, ainda que não se naturalize brasileiro, pois para se tomar Ministro do Supremo Tribunal Federal nao é necessário ter a nacionalidade brasileira, bastando residir no Brasil por, pelo menos, 5 anos ininterruptos."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Marcel nasceu no Brasil de pais estrangeiros que não estavam a serviço de seu país: é nato e pode ser Ministro do STF.",
+    "**A)** e **E)** [ERRADAS] Ministro do STF **exige** ser brasileiro nato.",
+    "**C)** e **D)** [ERRADAS] Ele **é** nato."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRF4 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRF 4",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-6dfc03ae1060",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 16
+  },
+  {
+   "enunciado": [
+    "Para responder a questão, considere a Constituição Federal de 1988.",
+    "Robson, brasileiro, trabalha no exterior, a serviço do Brasil, onde reside com sua esposa, Gertrudes, que não é brasileira. Nesse país estrangeiro nasceram os filhos do casal: Franciso e Melissa. Alguns anos após o nascimento dos filhos, Robson adquiriu a nacionalidade do país em que reside e, por conta disso, não quer mais ter a nacionalidade brasileira. Já Franciso e Melissa desejam estudar no Brasil quando atingirem a maioridade, sendo a pretensão de Francisco se tornar Ministro do Supremo Tribunal Federal e a de Melissa se tornar Ministra do Superior Tribunal de Justiça.",
+    "Nessa situação, com base apenas nas informações fornecidas, Robson"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "poderá ter declarada a perda da nacionalidade brasileira se fizer pedido expresso perante autoridade brasileira competente, e apenas Melissa poderá exercer o cargo que pretende, não podendo Francisco se tornar Ministro do Supremo Tribunal Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá ter declarada a perda da nacionalidade brasileira se fizer pedido expresso perante autoridade brasileira competente, e Franciso e Melissa não poderão exercer os cargos que pretendem."
+    },
+    {
+     "letra": "C",
+     "texto": "não poderá ter declarada a perda da nacionalidade brasileira, pois é brasileiro nato, e Franciso e Melissa poderão exercer os cargos que pretendem."
+    },
+    {
+     "letra": "D",
+     "texto": "não poderá ter declarada a perda da nacionalidade brasileira, pois é brasileiro nato, e Franciso e Melissa não poderão exercer os cargos que pretendem."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá ter declarada a perda da nacionalidade brasileira se fizer pedido expresso perante autoridade brasileira competente, e Franciso e Melissa poderão exercer os cargos que pretendem."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Robson pode pedir a perda (pedido expresso). Francisco e Melissa são natos (pai a serviço do Brasil): Francisco pode ser Ministro do STF (privativo de nato) e Melissa Ministra do STJ (não é privativo de nato).",
+    "**A)** e **B)** [ERRADAS] Os filhos **podem** exercer os cargos.",
+    "**C)** e **D)** [ERRADAS] Robson **pode** pedir a perda."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT15 - Judiciária/Sem Especialidade",
+   "orgao": "TRT 15",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-eded91aa4999",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 17
+  },
+  {
+   "enunciado": [
+    "Santiago, filho de chilenos, nasceu no Brasil quando os seus pais aqui estavam visitando amigos brasileiros. Ariane, filha de brasileiros, nasceu no México quando seus pais lá estavam a serviço do Brasil. Mariela, filha de brasileiros, nasceu na Alemanha quando seus pais lá estavam passando férias, tendo sido registrada em repartição brasileira competente. Santiago, Ariane e Mariela desejam um dia ser Presidente da República no Brasil. Com base apenas nas informações fornecidas, desde que cumpridos os requisitos legais,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas Mariela poderá exercer o cargo que pretende."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Santiago e Mariela poderão exercer o cargo que pretendem."
+    },
+    {
+     "letra": "C",
+     "texto": "apenas Ariane e Mariela poderão exercer o cargo que pretendem."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas Santiago poderá exercer o cargo que pretende."
+    },
+    {
+     "letra": "E",
+     "texto": "Santiago, Ariane e Mariela poderão exercer o cargo que pretendem."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Santiago (solo, pais em visita), Ariane (pais a serviço do Brasil) e Mariela (registrada em repartição brasileira) são natos e podem ser Presidente da República.",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] Excluem alguém que é nato."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT2 - Judiciária/Oficial de Justiça Avaliador Federal",
+   "orgao": "TRT 2",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-1214d2772df7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 18
+  },
+  {
+   "enunciado": [
+    "Douglas, filho de estrangeiros, nasceu no Brasil enquanto os seus pais aqui passavam férias. Maria Helena, filha de pais brasileiros, nasceu no estrangeiro enquanto sua mãe lá estava a serviço do Brasil. Ambos residem no Brasil, onde Douglas deseja ser oficial das Forças Armadas e Maria Helena pretende seguir carreira diplomática.",
+    "Com base apenas nas informações fornecidas, nessa situação,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "nem Douglas, nem Maria Helena poderão ocupar os cargos por eles almejados."
+    },
+    {
+     "letra": "B",
+     "texto": "Douglas e Maria Helena poderão ocupar os cargos por eles almejados apenas se se naturalizarem brasileiros."
+    },
+    {
+     "letra": "C",
+     "texto": "tanto Douglas quanto Maria Helena poderão ocupar os cargos por eles almejados."
+    },
+    {
+     "letra": "D",
+     "texto": "apenas Maria Helena poderá ocupar o cargo por ela almejado."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas Douglas poderá ocupar o cargo por ele almejado."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Douglas (solo) e Maria Helena (mãe a serviço do Brasil) são natos. Oficial das Forças Armadas e carreira diplomática são privativos de nato.",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Os dois são natos e podem."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT15 - Administrativa/Sem Especialidade",
+   "orgao": "TRT 15",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-79fb3dba1ebf",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 19
+  },
+  {
+   "enunciado": [
+    "A Constituição Federal de 1988, em seu Capítulo III, trata da nacionalidade. De acordo com o que dispõe a Constituição Federal, são brasileiros natos"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os nascidos no exterior de pais estrangeiros, desde que optem pela nacionalidade brasileira."
+    },
+    {
+     "letra": "B",
+     "texto": "os naturalizados após dez anos de residência no Brasil."
+    },
+    {
+     "letra": "C",
+     "texto": "os filhos de pais brasileiros nascidos no exterior, desde que não sejam registrados em repartição brasileira competente."
+    },
+    {
+     "letra": "D",
+     "texto": "os que automaticamente adquirirem a nacionalidade brasileira por casamento."
+    },
+    {
+     "letra": "E",
+     "texto": "os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Art. 12, I, \"a\".",
+    "**A)** [ERRADA] Filhos de pais estrangeiros nascidos no exterior ~~não optam~~ pela nacionalidade.",
+    "**B)** [ERRADA] ~~Naturalizados~~ não são natos.",
+    "**C)** [ERRADA] Nascidos no exterior de pais brasileiros são natos **se registrados** (ou se optarem), não ~~desde que não registrados~~.",
+    "**D)** [ERRADA] ~~Casamento~~ não dá nacionalidade."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ag Pol Jud (PC MS) - Escrivão de Polícia Judiciária",
+   "orgao": "PC MS",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-64d03a8c79ec",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 20
+  },
+  {
+   "enunciado": [
+    "Juan é filho de chilenos e nasceu no Brasil enquanto seus pais aqui passavam as férias. Carlos Eduardo é filho de brasileiros e nasceu no exterior enquanto sua mãe lá estava a serviço do Brasil. Katrina se naturalizou brasileira após 16 anos ininterruptos de residência no Brasil. Os três possuem o sonho de seguir a carreira diplomática no Brasil. Com base somente nas informações fornecidas, a carreira diplomática poderá ser seguida por"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Carlos Eduardo e Katrina, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "Juan, Carlos Eduardo e Katrina."
+    },
+    {
+     "letra": "C",
+     "texto": "Juan e Carlos Eduardo, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "Juan, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "Carlos Eduardo, apenas."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Juan e Carlos Eduardo são natos. Katrina é naturalizada e não pode seguir a carreira diplomática (privativa de nato).",
+    "**A)** e **B)** [ERRADAS] Katrina ~~pode~~ não pode.",
+    "**D)** e **E)** [ERRADAS] Os dois natos podem."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT6 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 6",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-fee6444e2eb1",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 21
+  },
+  {
+   "enunciado": [
+    "O direito à nacionalidade está previsto na Constituição e inclui"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, se estes não estiverem a serviço de seu país."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas estrangeiros naturalizados por decreto."
+    },
+    {
+     "letra": "C",
+     "texto": "os nascidos no Brasil, ainda que de pais estrangeiros, se estes não estiveram a serviço de seu país."
+    },
+    {
+     "letra": "D",
+     "texto": "os estrangeiros de qualquer nacionalidade, residentes no Brasil há mais de 20 anos ininterruptos e sem reincidência penal."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Art. 12, I, \"a\".",
+    "**A)** [ERRADA] Nascidos no exterior são natos se o pai ou a mãe **estiver** a serviço do Brasil (ou com registro ou opção), e não ~~se não estiverem~~.",
+    "**B)** [ERRADA] Não ~~apenas~~ naturalizados.",
+    "**D)** [ERRADA] São **mais de 15 anos** e **sem condenação penal**, não ~~20 anos~~ e ~~reincidência~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "JE TJSP",
+   "orgao": "TJ SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-f708e36f3840",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 22
+  },
+  {
+   "enunciado": [
+    "Jaime, nascido em São Paulo, foi adotado por um casal de angolanos em 2003, quando tinha apenas 6 meses de idade. Nos termos do Estatuto da Criança e do Adolescente, a adoção tem caráter constitutivo, desconstituindo o vínculo jurídico original com os genitores biológicos e constituindo o vínculo com os genitores adotivos, Desse modo, sua certidão de nascimento foi cancelada, realizando-se novo registro de nascimento, com o nome dos adotantes como genitores. Ocorre que a lei angolana não conferiu direitos de nacionalidade a Jaime, considerando-o estrangeiro. Em decorrência de entraves jurídico-administrativos e desentendimentos com seus genitores, Jaime não teve seu visto de permanência em Angola renovado e foi devolvido ao Brasil, chegando a São Paulo na última semana sem se identificar com a cultura brasileira ou com os costumes, muito embora tenha vivido, até então, em país de lingua portuguesa. Jaime procura a Defensoria Pública, em seu atendimento itinerante a pessoas em situação de rua. Considerando exclusivamente o texto expresso da Constituição Federal, Jaime é"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apátrida, tendo em vista ter optado pela nacionalidade estrangeira."
+    },
+    {
+     "letra": "B",
+     "texto": "brasileiro naturalizado provisoriamente, em decorrência de radicação precoce."
+    },
+    {
+     "letra": "C",
+     "texto": "brasileiro naturalizado, tendo em vista ser originário de país de língua portuguesa."
+    },
+    {
+     "letra": "D",
+     "texto": "quase-nacional, aplicando-se o estatuto da reciprocidade decorrente da adoção."
+    },
+    {
+     "letra": "E",
+     "texto": "brasileiro nato, independentemente de qualquer condição."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Jaime nasceu em São Paulo. Pelo critério do **solo** (art. 12, I, \"a\"), é brasileiro nato. A adoção por estrangeiros não tira essa nacionalidade, e a CF não prevê perda por esse motivo.",
+    "**A)** [ERRADA] Ele não ~~optou~~ por nada e não é apátrida.",
+    "**B)**, **C)** e **D)** [ERRADAS] Ele ~~não é naturalizado~~ nem ~~quase-nacional~~."
+   ],
+   "banca": "FCC",
+   "cargo": "AnaDP (DPE SP)",
+   "orgao": "DPE SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-f0ffe44ea30a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 23
+  },
+  {
+   "enunciado": [
+    "Suponha que Gabriela e Marcelo são brasileiros naturalizados e que, há 20 (vinte) anos, se mudaram de São Paulo e foram, com animus definitivo, morar em Bordeaux, na França. Após um ano na nova residência, eles tiveram uma filha, Carolina, que não foi registrada na repartição brasileira competente, e que se mudou para o Brasil há um ano, com o fim de residir com sua avó, no Município de Campinas. Com base na situação hipotética apresentada e no disposto na Constituição Federal, é correto afirmar que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Carolina será considerada brasileira naturalizada após residir por mais de 15 (quinze) anos ininterruptos no Brasil, independentemente de requerer a nacionalidade brasileira."
+    },
+    {
+     "letra": "B",
+     "texto": "já que Carolina é filha de brasileiros naturalizados, a ela será garantida a mesma espécie de nacionalidade, não podendo concorrer ao cargo de Prefeita do Município de Campinas após completar 21 (vinte e um) anos."
+    },
+    {
+     "letra": "C",
+     "texto": "como Gabriela e Marcelo deixaram o Brasil há mais de 15 (quinze) anos, com animus definitivo, Carolina apenas será considerada brasileira naturalizada após residir no território brasileiro por, pelo menos, 10 (dez) anos."
+    },
+    {
+     "letra": "D",
+     "texto": "Carolina será considerada brasileira naturalizada, desde que seja fluente na língua portuguesa e comprove residência por 2 (dois) anos ininterruptos e idoneidade moral."
+    },
+    {
+     "letra": "E",
+     "texto": "como Carolina já reside no Brasil e já atingiu a maioridade, poderá optar, a qualquer tempo, pela nacionalidade brasileira, sendo considerada brasileira nata."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Carolina é filha de brasileiros (naturalizados também contam como \"pai brasileiro ou mãe brasileira\"), nascida no exterior e sem registro. Residindo no Brasil e sendo maior, pode **optar** e ser nata.",
+    "**A)**, **C)** e **D)** [ERRADAS] Não é caso de ~~naturalização~~.",
+    "**B)** [ERRADA] A nacionalidade dos pais ~~não se transmite como naturalizada~~: ela pode ser nata. E Prefeito exige 21 anos, mas não é privativo de nato."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Proc (Pref Campinas)",
+   "orgao": "Pref Campinas",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-39729b40db98",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 24
+  },
+  {
+   "enunciado": [
+    "Giuseppe nasceu no Brasil enquanto seus pais aqui estavam a serviço da Suíça. país de origem deles. Como cresceu e estudou no Brasil. deseja neste país permanecer ainda que seus pais retornem para Suíça, e tornar-se um dia, oficial das Forças Armadas. De acordo com a Constituição Federal, considerando apenas as informações fornecidas, Giuseppe"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é brasileiro nato e apenas poderá exercer o cargo desejado se vier a naturalizar-se brasileiro."
+    },
+    {
+     "letra": "B",
+     "texto": "é brasileiro nato mas não poderá exercer o cargo desejado por ser filho de estrangeiros."
+    },
+    {
+     "letra": "C",
+     "texto": "é brasileiro nato pois nasceu no Brasil e, por isso, poderá exercer o cargo desejado."
+    },
+    {
+     "letra": "D",
+     "texto": "não é brasileiro nato, mas poderá exercer o cargo desejado."
+    },
+    {
+     "letra": "E",
+     "texto": "não é brasileiro nato e, por isso, ainda que se naturalize brasileiro, não poderá exercer o cargo desejado."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Pais a serviço da **Suíça**, seu país: Giuseppe ~~não é nato~~. Oficial das Forças Armadas é privativo de nato: mesmo naturalizado, não poderá.",
+    "**A)** e **D)** [ERRADAS] Naturalizado ~~pode~~ não pode ser oficial.",
+    "**B)** e **C)** [ERRADAS] Ele não é nato."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Min (MPE PD) - Administrativa",
+   "orgao": "MPE PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-3eeaefe76134",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 25
+  },
+  {
+   "enunciado": [
+    "Genivaldo é filho de mãe argentina e pai brasileiro e nasceu no Brasil, enquanto seus pais aqui estavam visitando a família brasileira. Genivaldo mudou-se com seus pais para a Argentina durante seu primeiro ano de vida, mas, agora, pretende fazer faculdade no Brasil e exercer cargo de Ministro de Estado da Defesa. Com base apenas nas informações fornecidas, Genivaldo"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "deverá, para exercer o cargo que pretende, naturalizar-se brasileiro, necessitando, para tanto, residir no Brasil por um ano ininterrupto e possuir idoneidade moral."
+    },
+    {
+     "letra": "B",
+     "texto": "é brasileiro nato e poderá exercer o cargo pretendido."
+    },
+    {
+     "letra": "C",
+     "texto": "é estrangeiro e poderá exercer o cargo pretendido."
+    },
+    {
+     "letra": "D",
+     "texto": "é estrangeiro e não poderá exercer o cargo pretendido."
+    },
+    {
+     "letra": "E",
+     "texto": "deverá, para exercer o cargo que pretende, naturalizar-se brasileiro, necessitando, para tanto, residir no Brasil por mais de quinze anos ininterruptos e não possuir nenhuma condenação penal."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Genivaldo nasceu no Brasil (pais em visita): é nato e pode ser Ministro de Estado da Defesa (privativo de nato).",
+    "**A)** e **E)** [ERRADAS] Não precisa ~~naturalizar-se~~.",
+    "**C)** e **D)** [ERRADAS] Ele ~~não é estrangeiro~~."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT1 - Judiciária/Sem Especialidade",
+   "orgao": "TRT 1",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-ab5bf626a8b7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 26
+  },
+  {
+   "enunciado": [
+    "Joaquim, integrante da carreira diplomática portuguesa, prestando serviço em Angola, foi casado em primeiras núpcias com a atriz portuguesa Catarina, tendo nascido a filha Josefina. Posteriormente, Joaquim se separou e casou-se com Rúbia, tenista e brasileira naturalizada, tendo nascido da união a filha Sandra. Josefina e Sandra nasceram em Angola quando apenas o genitor estava a serviço de Portugal.",
+    "Tendo interesse que as filhas sigam a carreira diplomática, mas pela República Federativa do Brasil, assinale a alternativa correta à luz das disposições da Constituição de 1988."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Josefina pode se tornar brasileira naturalizada se comprovar idoneidade moral e vier a residir por um ano na República Federativa do Brasil, sendo permitido seguir a carreira diplomática brasileira."
+    },
+    {
+     "letra": "B",
+     "texto": "Josefina e Sandra não podem ser consideradas brasileiras natas, não sendo, assim, permitido seguir a carreira diplomática brasileira."
+    },
+    {
+     "letra": "C",
+     "texto": "Caso Sandra tenha sido registrada na repartição competente brasileira em Angola, será considerada brasileira naturalizada, podendo seguir a carreira diplomática."
+    },
+    {
+     "letra": "D",
+     "texto": "Sandra poderá seguir a carreira diplomática brasileira, se vier a residir no Brasil e optar, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira."
+    },
+    {
+     "letra": "E",
+     "texto": "Josefina e Sandra podem seguir a carreira diplomática brasileira se adquirirem a nacionalidade brasileira e houver reciprocidade em favor dos brasileiros, exigida residência permanente no Brasil."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Sandra é filha de **mãe brasileira** (naturalizada) e nasceu no exterior. Se vier a residir no Brasil e optar após a maioridade, será **nata** e poderá seguir a carreira diplomática.",
+    "**A)** [ERRADA] Josefina não tem pai nem mãe brasileiros. Mesmo naturalizada, ~~poderia seguir~~ a carreira diplomática não: é privativa de nato.",
+    "**B)** [ERRADA] Sandra **pode** ser nata.",
+    "**C)** [ERRADA] Com registro, ela seria ~~naturalizada~~ **nata**.",
+    "**E)** [ERRADA] Reciprocidade é regra do **português** equiparado (art. 12, § 1º), que não alcança cargos privativos de nato."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Esc (TJ SP)",
+   "orgao": "TJ SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-084e9c81a332",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 27
+  },
+  {
+   "enunciado": [
+    "Considere a ConstituiçãoFederal de 1988 para responder à questão.",
+    "Jamil, filho de pais italianos, nasceu no Brasil quando seus genitores aqui no Brasil passavam suas férias. Verônica, filha de pais alemães, nasceu no Brasil quando sua mãe aqui residia, pois estava a serviço de seu país, ou seja, da Alemanha, Priscila, filha de pais brasileiros, nasceu na Bélgica quando seu pai ali estava a serviço do Brasil.",
+    "Com base somente nas informações fornecidas:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Verônica, apenas, é brasileira nata."
+    },
+    {
+     "letra": "B",
+     "texto": "Jamil, apenas, é brasileiro nato,"
+    },
+    {
+     "letra": "C",
+     "texto": "Jamil, Verônica e Priscila são brasileiros natos."
+    },
+    {
+     "letra": "D",
+     "texto": "Jamil e Verônica, apenas, são brasileiros natos."
+    },
+    {
+     "letra": "E",
+     "texto": "Jamil e Priscila, apenas, são brasileiros natos."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Jamil é nato (pais em férias). Priscila é nata (pai a serviço do Brasil). Verônica **não** (mãe a serviço da **Alemanha**).",
+    "**A)**, **C)** e **D)** [ERRADAS] Verônica ~~é nata~~ não.",
+    "**B)** [ERRADA] Priscila também é nata."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT1 - Judiciária/Oficial de Justiça Avaliador Federal",
+   "orgao": "TRT 1",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-c0e2eec531cc",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 28
+  },
+  {
+   "enunciado": [
+    "Estela nasceu no Brasil quando seus pais, estrangeiros, nascidos no Chile, residiam no Brasil e trabalhavam como vendedores em uma loja de roupas. Quando Estela tinha cinco anos de idade, seus pais decidiram voltar ao país de origem deles e, algum tempo depois de deixarem o Brasil e chegarem no Chile, onde continuaram trabalhando como vendedores de roupas, nasceu Joshua, irmão da Estela. Estela e Joshua desejam vir morar no, Brasil para se tornarem, após preenchidos os requisitos necessários, Ministros do Supremo Tribunal Federal. Considerando apenas as informações fornecidas,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Estela e Joshua não são brasileiros natos e, por isso, não poderão exercer o cargo que desejam."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Estela é brasileira nata e poderá vir a exercer o cargo que deseja."
+    },
+    {
+     "letra": "C",
+     "texto": "Estela e Joshua não são brasileiros natos, mas poderão exercer o cargo que desejam independentemente de naturalização."
+    },
+    {
+     "letra": "D",
+     "texto": "Estela e Joshua são brasileiros natos e poderão vir a exercer o cargo que desejam."
+    },
+    {
+     "letra": "E",
+     "texto": "apenas Estela é brasileira nata, podendo exercer o cargo que deseja, sendo que Joshua, para exercê-lo, deverá se naturalizar brasileiro."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Estela nasceu no Brasil (pais não estavam a serviço do Chile): nata, pode ser Ministra do STF. Joshua nasceu no **Chile** de pais **chilenos**: não é brasileiro.",
+    "**A)** [ERRADA] Estela **é** nata.",
+    "**C)** [ERRADA] Ministro do STF ~~independe~~ exige ser nato.",
+    "**D)** [ERRADA] Joshua não é nato.",
+    "**E)** [ERRADA] Mesmo naturalizado, Joshua ~~poderia~~ não poderia ser Ministro do STF."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT6 - Judiciária/\"Sem Especialidade",
+   "orgao": "TRT 6",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-480f3fd6d930",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 29
+  },
+  {
+   "enunciado": [
+    "Considere que John é inglês e Maria é brasileira, que são casados e moraram em São Paulo durante dez anos. No entanto, mudaram-se para Londres, na Inglaterra, e lá tiveram uma filha, Rose, que não foi registrada em repartição brasileira. Após completar 18 (dezoito) anos, Rose se mudou para o Brasil com o fim de empreender e agora, passados cinco anos de residência ininterrupta no Município de Ilha Solteira, deseja concorrer ao cargo de prefeita no referido município.",
+    "Com base na situação hipotética apresentada e no disposto na Constituição Federal, é correto afirmar:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "se John não tiver nenhuma condenação penal, ele deve ser considerado como brasileiro naturalizado."
+    },
+    {
+     "letra": "B",
+     "texto": "Rose será considerada brasileira naturalizada após comprovar residência ininterrupta no Brasil por dez anos e fluência na língua portuguesa."
+    },
+    {
+     "letra": "C",
+     "texto": "se o casamento de John e Maria tiver ocorrido no Brasil e houver comprovação de que John possui fluência na língua portuguesa, ele deve ser considerado como brasileiro naturalizado."
+    },
+    {
+     "letra": "D",
+     "texto": "se Rose optar pela nacionalidade brasileira, ela será considerada como brasileira nata, podendo concorrer ao cargo de prefeita, se preenchidos os demais requisitos."
+    },
+    {
+     "letra": "E",
+     "texto": "como é brasileira naturalizada, Rose poderá concorrer ao cargo de Prefeita de Ilha Solteira, desde que tenha vinte e cinco anos completos e preencha os demais requisitos."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Rose é filha de mãe brasileira, nascida no exterior, sem registro, e reside no Brasil após a maioridade: optando, é **nata**. Pode ser prefeita (exige 21 anos, art. 14, § 3º, VI, \"c\").",
+    "**A)** e **C)** [ERRADAS] John ~~não se naturaliza automaticamente~~: naturalização depende de requerimento.",
+    "**B)** e **E)** [ERRADAS] Rose não é ~~naturalizada~~. E prefeito exige ~~25~~ **21** anos."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ass Soc (UNESP) - Assistência e Permanência Estudantil",
+   "orgao": "UNESP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-e600e516f170",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 30
+  },
+  {
+   "enunciado": [
+    "Considere:",
+    "I. Josué nasceu no estrangeiro enquanto sua mãe, brasileira nata, estava lá a serviço do Brasil, tendo Josué adquirido a nacionalidade desse país onde nasceu.",
+    "II. Laura estava na Itália, onde vivia com seu marido João, quando o filho do casal, Igor, nasceu. Nessa época, João, brasileiro nato, não trabalhava, e Laura, alemã, estava na Itália a serviço da Alemanha, seu país de origem. Igor não foi registrado em repartição brasileira competente e não pretende residir no Brasil.",
+    "Com base apenas nas informações fornecidas, nessas situações, de acordo com a Constituição Federal de 1988, Josué"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "e Igor são estrangeiros, sendo que ambos podem tornar-se brasileiros naturalizados se cumpridos os requisitos previstos em lei."
+    },
+    {
+     "letra": "B",
+     "texto": "e Igor são brasileiros natos e, por essa razão, não poderão perder a nacionalidade brasileira."
+    },
+    {
+     "letra": "C",
+     "texto": "é brasileiro nato, podendo ter declarada a perda da nacionalidade brasileira se fizer pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente. Igor não é brasileiro nato."
+    },
+    {
+     "letra": "D",
+     "texto": "é brasileiro nato e, por essa razão, não poderá perder a nacionalidade brasileira. Igor é estrangeiro, podendo vir a tornar- se brasileiro naturalizado se cumpridos os requisitos previstos em lei."
+    },
+    {
+     "letra": "E",
+     "texto": "e Igor são brasileiros natos e poderão ter declarada a perda da nacionalidade brasileira se fizerem pedido expresso de perda dessa nacionalidade perante autoridade brasileira competente."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Josué é nato (mãe a serviço do Brasil) e pode pedir a perda. Igor é filho de **pai brasileiro**, nasceu no exterior, não foi registrado e não pretende residir no Brasil: **não é nato** (só seria se fosse registrado ou viesse morar e optar).",
+    "**A)** [ERRADA] Josué ~~é estrangeiro~~ não.",
+    "**B)** e **E)** [ERRADAS] Igor ~~é nato~~ não (ainda).",
+    "**D)** [ERRADA] Josué **pode** perder por pedido expresso. (Lembre: a mãe de Igor estar a serviço da **Alemanha** é irrelevante para a nacionalidade brasileira.)"
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (UNICAMP)",
+   "orgao": "UNICAMP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-ad2280245edc",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 31
+  },
+  {
+   "enunciado": [
+    "Considere a Constituição Federal de 1988 para responder à questão.",
+    "Isabela nasceu em Luxemburgo quando sua mãe, brasileira, lá estava a serviço do Brasil. Matteo nasceu no Brasil quando sua mãe, italiana, aqui estava a serviço da Itália. Rubens nasceu na África do Sul, quando seus pais, brasileiros, lá estavam visitando parentes, tendo sido registrado em repartição brasileira competente. Considerando apenas as informações fornecidas, o cargo de Ministro do Supremo Tribunal Federal pode ser ocupado por"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Rubens, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "Matteo, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "Isabela e Rubens, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "Isabela, Matteo e Rubens."
+    },
+    {
+     "letra": "E",
+     "texto": "Matteo e Rubens, apenas."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Isabela (mãe a serviço do Brasil) e Rubens (registrado em repartição brasileira) são natos. Matteo **não** (mãe a serviço da Itália).",
+    "**A)** [ERRADA] Isabela também pode.",
+    "**B)**, **D)** e **E)** [ERRADAS] Matteo ~~é nato~~ não."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT1 - Administrativa/Sem Especialidade",
+   "orgao": "TRT 1",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-584115422974",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 32
+  },
+  {
+   "enunciado": [
+    "Relativamente ao brasileiro nato, a Constituição Federal prevê que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não será extraditado, salvo comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei."
+    },
+    {
+     "letra": "B",
+     "texto": "perderá a nacionalidade, por sentença judicial, em virtude de atentado contra a ordem constitucional e o Estado Democrático."
+    },
+    {
+     "letra": "C",
+     "texto": "terá declarada a perda da nacionalidade, se fizer pedido expresso perante autoridade brasileira competente e desde que a situação não acarrete apatridia."
+    },
+    {
+     "letra": "D",
+     "texto": "a renúncia à nacionalidade impede o interessado de readquirir a nacionalidade brasileira originária, ressalvadas situações que acarretem apatridia, nos termos da lei."
+    },
+    {
+     "letra": "E",
+     "texto": "ocupará, privativamente, os cargos de Presidente da República, Vice-Presidente da República e Senador, dentre outros elencados taxativamente."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "> CF, art. 12, § 4º Será declarada a perda da nacionalidade do brasileiro que: [...] II - fizer **pedido expresso** de perda da nacionalidade brasileira perante autoridade brasileira competente, **ressalvadas situações que acarretem apatridia**. (EC 131/2023)",
+    "**C)** [CORRETA] Pedido expresso, sem gerar apatridia.",
+    "**A)** [ERRADA] O brasileiro nato **nunca** é extraditado.",
+    "**B)** [ERRADA] O cancelamento por sentença judicial (fraude ou atentado à ordem constitucional) é do ~~nato~~ **naturalizado** (art. 12, § 4º, I).",
+    "**D)** [ERRADA] A renúncia ~~impede~~ **não impede** a reaquisição (art. 12, § 5º).",
+    "**E)** [ERRADA] ~~Senador~~ não é privativo de nato: o **Presidente do Senado** é."
+   ],
+   "banca": "FCC",
+   "cargo": "AMCI (CGM SP) - Correição",
+   "orgao": "Pref SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-4b77c0e88df6",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 33
+  },
+  {
+   "enunciado": [
+    "Irineu nasceu no pais estrangeiro \"X\" enquanto seus pais, brasileiros, nesse país residiam porque seu pai lá estava a serviço do Brasil. Aposentados, seus pais irão retornar ao Brasil e Irineu, que hoje é maior de idade e já possui a nacionalidade do pais \"X\", não deseja vir para o Brasil, nem deseja ter a nacionalidade brasileira. Nessa situação, considerando apenas as informações fornecidas, de acordo com a Constituição Federal de 1988, Irineu"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não é considerado brasileiro nato, pois não nasceu no Brasil e, portanto, não possui a nacionalidade brasileira. Se a quisesse, poderia se naturalizar brasileiro, desde que atendesse aos requisitos previstos em lei."
+    },
+    {
+     "letra": "B",
+     "texto": "é brasileiro nato, mas poderá fazer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, sendo que a renúncia da nacionalidade não o impede de readquirir sua nacionalidade brasileira originária, nos termos da lei."
+    },
+    {
+     "letra": "C",
+     "texto": "não necessita fazer qualquer renúncia expressa pois, apesar de ser considerado brasileiro nato, ao adquirir a nacionalidade do país \"X\", automaticamente perdeu a nacionalidade brasileira, podendo readquiri-la nos termos da lei."
+    },
+    {
+     "letra": "D",
+     "texto": "é brasileiro nato, mas poderá fazer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, sendo que a renúncia da nacionalidade o impede de readquirir sua nacionalidade brasileira originária."
+    },
+    {
+     "letra": "E",
+     "texto": "é brasileiro nato e, por essa razão, não poderá renunciar à nacionalidade brasileira, devendo cumprir suas obrigações como cidadão brasileiro independentemente de vir ou não a morar no Brasil."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Irineu é nato (pai a serviço do Brasil). Pode pedir a perda e, depois, readquirir a nacionalidade originária nos termos da lei (art. 12, §§ 4º e 5º).",
+    "**A)** [ERRADA] Ele **é** nato.",
+    "**C)** [ERRADA] Desde a EC 131/2023, adquirir outra nacionalidade ~~não faz perder~~ automaticamente.",
+    "**D)** [ERRADA] A renúncia ~~impede~~ não impede a reaquisição.",
+    "**E)** [ERRADA] O nato **pode** renunciar."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag Trib (SEFAZ PI) - Geral",
+   "orgao": "SEFAZ PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-4650d249e4c6",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 34
+  },
+  {
+   "enunciado": [
+    "Carla, brasileira, estava grávida e resolveu passar as férias na Itália, onde nasceu seu filho, Ademar, que não foi registrado em repartição brasileira competente. Anastácia, espanhola, sem condenação penal, vive no Brasil há 12 anos ininterruptos e, apesar de ainda não conhecer muito a língua portuguesa, quer requerer a nacionalidade brasileira. Nessa situação, considerando apenas os dados fornecidos, Ademar é brasileiro"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "naturalizado, desde que venha a residir no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira: e Anastácia poderá se naturalizar brasileira nesse momento, pois reside no Brasil há mais de dez anos ininterruptos."
+    },
+    {
+     "letra": "B",
+     "texto": "nato, desde que venha a residir no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira; e Anastácia não poderá se naturalizar brasileira nesse momento, pois reside no Brasil há menos de quinze anos ininterruptos."
+    },
+    {
+     "letra": "C",
+     "texto": "nato, ainda que não tenha sido registrado em repartição brasileira competente, pois é filho de brasileira e, por essa razão, não é necessário o preenchimento de nenhum outro requisito legal: e Anastácia não poderá se naturalizar brasileira nesse momento, pois reside no Brasil há menos de quinze anos ininterruptos."
+    },
+    {
+     "letra": "D",
+     "texto": "naturalizado, desde que venha a residir no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira: e Anastácia não poderá se naturalizar brasileira nesse momento, pois reside no Brasil há menos de quinze anos ininterruptos."
+    },
+    {
+     "letra": "E",
+     "texto": "nato, desde que venha a residir no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira; e Anastácia poderá se naturalizar brasileira nesse momento, pois reside no Brasil há mais de dez anos ininterruptos."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Ademar é nato **se** vier a residir no Brasil e optar após a maioridade. Anastácia, espanhola, não é de país de língua portuguesa e mora aqui há 12 anos: ainda **não** completou os mais de 15 anos da naturalização extraordinária.",
+    "**A)** e **D)** [ERRADAS] Ademar seria ~~naturalizado~~ não: nato.",
+    "**A)** e **E)** [ERRADAS] Não existe naturalização com ~~mais de dez anos~~ na CF.",
+    "**C)** [ERRADA] Sem registro, ~~não é nato automaticamente~~.",
+    "Atenção: a naturalização **ordinária** (fora dos países de língua portuguesa) segue a Lei de Migração (Lei 13.445/2017), que exige, em regra, 4 anos de residência e domínio do português. A CF trata da extraordinária (mais de 15 anos)."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRF3 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRF 3",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-ce70dc22c5c7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 35
+  },
+  {
+   "enunciado": [
+    "Sandra nasceu em país estrangeiro quando os seus pais, brasileiros, desfrutavam das suas férias, não tendo sido registrada em repartição brasileira competente. Sandra nunca viveu no Brasil, porém tem planos para, no futuro, aqui residir e seguir, em território nacional, carreira diplomática. Em conformidade com a Constituição Federal, nessa situação, Sandra"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "não poderá seguir a carreira diplomática em nenhuma circunstância, pois não foi registrada em repartição brasileira competente ao nascer."
+    },
+    {
+     "letra": "B",
+     "texto": "poderá seguir a carreira diplomática, pois tanto brasileiros quanto estrangeiros podem segui-la."
+    },
+    {
+     "letra": "C",
+     "texto": "poderá seguir a carreira diplomática, desde que venha a residir no Brasil e opte, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira."
+    },
+    {
+     "letra": "D",
+     "texto": "poderá seguir a carreira diplomática, pois o fato de ser filha de brasileiros a torna brasileira nata, independentemente do preenchimento de qualquer outro requisito."
+    },
+    {
+     "letra": "E",
+     "texto": "poderá seguir a carreira diplomática apenas se se naturalizar brasileira, pois a mesma é privativa de brasileiros, tanto natos quanto naturalizados."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Filha de brasileiros, nascida no exterior, sem registro: será nata se vier a residir no Brasil e optar após a maioridade. Aí pode seguir a carreira diplomática.",
+    "**A)** [ERRADA] O registro não é o único caminho: há a **opção**.",
+    "**B)** e **E)** [ERRADAS] A carreira diplomática é privativa de brasileiro **nato**.",
+    "**D)** [ERRADA] Sem registro, ~~não é nata automaticamente~~."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT7 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 7",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-3c2f5641a866",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 36
+  },
+  {
+   "enunciado": [
+    "Considere a Constituição Federal de 1988 para responder a questão",
+    "Alessandro é filho de brasileiros e nasceu na Colômbia quando os seus genitores estavam lá a serviço do Brasil. Valentino é filho de italianos e nasceu em território brasileiro quando os seus genitores estavam no Brasil a serviço da Itália, tendo ido para a Itália logo após o seu nascimento com os seus pais e lá permanecendo até hoje. Flávio é estrangeiro, originário de país africano, de língua portuguesa, e reside no Brasil há 2 anos ininterruptos, possuindo idoneidade moral. Nessa situação, considerando apenas as informações fornecidas,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "apenas Valentino é brasileiro nato."
+    },
+    {
+     "letra": "B",
+     "texto": "apenas Valentino pode se naturalizar brasileiro."
+    },
+    {
+     "letra": "C",
+     "texto": "Alessandro e Valentino são brasileiros natos, enquanto Flávio não pode se naturalizar brasileiro."
+    },
+    {
+     "letra": "D",
+     "texto": "Alessandro, Valentino e Flávio não podem se naturalizar brasileiros."
+    },
+    {
+     "letra": "E",
+     "texto": "Alessandro é brasileiro nato, Valentino não é brasileiro e Flávio pode se naturalizar brasileiro."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Alessandro é nato (pais a serviço do Brasil). Valentino não é brasileiro (pais a serviço da Itália). Flávio, de país de língua portuguesa, com mais de 1 ano de residência e idoneidade moral, **pode** se naturalizar (art. 12, II, \"a\").",
+    "**A)** e **C)** [ERRADAS] Valentino ~~é nato~~ não.",
+    "**B)**, **C)** e **D)** [ERRADAS] Flávio **pode** se naturalizar."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT20 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 20",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-462c606e0fc7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 37
+  },
+  {
+   "enunciado": [
+    "São brasileiros naturalizados"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente."
+    },
+    {
+     "letra": "B",
+     "texto": "os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira."
+    },
+    {
+     "letra": "C",
+     "texto": "os que, na forma da lei, adquiram a nacionalidade brasileira, sendo exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral."
+    },
+    {
+     "letra": "D",
+     "texto": "os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu pais."
+    },
+    {
+     "letra": "E",
+     "texto": "os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que algum deles esteja à serviço da República Federativa do Brasil."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Art. 12, II, \"a\": naturalizados, exigidos dos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral.",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Descrevem hipóteses de brasileiros ~~naturalizados~~ **natos** (art. 12, I, \"a\", \"b\" e \"c\")."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag Ap (MPE AM) - Administrativo",
+   "orgao": "MPE AM",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Espécies de Nacionalidade (Brasileiros Natos e Naturalizados)",
+   "tipo": "ME",
+   "id": "q-573526c527bd",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "12",
+    "ate": "12"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "12"
+    }
+   ],
+   "ordem": 38
+  }
+ ]
+}

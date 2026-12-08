@@ -1,0 +1,2736 @@
+{
+ "id": "pss-const-1-principios-0d7d4d08",
+ "titulo": "Constitucional 1 - Princípios Fundamentais (comentado)",
+ "materia": "Direito Constitucional",
+ "versao": "2026-12-08",
+ "assuntos": [
+  "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)"
+ ],
+ "observacao": "Questões comentadas (PSS Ministério da Saúde 2027).",
+ "questoes": [
+  {
+   "enunciado": [
+    "O modelo de democracia da Constituição Federal de 1988 reconhece"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "o Conselho da República e as Forças Armadas como órgãos legitimados para solucionar crises institucionais e impasses entre os poderes constituídos; reconhece o direito fundamental de dizer \"não\" e respeita os direitos da minoria em concorrência com os da maioria."
+    },
+    {
+     "letra": "B",
+     "texto": "que os mecanismos representativos prevalecem sobre o exercício direto do poder pelo seu titular; respeita os direitos da minoria e reconhece as identidades coletivas sociais e culturais."
+    },
+    {
+     "letra": "C",
+     "texto": "que o poder que emana do povo não se autolimita e é exercido por meio de processos políticos majoritários, cabendo às minorias o respeito à vontade da maioria assim expressada; prevê mecanismos participativos e representativos de fiscalização do governo."
+    },
+    {
+     "letra": "D",
+     "texto": "o Supremo Tribunal Federal como guardião da Constituição, sendo assim um poder moderador entre a esfera pública e a sociedade civil; garante ações afirmativas e políticas públicas que visam à inclusão social, econômica e cultural."
+    },
+    {
+     "letra": "E",
+     "texto": "o direito fundamental de dizer \"não\"; respeita os direitos da minoria; prevê mecanismos participativos e representativos de fiscalização do governo e garante ações afirmativas e políticas públicas que visam à inclusão social, econômica e cultural."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "Questão de **doutrina** sobre o modelo democrático da CF/88: democracia **participativa e representativa**, com respeito às **minorias** (o \"direito de dizer não\", de discordar) e **ações afirmativas** para a inclusão social.",
+    "**E)** [CORRETA] Reúne os quatro traços: direito de dizer \"não\", respeito às minorias, mecanismos participativos e representativos de fiscalização e ações afirmativas.",
+    "**A)** [ERRADA] O Conselho da República e as Forças Armadas ~~não são órgãos legitimados para solucionar impasses entre os Poderes~~. Não existe \"poder moderador\" na CF/88.",
+    "**B)** [ERRADA] Os mecanismos representativos ~~não prevalecem~~ sobre o exercício direto: o art. 1º, parágrafo único, coloca os dois lado a lado (\"por meio de representantes eleitos **ou diretamente**\").",
+    "**C)** [ERRADA] O poder ~~não se autolimita~~ e as minorias ~~não ficam submetidas~~ à maioria: democracia constitucional protege direitos das minorias contra a maioria.",
+    "**D)** [ERRADA] O STF é o guardião da Constituição (art. 102), mas ~~não é poder moderador~~.",
+    "> CF, art. 1º, parágrafo único. Todo o poder emana do povo, que o exerce **por meio de representantes eleitos ou diretamente**, nos termos desta Constituição."
+   ],
+   "banca": "FCC",
+   "cargo": "Proc (ALERR)",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-550592755e21",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 1
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988, um Estado Democrático de Direitos deve assegurar:",
+    "I. Igualdade.",
+    "II. Justiça social.",
+    "III. Segurança.",
+    "IV, Direitos sociais e coletivos.",
+    "V. Desenvolvimento.",
+    "Está correto o que se afirma APENAS em"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "III, IV e V."
+    },
+    {
+     "letra": "B",
+     "texto": "I e IV."
+    },
+    {
+     "letra": "C",
+     "texto": "I, III e V."
+    },
+    {
+     "letra": "D",
+     "texto": "II, III e V."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "A banca cobrou o **Preâmbulo** da CF, que lista os valores supremos do Estado Democrático.",
+    "> CF, Preâmbulo: \"...instituir um Estado Democrático, destinado a assegurar o exercício dos **direitos sociais e individuais**, a **liberdade**, a **segurança**, o **bem-estar**, o **desenvolvimento**, a **igualdade** e a **justiça** como valores supremos...\"",
+    "**I. Igualdade** [CORRETA] Está no Preâmbulo.",
+    "**II. Justiça social** [ERRADA] O Preâmbulo fala em \"justiça\", e não em ~~justiça social~~.",
+    "**III. Segurança** [CORRETA] Está no Preâmbulo.",
+    "**IV. Direitos sociais e coletivos** [ERRADA] O Preâmbulo diz direitos \"sociais e **individuais**\", e não ~~coletivos~~.",
+    "**V. Desenvolvimento** [CORRETA] Está no Preâmbulo.",
+    "Dica: a banca troca **uma palavra** (individuais por coletivos; justiça por justiça social). Leia o Preâmbulo em voz alta pelo menos uma vez."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana Leg (ALERR) - Assistente Social",
+   "orgao": "ALERR",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-4db5c01420c5",
+   "area": "",
+   "vinculo": null,
+   "resolucaoFormato": "rica",
+   "ordem": 2
+  },
+  {
+   "enunciado": [
+    "Dentre os princípios fundamentais da República Federativa do Brasil, estão aqueles que regem suas relações internacionais.",
+    "Nesse contexto, encontra-se o princípio da autodeterminação dos povos, que consiste"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "na diretriz que coloca a proteção da dignidade e das liberdades fundamentais da pessoa humana como um valor central e prioritário nas relações exteriores e na ordem interna."
+    },
+    {
+     "letra": "B",
+     "texto": "no direito que cada povo tem de escolher livremente seu sistema de governo, seu desenvolvimento econômico, social e cultural, sem qualquer interferência externa."
+    },
+    {
+     "letra": "C",
+     "texto": "na obrigação de um Estado de não se imiscuir nos assuntos internos de outro Estado, respeitando sua soberania e jurisdição doméstica."
+    },
+    {
+     "letra": "D",
+     "texto": "no dever de buscar a resolução de controvérsias internacionais por meios diplomáticos e negociados, como a mediação e a arbitragem, em detrimento do uso da força."
+    },
+    {
+     "letra": "E",
+     "texto": "no postulado de que todos os Estados, independentemente de seu poderio militar ou econômico, possuem os mesmos direitos e deveres perante o direito internacional."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "A **autodeterminação dos povos** (art. 4º, III) é o direito de cada povo decidir livremente seu destino político, econômico, social e cultural.",
+    "**B)** [CORRETA] É exatamente esse o conceito.",
+    "**A)** [ERRADA] Descreve a ~~prevalência dos direitos humanos~~ (art. 4º, II).",
+    "**C)** [ERRADA] Descreve a ~~não intervenção~~ (art. 4º, IV).",
+    "**D)** [ERRADA] Descreve a ~~solução pacífica dos conflitos~~ (art. 4º, VII).",
+    "**E)** [ERRADA] Descreve a ~~igualdade entre os Estados~~ (art. 4º, V).",
+    "Dica: a FCC gosta de dar o **conceito** de cada inciso do art. 4º. Autodeterminação = o povo escolhe; não intervenção = o Estado não se mete no outro."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Adm (PM SP)",
+   "orgao": "PM SP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-0fcf8753e60a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 3
+  },
+  {
+   "enunciado": [
+    "Em relação aos princípios fundamentais previstos na Constituição da República Federativa do Brasil de 1988, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A soberania constitui fundamento da República Federativa do Brasil e manifesta-se tanto na ordem interna quanto na independência do Estado perante outros Estados."
+    },
+    {
+     "letra": "B",
+     "texto": "O pluralismo político corresponde ao dever de representação proporcional de todos os partidos políticos na composição dos Poderes da República."
+    },
+    {
+     "letra": "C",
+     "texto": "A cidadania consiste em atributo reservado aos brasileiros natos, constituindo requisito para o exercício dos direitos políticos."
+    },
+    {
+     "letra": "D",
+     "texto": "A dignidade da pessoa humana configura objetivo fundamental da República Federal do Brasil, voltado a redução das desigualdades sociais."
+    },
+    {
+     "letra": "E",
+     "texto": "A livre iniciativa constitui principio da ordem econômica inexistindo previsão entre os fundamentos da República Federativa do Brasil."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] A **soberania** é fundamento (art. 1º, I) e tem duas faces: **interna** (supremacia dentro do território) e **externa** (independência perante outros Estados).",
+    "**B)** [ERRADA] Pluralismo político é a convivência de ideias e grupos diversos, e não o dever de ~~representação proporcional de todos os partidos nos Poderes~~.",
+    "**C)** [ERRADA] A cidadania ~~não é reservada aos brasileiros natos~~: naturalizados também são cidadãos e exercem direitos políticos.",
+    "**D)** [ERRADA] A dignidade da pessoa humana é **fundamento** (art. 1º, III), e não ~~objetivo~~. Reduzir desigualdades é objetivo (art. 3º, III).",
+    "**E)** [ERRADA] Os **valores sociais do trabalho e da livre iniciativa** são fundamento da República (art. 1º, IV), além de princípio da ordem econômica (art. 170).",
+    "> CF, art. 1º São fundamentos: I - a **soberania**; II - a **cidadania**; III - a **dignidade da pessoa humana**; IV - os **valores sociais do trabalho e da livre iniciativa**; V - o **pluralismo político**."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Pol Pen (SEAP RN)",
+   "orgao": "SEAP RN",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-a689d6ebe81b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 4
+  },
+  {
+   "enunciado": [
+    "Em conformidade com a Constituição Federal de 1988, o Brasil rege-se nas suas relações internacionais, dentre outros, pelos seguintes princípios:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Independência nacional e intervenção, buscando a integração exclusivamente social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    },
+    {
+     "letra": "B",
+     "texto": "Repúdio ao terrorismo e não concessão de asilo político, buscando a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    },
+    {
+     "letra": "C",
+     "texto": "Prevalência dos direitos humanos e autodeterminação dos povos, buscando a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    },
+    {
+     "letra": "D",
+     "texto": "Construção de uma sociedade livre, justa e solidária e independência nacional, buscando a integração exclusivamente econômica e política dos povos da América Latina e da América Anglo-Saxônica, visando à formação de uma comunidade americana de nações."
+    },
+    {
+     "letra": "E",
+     "texto": "A dignidade da pessoa humana e a igualdade entre os Estados, buscando a integração exclusivamente econômica e política dos povos da América Latina e da América Anglo-Saxônica, visando à formação de uma comunidade americana de nações."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "> CF, art. 4º, parágrafo único. A República Federativa do Brasil buscará a **integração econômica, política, social e cultural** dos povos da **América Latina**, visando à formação de uma **comunidade latino-americana de nações**.",
+    "**C)** [CORRETA] Prevalência dos direitos humanos (II) e autodeterminação dos povos (III), com a integração completa da América Latina.",
+    "**A)** [ERRADA] O princípio é a ~~intervenção~~ **não intervenção**, e a integração não é ~~exclusivamente social e cultural~~.",
+    "**B)** [ERRADA] O inciso X é a **concessão** de asilo político, e não a ~~não concessão~~.",
+    "**D)** [ERRADA] Construir sociedade livre, justa e solidária é ~~objetivo fundamental~~ (art. 3º); e a integração é com a América Latina, não com a ~~América Anglo-Saxônica~~.",
+    "**E)** [ERRADA] Dignidade da pessoa humana é ~~fundamento~~ (art. 1º), e a integração não é ~~exclusivamente econômica e política~~.",
+    "Macete: integração com a América Latina tem **4 dimensões: econômica, política, social e cultural**. Qualquer \"exclusivamente\" está errado."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec (MPE AL) - Geral",
+   "orgao": "MPE AL",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-3b2c264ac6a0",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 5
+  },
+  {
+   "enunciado": [
+    "Uma determinada pessoa fraudou o processo de naturalização. Em relação aos princípios fundamentais da República Federativa do Brasil, é correto afirmar que ela feriu o princípio"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da soberania."
+    },
+    {
+     "letra": "B",
+     "texto": "da dignidade da pessoa humana."
+    },
+    {
+     "letra": "C",
+     "texto": "dos valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "D",
+     "texto": "da cidadania."
+    },
+    {
+     "letra": "E",
+     "texto": "do pluralismo político."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "Fraudar a naturalização é atingir o vínculo jurídico-político com o Estado, que dá acesso aos direitos políticos. Isso se liga à **cidadania** (art. 1º, II).",
+    "**D)** [CORRETA] Cidadania.",
+    "**A)** [ERRADA] ~~Soberania~~ é o poder supremo do Estado, interno e externo.",
+    "**B)** [ERRADA] ~~Dignidade da pessoa humana~~ protege o valor do ser humano, não o vínculo político.",
+    "**C)** [ERRADA] ~~Valores sociais do trabalho e da livre iniciativa~~ não têm relação com naturalização.",
+    "**E)** [ERRADA] ~~Pluralismo político~~ é a diversidade de ideias e partidos."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana RH (CM Mogi Cruzes)",
+   "orgao": "CM Mogi Cruzes",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-44811b2cf96e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 6
+  },
+  {
+   "enunciado": [
+    "Acerca dos princípios fundamentais previstos na Constituição Federal Brasileira, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Os poderes Legislativo, Executivo e Judiciário são harmônicos e dependentes entre si."
+    },
+    {
+     "letra": "B",
+     "texto": "A República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    },
+    {
+     "letra": "C",
+     "texto": "O poder emana do povo, que o exerce exclusivamente por meio de representantes eleitos pelo voto secreto e obrigatório, vedando-se seu exercício direto."
+    },
+    {
+     "letra": "D",
+     "texto": "Constituem objetivos fundamentais da República Federativa do Brasil o repúdio ao terrorismo e ao racismo."
+    },
+    {
+     "letra": "E",
+     "texto": "A República Federativa do Brasil rege-se nas suas relações internacionais, dentre outros princípios, por meio da promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Literal do art. 4º, parágrafo único.",
+    "**A)** [ERRADA] Os Poderes são **independentes** e harmônicos, e não ~~dependentes~~ (art. 2º).",
+    "**C)** [ERRADA] O povo exerce o poder por representantes **ou diretamente** (art. 1º, parágrafo único). O voto é **direto**, secreto e universal, e o exercício direto ~~não é vedado~~ (plebiscito, referendo e iniciativa popular).",
+    "**D)** [ERRADA] Repúdio ao terrorismo e ao racismo é **princípio das relações internacionais** (art. 4º, VIII), e não ~~objetivo fundamental~~.",
+    "**E)** [ERRADA] Promover o bem de todos sem preconceitos é **objetivo fundamental** (art. 3º, IV), e não ~~princípio das relações internacionais~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana Inf (UNESP) - Redes e Infraestrutura",
+   "orgao": "UNESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-50f5e4f0301b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 7
+  },
+  {
+   "enunciado": [
+    "Existem 05 (cinco) princípios no Direito Constitucional. Um deles está relacionado à participação ativa dos indivíduos na vida política, jurídica e social do país. Ele garante o direito ao voto, à fiscalização do poder público e ao exercício de direitos civis e sociais.",
+    "Trata-se do princípio"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "da soberania."
+    },
+    {
+     "letra": "B",
+     "texto": "da cidadania."
+    },
+    {
+     "letra": "C",
+     "texto": "da dignidade da pessoa humana."
+    },
+    {
+     "letra": "D",
+     "texto": "dos valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "E",
+     "texto": "do pluralismo político."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "Participar ativamente da vida política (votar, fiscalizar o poder público, exercer direitos) é a **cidadania** (art. 1º, II).",
+    "**B)** [CORRETA] Cidadania.",
+    "**A)** [ERRADA] ~~Soberania~~ é atributo do Estado, não do indivíduo.",
+    "**C)** [ERRADA] ~~Dignidade da pessoa humana~~ é o valor intrínseco do ser humano.",
+    "**D)** [ERRADA] ~~Valores sociais do trabalho e da livre iniciativa~~ se ligam à ordem econômica e social.",
+    "**E)** [ERRADA] ~~Pluralismo político~~ é a convivência de ideias e grupos diversos.",
+    "Macete dos fundamentos: **SO-CI-DI-VA-PLU** (soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa, pluralismo político)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana Tec I (CAU SP) - Gestão de Pessoas",
+   "orgao": "CAU SP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-56e1b9d27e23",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 8
+  },
+  {
+   "enunciado": [
+    "A República Federativa do Brasil constitui-se em Estado Democrático de Direito e tem como fundamentos, segundo o art. 1º da Constituição Federal:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa, e o pluralismo político."
+    },
+    {
+     "letra": "B",
+     "texto": "a soberania, a cidadania, a propriedade privada, os valores sociais do trabalho e da livre iniciativa, e o pluralismo político."
+    },
+    {
+     "letra": "C",
+     "texto": "a soberania, a cidadania, a dignidade da pessoa humana, a defesa da paz e o pluralismo político."
+    },
+    {
+     "letra": "D",
+     "texto": "a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa, e a erradicação da pobreza."
+    },
+    {
+     "letra": "E",
+     "texto": "a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa, e a garantia do desenvolvimento nacional."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Os cinco fundamentos do art. 1º, completos.",
+    "**B)** [ERRADA] ~~Propriedade privada~~ não é fundamento da República (é princípio da ordem econômica, art. 170, II).",
+    "**C)** [ERRADA] ~~Defesa da paz~~ é princípio das relações internacionais (art. 4º, VI).",
+    "**D)** [ERRADA] ~~Erradicação da pobreza~~ é objetivo fundamental (art. 3º, III).",
+    "**E)** [ERRADA] ~~Garantia do desenvolvimento nacional~~ é objetivo fundamental (art. 3º, II)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ass SA II (UNESP) - Biociências",
+   "orgao": "UNESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-ec6b872a5939",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 9
+  },
+  {
+   "enunciado": [
+    "De acordo com o disposto na Constituição Federal, o pluralismo político é um dos"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetivos fundamentais da República Federativa do Brasil, assim como a dignidade da pessoa humana."
+    },
+    {
+     "letra": "B",
+     "texto": "fundamentos da República Federativa do Brasil, assim como os valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "C",
+     "texto": "princípios que rege a República Federativa do Brasil nas suas relações internacionais, assim como a não intervenção."
+    },
+    {
+     "letra": "D",
+     "texto": "direitos fundamentais expressos na Constituição Federal, assim como a solução pacífica dos conflitos."
+    },
+    {
+     "letra": "E",
+     "texto": "fundamentos da República Federativa do Brasil, assim como a independência nacional."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Pluralismo político e valores sociais do trabalho e da livre iniciativa são **fundamentos** (art. 1º, IV e V).",
+    "**A)** [ERRADA] Pluralismo ~~não é objetivo~~, e a dignidade da pessoa humana também é fundamento.",
+    "**C)** [ERRADA] Pluralismo ~~não é princípio das relações internacionais~~ (a não intervenção é).",
+    "**D)** [ERRADA] Não está no rol do art. 5º, e solução pacífica dos conflitos é princípio das relações internacionais.",
+    "**E)** [ERRADA] ~~Independência nacional~~ é princípio das relações internacionais (art. 4º, I), não fundamento."
+   ],
+   "banca": "VUNESP",
+   "cargo": "AOp II (UNESP) - Conservação e Manutenção",
+   "orgao": "UNESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-397bffc8d99d",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 10
+  },
+  {
+   "enunciado": [
+    "Tendo em vista os princípios fundamentais que regem a República Federativa do Brasil, pode-se corretamente afirmar que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são objetivos fundamentais da República Federativa do Brasil a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político."
+    },
+    {
+     "letra": "B",
+     "texto": "todo o poder emana do povo, que o exerce unicamente por meio de representantes eleitos, nos termos da Constituição."
+    },
+    {
+     "letra": "C",
+     "texto": "são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público."
+    },
+    {
+     "letra": "D",
+     "texto": "constituem fundamentos da República Federativa do Brasil, construir uma sociedade livre, justa e solidária, garantir o desenvolvimento nacional, erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais e promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+    },
+    {
+     "letra": "E",
+     "texto": "a República Federativa do Brasil buscará a integração econômica, política, social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Literal do art. 4º, parágrafo único.",
+    "**A)** [ERRADA] Esses são os ~~objetivos~~ **fundamentos** (art. 1º).",
+    "**B)** [ERRADA] O povo exerce o poder por representantes **ou diretamente**, e não ~~unicamente~~ por representantes.",
+    "**C)** [ERRADA] Os Poderes da União são só três: Legislativo, Executivo e Judiciário. O ~~Ministério Público~~ não é Poder.",
+    "**D)** [ERRADA] Esses são os ~~fundamentos~~ **objetivos fundamentais** (art. 3º).",
+    "Dica: objetivos do art. 3º começam com **verbos** (construir, garantir, erradicar, promover). Fundamentos do art. 1º são **substantivos**."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Med (UNESP) - Medicina do Trabalho e Clínica Geral",
+   "orgao": "UNESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-75ca68006868",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 11
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal de 1988, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "constitui-se em Estado Democrático de Direito, sendo que todo poder emana do povo, que o exerce exclusivamente por meio de representantes eleitos, nos termos da Constituição Federal."
+    },
+    {
+     "letra": "B",
+     "texto": "constitui-se em Estado Democrático de Direito e tem como fundamentos: a soberania; a cidadania; a dignidade da pessoa humana; os valores sociais do trabalho e da livre iniciativa; o pluralismo político."
+    },
+    {
+     "letra": "C",
+     "texto": "rege-se nas suas relações internacionais pelos seguintes princípios: independência nacional; prevalência dos direitos humanos; intervenção; defesa da paz; concessão de asilo político; dentre outros."
+    },
+    {
+     "letra": "D",
+     "texto": "buscará, com relação aos povos da América Latina, tão-somente a integração econômica, política e social, visando à formação de uma comunidade latino- americana de nações,"
+    },
+    {
+     "letra": "E",
+     "texto": "tem, como um de seus objetivos fundamentais, garantir o desenvolvimento nacional, sendo Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Literal do art. 1º, caput e incisos.",
+    "**A)** [ERRADA] O povo exerce o poder por representantes **ou diretamente**, e não ~~exclusivamente~~ por representantes.",
+    "**C)** [ERRADA] O princípio é a **não intervenção** (art. 4º, IV), e não a ~~intervenção~~.",
+    "**D)** [ERRADA] A integração é **econômica, política, social e cultural**. Faltou a cultural, e o ~~tão-somente~~ deixa errado.",
+    "**E)** [ERRADA] O ~~Ministério Público~~ não é Poder da União (art. 2º)."
+   ],
+   "banca": "FCC",
+   "cargo": "TLegis (ALMS) - Administrativa",
+   "orgao": "ALMS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-02423dac1653",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 12
+  },
+  {
+   "enunciado": [
+    "Considere o seguinte trecho, extraído de decisão do Supremo Tribunal Federal:",
+    "“O art. [...] da Constituição assenta como um dos [...] do Estado brasileiro a [...] — que significa o poder político supremo dentro do território, e, no plano internacional, no tocante às relações da República Federativa do Brasil com outros Estados soberanos [...]. A [...], dicotomizada em interna e externa, tem na primeira a exteriorização da vontade popular [...] através dos representantes do povo no parlamento e no governo; na segunda, a sua expressão no plano internacional, por meio do presidente da República.”",
+    "À luz da Constituição Federal, o texto em destaque refere-se à"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "autodeterminação dos povos, consagrada como um dos objetivos fundamentais da República Federativa do Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "soberania, consagrada como um dos fundamentos da República Federativa do Brasil."
+    },
+    {
+     "letra": "C",
+     "texto": "separação dos poderes, consagrada como um dos princípios fundamentais do Estado brasileiro."
+    },
+    {
+     "letra": "D",
+     "texto": "igualdade entre os Estados, consagrada como um dos princípios de regência da República brasileira nas suas relações internacionais."
+    },
+    {
+     "letra": "E",
+     "texto": "independência nacional, consagrada como um dos fundamentos do Estado Democrático de Direito brasileiro."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "O trecho descreve o poder político supremo dentro do território (face interna) e a independência no plano internacional (face externa). Isso é **soberania**, fundamento do art. 1º, I.",
+    "**B)** [CORRETA] Soberania, fundamento da República.",
+    "**A)** [ERRADA] Autodeterminação dos povos é ~~objetivo fundamental~~ **princípio das relações internacionais** (art. 4º, III), e não é o conceito descrito.",
+    "**C)** [ERRADA] O texto não trata de ~~separação dos poderes~~.",
+    "**D)** [ERRADA] ~~Igualdade entre os Estados~~ é princípio das relações internacionais, não o conceito descrito.",
+    "**E)** [ERRADA] Independência nacional é ~~fundamento~~ **princípio das relações internacionais** (art. 4º, I)."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec (MPE SE) - Administrativa",
+   "orgao": "MPE SE",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-506389eff0a8",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 13
+  },
+  {
+   "enunciado": [
+    "De acordo com o previsto na Constituição Federal Brasileira, são princípios da República Federativa do Brasil em suas relações internacionais"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "sociedade livre, justa e solidária."
+    },
+    {
+     "letra": "B",
+     "texto": "desenvolvimento nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais."
+    },
+    {
+     "letra": "D",
+     "texto": "igualdade entre os Estados."
+    },
+    {
+     "letra": "E",
+     "texto": "promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] **Igualdade entre os Estados** é princípio das relações internacionais (art. 4º, V).",
+    "**A)**, **B)**, **C)** e **E)** [ERRADAS] São todos ~~objetivos fundamentais~~ do art. 3º (construir sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza; promover o bem de todos).",
+    "Os 10 princípios das relações internacionais (art. 4º): independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, **igualdade entre os Estados**, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos e concessão de asilo político."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ass SA II (UNESP) - Biblioteca",
+   "orgao": "UNESP",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-5b71b0fd0dc6",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 14
+  },
+  {
+   "enunciado": [
+    "Os fundamentos da República Federativa do Brasil estão arrolados no Artigo 1º da Constituição Federal; são os pilares do nosso ordenamento jurídico. Nesse sentido, assinale a alternativa que descreve corretamente o princípio constitucional do pluralismo político."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Demonstra o compromisso do legislador constituinte com o povo. Busca-se que a participação popular nas decisões políticas do Estado seja crescente, o que é garantido ao longo do texto constitucional por meio do voto, da iniciativa popular das leis e de outros instrumentos."
+    },
+    {
+     "letra": "B",
+     "texto": "O Estado é capitalista, e o trabalho é um valor de nossa sociedade, merecendo até mesmo a posição de direito social."
+    },
+    {
+     "letra": "C",
+     "texto": "O Estado brasileiro não se subordina a nenhum outro, tanto na ordem internacional quanto na ordem interna."
+    },
+    {
+     "letra": "D",
+     "texto": "Garante a inclusão dos diferentes grupos sociais no processo político nacional, outorgando aos cidadãos liberdade de convicção filosófica e política."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] **Pluralismo político** é a garantia de inclusão de grupos diversos, com liberdade de convicção filosófica e política.",
+    "**A)** [ERRADA] Descreve a ~~cidadania~~ (participação popular crescente).",
+    "**B)** [ERRADA] Descreve os ~~valores sociais do trabalho e da livre iniciativa~~.",
+    "**C)** [ERRADA] Descreve a ~~soberania~~."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ass Adm (FEAS)",
+   "orgao": "FEAS",
+   "ano": 2026,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-7ec11054670e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 15
+  },
+  {
+   "enunciado": [
+    "Nos termos da Constituição Federal de 1988, assinale a alternativa que corretamente contenha apenas objetivos fundamentais da República Federativa do Brasil."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Garantir a prevalência dos direitos humanos e a concessão de asilo político."
+    },
+    {
+     "letra": "B",
+     "texto": "Defender a paz e cooperação entre os povos para o progresso da humanidade."
+    },
+    {
+     "letra": "C",
+     "texto": "Primar por solução pacífica dos conflitos e autodeterminação dos povos."
+    },
+    {
+     "letra": "D",
+     "texto": "Garantir o desenvolvimento nacional e construir uma sociedade livre, justa e solidária."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Garantir o desenvolvimento nacional (art. 3º, II) e construir sociedade livre, justa e solidária (art. 3º, I) são objetivos fundamentais.",
+    "**A)**, **B)** e **C)** [ERRADAS] Prevalência dos direitos humanos, asilo político, defesa da paz, cooperação entre os povos, solução pacífica e autodeterminação são ~~objetivos~~ **princípios das relações internacionais** (art. 4º).",
+    "> CF, art. 3º Constituem objetivos fundamentais: I - **construir** uma sociedade livre, justa e solidária; II - **garantir** o desenvolvimento nacional; III - **erradicar** a pobreza e a marginalização e **reduzir** as desigualdades sociais e regionais; IV - **promover** o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Sarg (PM SP)",
+   "orgao": "PM SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-aa9d0a946479",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 16
+  },
+  {
+   "enunciado": [
+    "Considere o seguinte trecho de acórdão do Supremo Tribunal Federal (STF), proferido em sede de processo envolvendo pedido de extradição formulado por Estado estrangeiro:",
+    "A essencialidade da cooperação internacional na repressão penal aos delitos comuns não exonera o Estado brasileiro - e, em particular, o STF - de velar pelo respeito aos direitos fundamentais do súdito estrangeiro que venha a sofrer, em nosso pais, processo extra-dicional instaurado por iniciativa de qualquer Estado estrangeiro. (... ) TO; STF não pode nem deve revelar indiferença diante de transgressões ao regime das garantias processuais fundamentais. É que o Estado brasileiro - que deve obediência irrestrita à própria Constituição que lhe rege a vida institucional - assumiu, nos termos desse mesmo estatuto político, o gravíssimo dever de sempre conferir prevalência aos direitos humanos[...].",
+    "O dever assumido pelo Estado brasileiro a que se refere o acórdão é consagrado na Constituição Federal vigente como um"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direito fundamental, garantido a brasileiros e estrangeiros residentes no país."
+    },
+    {
+     "letra": "B",
+     "texto": "objetivo da República Federativa do Brasil"
+    },
+    {
+     "letra": "C",
+     "texto": "fundamento da República Federativa do Brasil."
+    },
+    {
+     "letra": "D",
+     "texto": "princípio de regência das relações internacionais da República Federativa do Brasil."
+    },
+    {
+     "letra": "E",
+     "texto": "princípio da administração pública direta e indireta de qualquer dos Poderes da União."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "O acórdão fala do \"dever de sempre conferir **prevalência aos direitos humanos**\", que é princípio das relações internacionais (art. 4º, II).",
+    "**D)** [CORRETA] Princípio de regência das relações internacionais.",
+    "**A)** [ERRADA] Não é ~~direito fundamental~~ do art. 5º.",
+    "**B)** [ERRADA] Não é ~~objetivo~~ do art. 3º.",
+    "**C)** [ERRADA] Não é ~~fundamento~~ do art. 1º.",
+    "**E)** [ERRADA] Não é ~~princípio da administração pública~~ (art. 37: LIMPE)."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana Min (MPE PD) - Administrativa",
+   "orgao": "MPE PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-da240b644a49",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 17
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "tendo como objetivos fundamentais, dentre outros: construir uma sociedade livre, justa e solidária; erradicar a pobreza e a marginalização; e reduzir as desigualdades sociais e regionais."
+    },
+    {
+     "letra": "B",
+     "texto": "regendo-se nas suas relações internacionais pelos seguintes princípios: prevalência dos direitos humanos; garantia do desenvolvimento nacional; não concessão de asilo político,"
+    },
+    {
+     "letra": "C",
+     "texto": "devendo buscar exclusivamente a integração social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações,"
+    },
+    {
+     "letra": "D",
+     "texto": "sendo Poderes da União, independentes e harmônicos entre si, o legislativo, o Executivo, o Judiciário e o Ministério Público da União."
+    },
+    {
+     "letra": "E",
+     "texto": "sendo que todo poder emana do povo, que o exerce por meio de representantes eleitos, não sendo possível o exercício do poder diretamente pelo povo."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Objetivos fundamentais do art. 3º, I e III.",
+    "**B)** [ERRADA] Garantia do desenvolvimento nacional é objetivo (art. 3º), e o inciso X é a **concessão** de asilo político, e não a ~~não concessão~~.",
+    "**C)** [ERRADA] A integração não é ~~exclusivamente social e cultural~~: é econômica, política, social e cultural.",
+    "**D)** [ERRADA] O ~~Ministério Público da União~~ não é Poder.",
+    "**E)** [ERRADA] O exercício direto ~~é possível~~: plebiscito, referendo e iniciativa popular (art. 14)."
+   ],
+   "banca": "FCC",
+   "cargo": "Tec Min (MPE PD) - Administrativa",
+   "orgao": "MPE PI",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-cb52772a7eb1",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 18
+  },
+  {
+   "enunciado": [
+    "As normas de proteção à saúde do trabalhador são de ordem pública e constituem um direito básico, fundamental, a ser atendido em quaisquer circunstâncias, em nome de um princípio jurídico, inserido na Constituição Federal do Brasil, que é"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a obrigatoriedade de filiação sindical para todo trabalhador com vínculo formal de trabalho."
+    },
+    {
+     "letra": "B",
+     "texto": "a licença paterna remunerada, de 30 dias, quando do nascimento de filhos."
+    },
+    {
+     "letra": "C",
+     "texto": "o direito à gestação, restrito para algumas atividades consideradas sem risco, a critério dos superiores hierárquicos no trabalho."
+    },
+    {
+     "letra": "D",
+     "texto": "a distinção formal, para todos os efeitos, entre trabalho manual, técnico e intelectual ou entre seus profissionais respectivos."
+    },
+    {
+     "letra": "E",
+     "texto": "o da dignidade da pessoa humana."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "A proteção à saúde do trabalhador como direito básico a ser atendido \"em quaisquer circunstâncias\" decorre da **dignidade da pessoa humana** (art. 1º, III), núcleo de todos os direitos fundamentais.",
+    "**E)** [CORRETA] Dignidade da pessoa humana.",
+    "**A)** [ERRADA] Ninguém é obrigado a filiar-se a sindicato: a filiação é ~~obrigatória~~ **livre** (art. 8º, V).",
+    "**B)** [ERRADA] A CF não fixa licença-paternidade ~~de 30 dias~~: o art. 7º, XIX garante a licença-paternidade \"nos termos fixados em lei\".",
+    "**C)** [ERRADA] Não existe ~~direito à gestação restrito a critério do superior~~.",
+    "**D)** [ERRADA] A CF **proíbe** a ~~distinção~~ entre trabalho manual, técnico e intelectual (art. 7º, XXXII)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Med (Pref Campinas) - Medicina do Trabalho",
+   "orgao": "Pref Campinas",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-fcf2e48b8ef4",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 19
+  },
+  {
+   "enunciado": [
+    "O título 1 da Constituição Federal de 1988 trata dos princípios fundamentais do Estado. Conforme o artigo 1º, a República Federativa do Brasil possui como fundamentos: a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político.",
+    "A aceitação de ideias contrárias, em qualquer situação, enquadra-se no fundamento:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "pluralismo político."
+    },
+    {
+     "letra": "B",
+     "texto": "valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "C",
+     "texto": "dignidade da pessoa humana."
+    },
+    {
+     "letra": "D",
+     "texto": "cidadania."
+    },
+    {
+     "letra": "E",
+     "texto": "soberania."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "Aceitar ideias contrárias é a essência do **pluralismo político** (art. 1º, V): convivência de opiniões, crenças e partidos diferentes.",
+    "**A)** [CORRETA] Pluralismo político.",
+    "**B)**, **C)**, **D)** e **E)** [ERRADAS] ~~Valores do trabalho~~, ~~dignidade~~, ~~cidadania~~ e ~~soberania~~ não traduzem tolerância a ideias divergentes.",
+    "Cuidado: \"pluralismo **político**\" não se limita a partidos; abrange a diversidade de ideias em geral."
+   ],
+   "banca": "VUNESP",
+   "cargo": "ARH (Pref Itatiba)",
+   "orgao": "Pref Itatiba",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-06826ba49429",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 20
+  },
+  {
+   "enunciado": [
+    "Considere o seguinte trecho de acórdão do Supremo Tribunal Federal, relativo ao julgamento de pedido de medida cautelar formulado em ação direta de inconstitucionalidade, proposta em face de dispositivos de lei federal que regulamenta a reserva de 20% das vagas oferecidas em concursos públicos federais para candidatos negros:",
+    "O fim da vigência da ação afirmativa sem que haja avaliação dos seus efeitos, das conseguências da sua descontinuidade e dos resultados alcançados [ ... ] não se coaduna com as promessas constantes na nossa Constituição relativas à construção de uma sociedade justa e solidária, com erradicação das desigualdades sociais e sem preconceito de raça, cor e outras formas de discriminação| ... ].",
+    "As promessas acima referidas estão consignadas na Constituição Federal como"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "direitos sociais."
+    },
+    {
+     "letra": "B",
+     "texto": "objetivos fundamentais da República."
+    },
+    {
+     "letra": "C",
+     "texto": "direitos dos trabalhadores aplicáveis aos ocupantes de cargos públicos."
+    },
+    {
+     "letra": "D",
+     "texto": "fundamentos da República."
+    },
+    {
+     "letra": "E",
+     "texto": "princípios de regência das relações internacionais da República."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "\"Construir sociedade **justa e solidária**\", \"erradicar desigualdades\" e combater \"preconceito de raça, cor\" são **objetivos fundamentais** (art. 3º, I, III e IV).",
+    "**B)** [CORRETA] Objetivos fundamentais da República.",
+    "**A)** [ERRADA] ~~Direitos sociais~~ estão no art. 6º (educação, saúde, trabalho...).",
+    "**C)** [ERRADA] Não são ~~direitos dos trabalhadores~~ do art. 7º.",
+    "**D)** [ERRADA] Não são ~~fundamentos~~ (art. 1º).",
+    "**E)** [ERRADA] Não são ~~princípios das relações internacionais~~ (art. 4º).",
+    "Dica: verbos de ação (construir, erradicar, reduzir, promover) = **objetivos** (art. 3º)."
+   ],
+   "banca": "FCC",
+   "cargo": "AMCI (CGM SP) - Correição",
+   "orgao": "Pref SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-d6471fe0ca8f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 21
+  },
+  {
+   "enunciado": [
+    "Arranjos Produtivos Locais (APLs) são grupos de empresas, produtores e instituições que atuam em conjunto em um mesmo território. Eles compartilham produtos semelhantes, cadeias produtivas, insumos, tecnologias e informações de mercado.",
+    "Nesse contexto, iniciativas eventualmente implementadas pelo Governo do Estado de São Paulo com o objetivo de promover o desenvolvimento de tais arranjos encontram justificativa em qual dos seguintes princípios ou objetivos fundamentais da República Federativa do Brasil?"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Redução das desigualdades sociais e regionais."
+    },
+    {
+     "letra": "B",
+     "texto": "Igualdade entre os Estados."
+    },
+    {
+     "letra": "C",
+     "texto": "Cooperação entre os povos para o progresso da humanidade."
+    },
+    {
+     "letra": "D",
+     "texto": "Promoção do bem de todos, sem preconceitos de origem."
+    },
+    {
+     "letra": "E",
+     "texto": "Favorecimento à micro e pequena empresa."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "Apoiar arranjos produtivos locais promove o desenvolvimento do território e combate desigualdades entre regiões.",
+    "**A)** [CORRETA] **Reduzir as desigualdades sociais e regionais** é objetivo fundamental (art. 3º, III).",
+    "**B)** [ERRADA] ~~Igualdade entre os Estados~~ trata de países soberanos (art. 4º, V), não de estados-membros.",
+    "**C)** [ERRADA] ~~Cooperação entre os povos~~ é princípio das relações internacionais (art. 4º, IX).",
+    "**D)** [ERRADA] Promover o bem de todos ~~sem preconceitos~~ trata de discriminação, não de desenvolvimento regional.",
+    "**E)** [ERRADA] Tratamento favorecido à micro e pequena empresa existe, mas é ~~princípio da ordem econômica~~ (art. 170, IX), não princípio fundamental do Título I."
+   ],
+   "banca": "VUNESP",
+   "cargo": "ACE (TCE SP) - Sem Área",
+   "orgao": "TCE SP",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-1f8281e204c5",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 22
+  },
+  {
+   "enunciado": [
+    "De acordo com o disposto na Constituição Federal de 1988, a República Federativa do Brasil tem como um de seus fundamentos a"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "liberdade de expressão."
+    },
+    {
+     "letra": "B",
+     "texto": "função social da propriedade."
+    },
+    {
+     "letra": "C",
+     "texto": "defesa da paz entre os povos."
+    },
+    {
+     "letra": "D",
+     "texto": "cidadania."
+    },
+    {
+     "letra": "E",
+     "texto": "inviolabilidade do domicílio."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] **Cidadania** é fundamento (art. 1º, II).",
+    "**A)** [ERRADA] ~~Liberdade de expressão~~ é direito fundamental (art. 5º, IX).",
+    "**B)** [ERRADA] ~~Função social da propriedade~~ é direito fundamental (art. 5º, XXIII) e princípio da ordem econômica.",
+    "**C)** [ERRADA] ~~Defesa da paz~~ é princípio das relações internacionais (art. 4º, VI).",
+    "**E)** [ERRADA] ~~Inviolabilidade do domicílio~~ é direito fundamental (art. 5º, XI)."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ag Pol Jud (PC MS) - Escrivão de Polícia Judiciária",
+   "orgao": "PC MS",
+   "ano": 2025,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-23ee1f59b800",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 23
+  },
+  {
+   "enunciado": [
+    "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como um de seus fundamentos"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "repúdio ao racismo."
+    },
+    {
+     "letra": "B",
+     "texto": "igualdade entre os entes federados."
+    },
+    {
+     "letra": "C",
+     "texto": "pluralismo político."
+    },
+    {
+     "letra": "D",
+     "texto": "independência nacional."
+    },
+    {
+     "letra": "E",
+     "texto": "não-intervenção."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] **Pluralismo político** é fundamento (art. 1º, V).",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] ~~Repúdio ao racismo~~, ~~independência nacional~~ e ~~não intervenção~~ são princípios das relações internacionais (art. 4º). ~~Igualdade entre os entes federados~~ não está no Título I (o art. 4º fala em igualdade entre os **Estados** soberanos)."
+   ],
+   "banca": "FCC",
+   "cargo": "Ag Ap (MPE AM) - Administrativo",
+   "orgao": "MPE AM",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-212bbeddcb87",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 24
+  },
+  {
+   "enunciado": [
+    "Considere os seguintes princípios:",
+    "I. Intervenção.",
+    "II. Vedação de concessão de asilo político.",
+    "III. Solução pacifica de conflitos.",
+    "IV. Prevalência dos direitos humanos.",
+    "Em conformidade com a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelos princípios constantes em"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I, II e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "III e IV, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "II, III e IV, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "I, II, III e IV."
+    },
+    {
+     "letra": "E",
+     "texto": "I e II, apenas."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**I. Intervenção** [ERRADA] O princípio é a ~~intervenção~~ **não intervenção** (art. 4º, IV).",
+    "**II. Vedação de asilo** [ERRADA] O princípio é a **concessão** de asilo político (art. 4º, X), e não a ~~vedação~~.",
+    "**III. Solução pacífica dos conflitos** [CORRETA] Art. 4º, VII.",
+    "**IV. Prevalência dos direitos humanos** [CORRETA] Art. 4º, II.",
+    "Por isso, **Letra B** (III e IV).",
+    "Pegadinha clássica: a banca tira o \"**não**\" de não intervenção e coloca um \"**não**\" na concessão de asilo."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ TRT7 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 7",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-42576fe376ea",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 25
+  },
+  {
+   "enunciado": [
+    "Ao apreciar a constitucionalidade da previsão legal relativa à separação obrigatória de bens nos casamentos e uniões estáveis com pessoa maior de setenta anos, o Supremo Tribunal Federal assentou que sua aplicação absoluta implica violação de determinado princípio, consagrado como norma constitucional, \"em duas de suas vertentes: 1. da autonomia individual, porque impede que pessoas capazes para praticar atos da vida civil façam suas escolhas existenciais livremente, e II. do valor intrínseco de toda pessoa, por tratar idosos como instrumento para a satisfação do interesse patrimonial dos herdeiros\". A mesma norma constitucional havia sido invocada como razão de decidir pela Corte, ao concluir pela inconstitucionalidade de regulamento técnico que restringia a doação de sangue por homossexuais, com base no estabelecimento de grupos, e não de condutas de risco na ocasião; na ocasião, consignou que a aludida normal constitucional \"busca proteger de forma integral o sujeito na qualidade de pessoa vivente em sua existência concreta\", e que estaria sendo violada por afrontar a autonomia privada das pessoas, ao impedir \"que elas exerçam plenamente suas escolhas de vida, com quem relacionar, com que frequência, ainda que de maneira sexualmente segura e saudável; e a sua autonomia pública, pois se veda a possibilidade de auxiliarem àqueles que necessitam, por qualquer razão, de transfusão de sangue\".",
+    "O princípio referido nos julgados em questão, consagrado como fundamento da República Federal do Brasil, é o da"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dignidade da pessoa humana."
+    },
+    {
+     "letra": "B",
+     "texto": "igualdade."
+    },
+    {
+     "letra": "C",
+     "texto": "prevalência dos direitos humanos."
+    },
+    {
+     "letra": "D",
+     "texto": "promoção do bem de todas, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de descriminação."
+    },
+    {
+     "letra": "E",
+     "texto": "cidadania."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "Autonomia individual + valor intrínseco de toda pessoa = **dignidade da pessoa humana**, fundamento da República (art. 1º, III). O STF usou esse fundamento no caso da separação obrigatória de bens para maiores de 70 anos (Tema 1.236) e no da doação de sangue por homossexuais (ADI 5.543).",
+    "**A)** [CORRETA] Dignidade da pessoa humana.",
+    "**B)** [ERRADA] ~~Igualdade~~ é direito fundamental (art. 5º, caput), não fundamento do art. 1º.",
+    "**C)** [ERRADA] ~~Prevalência dos direitos humanos~~ é princípio das relações internacionais (art. 4º, II).",
+    "**D)** [ERRADA] ~~Promoção do bem de todos~~ é objetivo fundamental (art. 3º, IV).",
+    "**E)** [ERRADA] ~~Cidadania~~ é fundamento, mas não é o descrito (autonomia e valor intrínseco da pessoa)."
+   ],
+   "banca": "FCC",
+   "cargo": "ASG(J Guararapes) - Apoio Jurídico",
+   "orgao": "Pref J Guararapes",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-0a25754e4275",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 26
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição Federal, a República Federativa do Brasil"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "rege-se nas suas relações internacionais pelos seguintes princípios, dentre outros: defesa da paz; desigualdade entre os Estados; repúdio ao terrorismo e ao racismo."
+    },
+    {
+     "letra": "B",
+     "texto": "constitui-se em Estado Democrático de Direito, sendo que todo poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição Federal."
+    },
+    {
+     "letra": "C",
+     "texto": "constitui-se em Estado de Direito e buscará a integração apenas econômica, política e social dos povos da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    },
+    {
+     "letra": "D",
+     "texto": "rege-se nas suas relações internacionais pelos seguintes princípios, dentre outros: independência nacional; prevalência dos direitos humanos; intervenção."
+    },
+    {
+     "letra": "E",
+     "texto": "constitui-se em Estado Democrático, sendo que todo poder emana do povo, que o exerce apenas de forma indireta, ou seja, por meio de representantes eleitos, não havendo forma direta de participação do povo no poder."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Literal do art. 1º, caput e parágrafo único.",
+    "**A)** [ERRADA] O princípio é a **igualdade** entre os Estados, e não a ~~desigualdade~~.",
+    "**C)** [ERRADA] É Estado **Democrático** de Direito, e a integração não é ~~apenas econômica, política e social~~: falta a cultural.",
+    "**D)** [ERRADA] O princípio é a **não intervenção**, e não a ~~intervenção~~.",
+    "**E)** [ERRADA] O exercício do poder pode ser **direto** (plebiscito, referendo, iniciativa popular), e não ~~apenas indireto~~."
+   ],
+   "banca": "FCC",
+   "cargo": "Ana Gov (SEAD PI) - Infraestrutura/Engenharia Civil",
+   "orgao": "SEAD PI",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-7330ca2cfc60",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 27
+  },
+  {
+   "enunciado": [
+    "Nos termos da Constituição Federal, a República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem, entre outros, como fundamento"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a independência nacional."
+    },
+    {
+     "letra": "B",
+     "texto": "a autodeterminação dos povos."
+    },
+    {
+     "letra": "C",
+     "texto": "a igualdade entre os Estados."
+    },
+    {
+     "letra": "D",
+     "texto": "a solução pacífica dos conflitos."
+    },
+    {
+     "letra": "E",
+     "texto": "o pluralismo político."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] **Pluralismo político** é fundamento (art. 1º, V).",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] ~~Independência nacional~~, ~~autodeterminação dos povos~~, ~~igualdade entre os Estados~~ e ~~solução pacífica dos conflitos~~ são princípios das relações internacionais (art. 4º)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "GCM (Pref Catanduva)",
+   "orgao": "Pref Catanduva",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-1fee83f88aa9",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 28
+  },
+  {
+   "enunciado": [
+    "Na realização de uma prova, foi solicitado a um determinado estudante de direito, que respondesse a seguinte questão: “Quais são os cinco princípios fundamentais estabelecidos pela constituição brasileira de 1988, em seu artigo 1º, Título I”.",
+    "O estudante conseguiu se lembrar de somente quatro: a soberania, a cidadania, os valores sociais do trabalho e da livre iniciativa e o da dignidade da pessoa humana.",
+    "Assinale a alternativa que completa os cinco princípios fundamentais."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "A construção de uma sociedade justa, livre e solidária."
+    },
+    {
+     "letra": "B",
+     "texto": "A garantia do desenvolvimento nacional."
+    },
+    {
+     "letra": "C",
+     "texto": "A erradicação da pobreza e da marginalização."
+    },
+    {
+     "letra": "D",
+     "texto": "A promoção do bem de todos, sem preconceitos."
+    },
+    {
+     "letra": "E",
+     "texto": "O pluralismo político."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "Faltou o quinto fundamento do art. 1º: o **pluralismo político** (inciso V).",
+    "**E)** [CORRETA] Pluralismo político.",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] Todas são ~~objetivos fundamentais~~ do art. 3º (construir, garantir, erradicar, promover)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana RH (CM Itapeva (SP))",
+   "orgao": "CM Itapeva (SP)",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-8f66a456d10d",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 29
+  },
+  {
+   "enunciado": [
+    "Qual é o princípio disposto na Constituição Federal que diz que o Estado brasileiro não se subordina a nenhum outro, tanto na ordem internacional quanto na ordem interna?"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "Soberania."
+    },
+    {
+     "letra": "B",
+     "texto": "Dignidade da pessoa humana."
+    },
+    {
+     "letra": "C",
+     "texto": "Cidadania."
+    },
+    {
+     "letra": "D",
+     "texto": "Pluralismo político."
+    },
+    {
+     "letra": "E",
+     "texto": "Valores sociais do trabalho e da livre iniciativa."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "Não se subordinar a nenhum outro Estado, nem interna nem externamente, é a **soberania** (art. 1º, I).",
+    "**A)** [CORRETA] Soberania.",
+    "**B)**, **C)**, **D)** e **E)** [ERRADAS] São os outros fundamentos do art. 1º, mas nenhum traduz o poder supremo do Estado."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ass Adm (DMAE Porto Alegre)",
+   "orgao": "DMAE Porto Alegre",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-1a299d56c98b",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 30
+  },
+  {
+   "enunciado": [
+    "Considere a Constituição Federal de 1988 para responder a questão",
+    "São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, bem como o Judiciário,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "regendo-se, a República Federativa do Brasil, nas suas relações internacionais, pelos princípios da não-concessão de asilo político, intervenção e solução pacífica dos conflitos."
+    },
+    {
+     "letra": "B",
+     "texto": "além do Ministério Público, regendo-se a República Federativa do Brasil, nas suas relações internacionais, pelos princípios da concessão de asilo político, defesa dos povos, cooperação internacional e internacional, dentre outros."
+    },
+    {
+     "letra": "C",
+     "texto": "regendo-se, a República Federativa do Brasil, nas suas relações internacionais, pelos princípios da intervenção, igualdade entre os Estados e autodeterminação dos povos, dentre outros."
+    },
+    {
+     "letra": "D",
+     "texto": "além do Ministério Público, regendo-se a República Federativa do Brasil, nas suas relações internacionais, pelos princípios da concessão de asilo político, autodeterminação dos povos, não intervenção e cooperação entre os povos."
+    },
+    {
+     "letra": "E",
+     "texto": "regendo-se, a República Federativa do Brasil, nas suas relações internacionais, pelos princípios da não-intervenção, igualdade entre os Estados e defesa da paz, dentre outros."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Não intervenção (IV), igualdade entre os Estados (V) e defesa da paz (VI) são princípios do art. 4º.",
+    "**A)** [ERRADA] É **concessão** de asilo (não ~~não-concessão~~) e **não intervenção** (não ~~intervenção~~).",
+    "**B)** [ERRADA] O ~~Ministério Público~~ não é Poder, e não existem os princípios de ~~\"defesa dos povos\"~~ e ~~\"cooperação internacional\"~~ (o correto é cooperação **entre os povos para o progresso da humanidade**).",
+    "**C)** [ERRADA] ~~Intervenção~~.",
+    "**D)** [ERRADA] O ~~Ministério Público~~ não é Poder da União."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT20 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 20",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-ea9932ad9baf",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 31
+  },
+  {
+   "enunciado": [
+    "Em conformidade com a Constituição Federal, a República Federativa do Brasil rege-se nas suas relações internacionais, pelos seguintes princípios, dentre outros:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "cooperação entre os povos para o progresso da humanidade; não concessão de asilo político; igualdade entre os Estados."
+    },
+    {
+     "letra": "B",
+     "texto": "independência nacional; não intervenção; não concessão de asilo político."
+    },
+    {
+     "letra": "C",
+     "texto": "prevalência dos direitos humanos; não integração cultural dos povos da América Latina; intervenção."
+    },
+    {
+     "letra": "D",
+     "texto": "repúdio ao terrorismo; intervenção; defesa da paz."
+    },
+    {
+     "letra": "E",
+     "texto": "repúdio ao racismo; solução pacífica dos conflitos; autodeterminação dos povos."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Repúdio ao racismo (VIII), solução pacífica dos conflitos (VII) e autodeterminação dos povos (III).",
+    "**A)** e **B)** [ERRADAS] O inciso X é a **concessão** de asilo político, e não a ~~não concessão~~.",
+    "**C)** [ERRADA] A CF busca a **integração** cultural da América Latina (não ~~não integração~~) e o princípio é a não intervenção.",
+    "**D)** [ERRADA] ~~Intervenção~~ não é princípio: é a não intervenção."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT7 - Administrativa/\"Sem Especialidade",
+   "orgao": "TRT 7",
+   "ano": 2024,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-1b5dfd0f821d",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 32
+  },
+  {
+   "enunciado": [
+    "Em conformidade com a Constituição Federal de 1988, a República Federativa do Brasil rege-se nas suas relações internacionais, dentre outros, pelos seguintes princípios:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "repúdio ao terrorismo e ao racismo, não concessão de asilo político e defesa da paz."
+    },
+    {
+     "letra": "B",
+     "texto": "defesa da paz, intervenção e igualdade entre os Estados."
+    },
+    {
+     "letra": "C",
+     "texto": "prevalência dos direitos humanos, concessão de asilo político e independência nacional."
+    },
+    {
+     "letra": "D",
+     "texto": "cooperação entre os povos para o progresso da humanidade, solução pacífica ou não dos conflitos e repúdio ao terrorismo."
+    },
+    {
+     "letra": "E",
+     "texto": "prevalência dos direitos humanos, intervenção e igualdade entre os Estados."
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Prevalência dos direitos humanos (II), concessão de asilo político (X) e independência nacional (I).",
+    "**A)** [ERRADA] ~~Não concessão~~ de asilo.",
+    "**B)** e **E)** [ERRADAS] ~~Intervenção~~.",
+    "**D)** [ERRADA] A solução dos conflitos é **pacífica**, e não ~~\"pacífica ou não\"~~."
+   ],
+   "banca": "FCC",
+   "cargo": "TJ (TJ BA) - Judiciária/Escrevente de Cartório",
+   "orgao": "TJ BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-f94f7f213a9a",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 33
+  },
+  {
+   "enunciado": [
+    "A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito e tem como fundamentos, EXCETO:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a soberania."
+    },
+    {
+     "letra": "B",
+     "texto": "a cidadania."
+    },
+    {
+     "letra": "C",
+     "texto": "a dignidade da pessoa humana."
+    },
+    {
+     "letra": "D",
+     "texto": "os valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "E",
+     "texto": "garantir o desenvolvimento nacional."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "Questão de EXCETO: procure o que **não** é fundamento.",
+    "**E)** [CORRETA] **Garantir o desenvolvimento nacional** é objetivo fundamental (art. 3º, II), e não fundamento.",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] Soberania, cidadania, dignidade da pessoa humana e valores sociais do trabalho e da livre iniciativa são fundamentos (art. 1º)."
+   ],
+   "banca": "Instituto AVALIA",
+   "cargo": "Ana Gest (CAU BA)",
+   "orgao": "CAU BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-74fa92607a0f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 34
+  },
+  {
+   "enunciado": [
+    "A respeito dos princípios fundamentais da Constituição da República de 1988, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O pluralismo político constitui um dos fundamentos da República Federativa do Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "Todo o poder emana do povo, que o exerce diretamente, por meio de representantes eleitos, ou indiretamente, por meio de plebiscito e referendo, nos termos da Constituição."
+    },
+    {
+     "letra": "C",
+     "texto": "São Poderes da União, autônomos e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e Moderador."
+    },
+    {
+     "letra": "D",
+     "texto": "A concessão de asilo político não é um dos princípios de relações internacionais da República Federativa do Brasil."
+    },
+    {
+     "letra": "E",
+     "texto": "A República Federativa do Brasil buscará a integração étnica, política, tecnológica e cultural dos povos da América do Sul, visando à formação de uma comunidade sul-americana de povos."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Pluralismo político é fundamento (art. 1º, V).",
+    "**B)** [ERRADA] Inverteu: por representantes eleitos é o exercício ~~direto~~ **indireto**, e plebiscito e referendo são o exercício ~~indireto~~ **direto**.",
+    "**C)** [ERRADA] Os Poderes são **independentes** e harmônicos, e não existe Poder ~~Moderador~~ (art. 2º).",
+    "**D)** [ERRADA] A concessão de asilo político ~~não é~~ **é** princípio das relações internacionais (art. 4º, X).",
+    "**E)** [ERRADA] A integração é **econômica, política, social e cultural**, com os povos da **América Latina**, formando uma comunidade **latino-americana de nações**."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ag Adm (CAMPREV)",
+   "orgao": "CAMPREV",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-cc9861f574e1",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 35
+  },
+  {
+   "enunciado": [
+    "São objetivos fundamentais da República Federativa do Brasil:",
+    "I. promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.",
+    "II. permitir a livre manifestação do pensamento, sendo permitido o anonimato.",
+    "III. erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+    "Está correto o que consta de"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "I e III, apenas."
+    },
+    {
+     "letra": "B",
+     "texto": "II e III, apenas."
+    },
+    {
+     "letra": "C",
+     "texto": "I, apenas."
+    },
+    {
+     "letra": "D",
+     "texto": "II, apenas."
+    },
+    {
+     "letra": "E",
+     "texto": "I, II e III."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**I** [CORRETA] Art. 3º, IV.",
+    "**II** [ERRADA] A livre manifestação do pensamento é direito fundamental (art. 5º, IV), e o anonimato é ~~permitido~~ **vedado**.",
+    "**III** [CORRETA] Art. 3º, III.",
+    "Por isso, **Letra A** (I e III)."
+   ],
+   "banca": "FCC",
+   "cargo": "Sold (PM BA)",
+   "orgao": "PM BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-78b258dcc187",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 36
+  },
+  {
+   "enunciado": [
+    "A separação de poderes, prevista na Constituição Federal de 1988, configura-se como"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "fundamento da República."
+    },
+    {
+     "letra": "B",
+     "texto": "principio fundamental."
+    },
+    {
+     "letra": "C",
+     "texto": "princípio de regência das relações internacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "objetivo fundamental da República."
+    },
+    {
+     "letra": "E",
+     "texto": "direitos e garantias individuais e coletivos."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "> CF, art. 2º São Poderes da União, **independentes e harmônicos** entre si, o Legislativo, o Executivo e o Judiciário.",
+    "A separação de Poderes está no Título I (\"Dos Princípios Fundamentais\"), no art. 2º. Não está no rol de fundamentos do art. 1º nem no de objetivos do art. 3º.",
+    "**B)** [CORRETA] Princípio fundamental.",
+    "**A)** [ERRADA] Não está entre os ~~fundamentos~~ do art. 1º.",
+    "**C)** [ERRADA] Não é ~~princípio das relações internacionais~~.",
+    "**D)** [ERRADA] Não é ~~objetivo fundamental~~.",
+    "**E)** [ERRADA] Não está no art. 5º. Ela é, porém, **cláusula pétrea** (art. 60, § 4º, III)."
+   ],
+   "banca": "FCC",
+   "cargo": "Ass TD (DPE AM) - Assistente Técnico Administrativo",
+   "orgao": "DPE AM",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-6747bf635d3f",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "2",
+    "ate": "2"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "2"
+    }
+   ],
+   "ordem": 37
+  },
+  {
+   "enunciado": [
+    "Em fevereiro de 2023, a Assembleia-Geral da ONU adotou uma resolução que pede o fim da guerra na Ucrânia, ressaltando as conseguências humanitárias do conflito, bem como propugnando a retirada das tropas russas do território ucraniano e que a comunidade internacional busque formas de mediar a paz. O voto brasileiro foi favorável à resolução da ONU, o que está de acordo com a Constituição Federal, segundo a qual a República Federativa do Brasil rege-se nas suas relações internacionais, dentre outros, pelos princípios de"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "promoção do bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+    },
+    {
+     "letra": "B",
+     "texto": "cidadania e pluralismo político."
+    },
+    {
+     "letra": "C",
+     "texto": "construção de uma sociedade livre, justa e solidária."
+    },
+    {
+     "letra": "D",
+     "texto": "defesa da paz e solução pacífica dos conflitos."
+    },
+    {
+     "letra": "E",
+     "texto": "dignidade da pessoa humana, erradicação da pobreza e da marginalização e redução das desigualdades sociais e universais."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "Votar pelo fim da guerra e pela mediação da paz concretiza a **defesa da paz** (VI) e a **solução pacífica dos conflitos** (VII).",
+    "**D)** [CORRETA] Defesa da paz e solução pacífica dos conflitos.",
+    "**A)** e **C)** [ERRADAS] São ~~objetivos fundamentais~~ (art. 3º).",
+    "**B)** [ERRADA] São ~~fundamentos~~ (art. 1º).",
+    "**E)** [ERRADA] Mistura fundamento e objetivos, e o texto fala em desigualdades sociais e **regionais**, não ~~universais~~."
+   ],
+   "banca": "FCC",
+   "cargo": "TM (MPE PB) - Sem Especialidade",
+   "orgao": "MPE PB",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-1ff7e87a567e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 38
+  },
+  {
+   "enunciado": [
+    "segundo o art. 3º da Constituição Federal, constitui um dos objetivos fundamentais da República Federativa do Brasil:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a prevalência dos direitos humanos."
+    },
+    {
+     "letra": "B",
+     "texto": "a dignidade da pessoa humana."
+    },
+    {
+     "letra": "C",
+     "texto": "a independência nacional."
+    },
+    {
+     "letra": "D",
+     "texto": "a garantia do desenvolvimento nacional."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Garantir o desenvolvimento nacional (art. 3º, II).",
+    "**A)** e **C)** [ERRADAS] ~~Prevalência dos direitos humanos~~ e ~~independência nacional~~ são princípios das relações internacionais (art. 4º).",
+    "**B)** [ERRADA] ~~Dignidade da pessoa humana~~ é fundamento (art. 1º)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "NeR (TJ AL) - Provimento",
+   "orgao": "TJ AL",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-3251fa1901d7",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 39
+  },
+  {
+   "enunciado": [
+    "A solução pacífica dos conflitos é prevista na Constituição Federal de 1988 como"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetivo fundamental."
+    },
+    {
+     "letra": "B",
+     "texto": "fundamento da República."
+    },
+    {
+     "letra": "C",
+     "texto": "princípio das relações internacionais."
+    },
+    {
+     "letra": "D",
+     "texto": "parte do preâmbulo."
+    },
+    {
+     "letra": "E",
+     "texto": "direito e garantia fundamental"
+    }
+   ],
+   "gabarito": "C",
+   "resolucao": [
+    "Gabarito: **Letra C**",
+    "**C)** [CORRETA] Solução pacífica dos conflitos é princípio das relações internacionais (art. 4º, VII).",
+    "**A)**, **B)**, **D)** e **E)** [ERRADAS] Não é ~~objetivo~~, nem ~~fundamento~~, nem ~~preâmbulo~~, nem ~~direito fundamental~~. (O Preâmbulo menciona \"solução pacífica das controvérsias\", mas a previsão como princípio está no art. 4º.)"
+   ],
+   "banca": "FCC",
+   "cargo": "Ass TD (DPE AM) - Assistente Técnico Administrativo",
+   "orgao": "DPE AM",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-43d9de357efe",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 40
+  },
+  {
+   "enunciado": [
+    "Com base nos Princípios Fundamentais contidos na Constituição Federal,"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "a República Federativa do Brasil constitui-se em Estado Democrático de Direito e tem como fundamentos, dentre outros, a soberania e os valores sociais do trabalho e da livre iniciativa."
+    },
+    {
+     "letra": "B",
+     "texto": "são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Ministério Público."
+    },
+    {
+     "letra": "C",
+     "texto": "a República Federativa do Brasil rege-se nas suas relações internacionais pelos princípios da intervenção e da prevalência dos direitos humanos, dentre outros."
+    },
+    {
+     "letra": "D",
+     "texto": "a República Federativa do Brasil rege-se nas suas relações internacionais pelos princípios da autodeterminação dos povos e da proibição da concessão de asilo político, dentre outros."
+    },
+    {
+     "letra": "E",
+     "texto": "a República Federativa do Brasil buscará a integração social e cultural dos povos da América Latina, visando à formação de uma comunidade latino-americana das nações, não sendo permitida, contudo, a integração econômica e política desses povos."
+    }
+   ],
+   "gabarito": "A",
+   "resolucao": [
+    "Gabarito: **Letra A**",
+    "**A)** [CORRETA] Soberania e valores sociais do trabalho e da livre iniciativa são fundamentos (art. 1º, I e IV).",
+    "**B)** [ERRADA] O ~~Ministério Público~~ não é Poder.",
+    "**C)** [ERRADA] ~~Intervenção~~ não: é **não intervenção**.",
+    "**D)** [ERRADA] É **concessão** de asilo, não ~~proibição~~.",
+    "**E)** [ERRADA] A integração **inclui** a econômica e a política. ~~Não sendo permitida~~ está errado."
+   ],
+   "banca": "FCC",
+   "cargo": "AJ TRT12 - Judiciária/\"Sem Especialidade",
+   "orgao": "TRT 12",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-42405aabfe8e",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 41
+  },
+  {
+   "enunciado": [
+    "De acordo com a Constituição da República Federativa do Brasil, de 1988, é correto afirmar que"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo, o Judiciário e o Moderador."
+    },
+    {
+     "letra": "B",
+     "texto": "um dos princípios das relações internacionais é a intervenção em nações que desrespeitem os direitos humanos."
+    },
+    {
+     "letra": "C",
+     "texto": "o pensamento político liberal é um dos princípios básicos."
+    },
+    {
+     "letra": "D",
+     "texto": "todo poder emana do povo, que o exerce de maneira direta."
+    },
+    {
+     "letra": "E",
+     "texto": "a erradicação da pobreza é um dos objetivos fundamentais."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Erradicar a pobreza é objetivo fundamental (art. 3º, III).",
+    "**A)** [ERRADA] Não existe Poder ~~Moderador~~ na CF/88.",
+    "**B)** [ERRADA] O princípio é a **não intervenção** (art. 4º, IV).",
+    "**C)** [ERRADA] O ~~pensamento político liberal~~ não é princípio. O que existe é o **pluralismo político**.",
+    "**D)** [ERRADA] O povo exerce o poder por representantes **ou** diretamente, e não ~~só de maneira direta~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Aud Pub (Pref Pinda)",
+   "orgao": "Pref Pindamonhangaba",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-0a52e007de84",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 42
+  },
+  {
+   "enunciado": [
+    "Consta, de maneira expressa, na Constituição Federal que a dignidade da pessoa humana figura entre os"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "objetivos fundamentais da República Federativa do Brasil."
+    },
+    {
+     "letra": "B",
+     "texto": "direitos humanos."
+    },
+    {
+     "letra": "C",
+     "texto": "direitos e garantias fundamentais."
+    },
+    {
+     "letra": "D",
+     "texto": "direitos e deveres individuais e coletivos."
+    },
+    {
+     "letra": "E",
+     "texto": "fundamentos da República Federativa do Brasil."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Dignidade da pessoa humana é **fundamento** da República (art. 1º, III).",
+    "**A)**, **B)**, **C)** e **D)** [ERRADAS] A CF a coloca **expressamente** no art. 1º, e não nos ~~objetivos~~ ou no rol de ~~direitos~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "OJ (TJ SP)",
+   "orgao": "TJ SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-2c79a5206931",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 43
+  },
+  {
+   "enunciado": [
+    "Nos termos da Constituição Federal, constitui um dos objetivos fundamentais da República Federativa do Brasil"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "erradicar as desigualdades sociais e regionais."
+    },
+    {
+     "letra": "B",
+     "texto": "reduzir a pobreza e a marginalização."
+    },
+    {
+     "letra": "C",
+     "texto": "garantir o desenvolvimento nacional e internacional."
+    },
+    {
+     "letra": "D",
+     "texto": "assegurar a cooperação entre os povos para o progresso da humanidade."
+    },
+    {
+     "letra": "E",
+     "texto": "construir uma sociedade livre, justa e solidária."
+    }
+   ],
+   "gabarito": "E",
+   "resolucao": [
+    "Gabarito: **Letra E**",
+    "**E)** [CORRETA] Construir uma sociedade livre, justa e solidária (art. 3º, I).",
+    "**A)** e **B)** [ERRADAS] Os verbos foram trocados: a CF manda **erradicar** a pobreza e a marginalização e **reduzir** as desigualdades. Não se ~~erradicam as desigualdades~~ nem se ~~reduz a pobreza~~.",
+    "**C)** [ERRADA] Desenvolvimento **nacional**, não ~~internacional~~.",
+    "**D)** [ERRADA] Cooperação entre os povos é ~~objetivo~~ **princípio das relações internacionais** (art. 4º, IX).",
+    "Pegadinha clássica: **ERRADICAR a pobreza** e **REDUZIR as desigualdades**."
+   ],
+   "banca": "FCC",
+   "cargo": "Sold (PM BA)",
+   "orgao": "PM BA",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-31ca70388715",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "3",
+    "ate": "3"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "3"
+    }
+   ],
+   "ordem": 44
+  },
+  {
+   "enunciado": [
+    "A respeito dos Princípios Fundamentais, assinale a alternativa correta."
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "O pluralismo político, apesar de ter sido consagrado de forma autônoma como um dos fundamentos do Estado Democrático de Direito, pode ser confundido com o princípio democrático."
+    },
+    {
+     "letra": "B",
+     "texto": "A Constituição Federal de 1988 inovou ao prever a dignidade da pessoa humana como um dos princípios fundamentais, mas tal fato não inviabiliza que a dignidade da pessoa humana possa operar também como regra."
+    },
+    {
+     "letra": "C",
+     "texto": "Desde a Constituição de 1934, o constituinte originário optou por elencar no primeiro artigo da constituição um conjunto de princípios denominados de fundamentais."
+    },
+    {
+     "letra": "D",
+     "texto": "Os princípios fundamentais não são dotados de eficácia e aplicabilidade direta, apesar de serem considerados como normas jurídicas vinculativas."
+    },
+    {
+     "letra": "E",
+     "texto": "Os princípios constitucionais fundamentais podem ser designados exclusivamente como princípios setoriais e especiais."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "Questão de doutrina.",
+    "**B)** [CORRETA] A CF/88 foi a primeira a colocar a dignidade como fundamento expresso. Por sua força normativa, ela funciona como princípio e também pode operar como **regra** (ex.: proibição de tratamento degradante).",
+    "**A)** [ERRADA] O pluralismo político é autônomo e ~~não se confunde~~ com o princípio democrático.",
+    "**C)** [ERRADA] O rol de \"princípios fundamentais\" no primeiro artigo foi novidade da ~~Constituição de 1934~~ **CF/88**.",
+    "**D)** [ERRADA] Os princípios fundamentais **têm** eficácia e aplicabilidade direta.",
+    "**E)** [ERRADA] Princípios fundamentais são **estruturantes** de todo o sistema, e não ~~exclusivamente setoriais e especiais~~."
+   ],
+   "banca": "VUNESP",
+   "cargo": "APPGG (Pref SP)",
+   "orgao": "Pref SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-32d9caca2b05",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 45
+  },
+  {
+   "enunciado": [
+    "Pode-se citar como princípios fundamentais do Direito Constitucional no caso brasileiro"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "dignidade da pessoa humana, diversidade, fundamentação legal."
+    },
+    {
+     "letra": "B",
+     "texto": "valorização social do trabalho, livre iniciativa, soberania."
+    },
+    {
+     "letra": "C",
+     "texto": "avaliação, ponderação, ação meritória."
+    },
+    {
+     "letra": "D",
+     "texto": "legitimidade, ação meritória, fundamentação legal e normativa."
+    },
+    {
+     "letra": "E",
+     "texto": "governança, meio ambiente, organização social."
+    }
+   ],
+   "gabarito": "B",
+   "resolucao": [
+    "Gabarito: **Letra B**",
+    "**B)** [CORRETA] Valores sociais do trabalho e da livre iniciativa e soberania são fundamentos do art. 1º.",
+    "**A)**, **C)**, **D)** e **E)** [ERRADAS] ~~Diversidade~~, ~~fundamentação legal~~, ~~avaliação~~, ~~ponderação~~, ~~ação meritória~~, ~~legitimidade~~, ~~governança~~ etc. não são princípios fundamentais da CF."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Ana (EPC) - Pessoas",
+   "orgao": "EPC",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-e8d6e001a131",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "1",
+    "ate": "1"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "1"
+    }
+   ],
+   "ordem": 46
+  },
+  {
+   "enunciado": [
+    "De acordo com o artigo 4º da CR/88, a República Federativa do Brasil rege-se nas suas relações internacionais, entre outros, pelo seguinte princípio:"
+   ],
+   "alternativas": [
+    {
+     "letra": "A",
+     "texto": "erradicação da pobreza."
+    },
+    {
+     "letra": "B",
+     "texto": "pluralismo político."
+    },
+    {
+     "letra": "C",
+     "texto": "redução das desigualdades sociais e regionais."
+    },
+    {
+     "letra": "D",
+     "texto": "prevalência dos direitos humanos."
+    },
+    {
+     "letra": "E",
+     "texto": "valores sociais do trabalho e da livre iniciativa."
+    }
+   ],
+   "gabarito": "D",
+   "resolucao": [
+    "Gabarito: **Letra D**",
+    "**D)** [CORRETA] Prevalência dos direitos humanos (art. 4º, II).",
+    "**A)** e **C)** [ERRADAS] ~~Objetivos fundamentais~~ (art. 3º).",
+    "**B)** e **E)** [ERRADAS] ~~Fundamentos~~ (art. 1º)."
+   ],
+   "banca": "VUNESP",
+   "cargo": "Med Leg (PC SP)",
+   "orgao": "PC SP",
+   "ano": 2023,
+   "materia": "Direito Constitucional",
+   "assunto": "Dos Princípios Fundamentais da Constituição (arts. 1º a 4º da CF/1988)",
+   "tipo": "ME",
+   "id": "q-ab2f83ef53c5",
+   "area": "",
+   "vinculo": {
+    "lei": "cf-1988",
+    "de": "4",
+    "ate": "4"
+   },
+   "resolucaoFormato": "rica",
+   "refs": [
+    {
+     "lei": "cf-1988",
+     "art": "4"
+    }
+   ],
+   "ordem": 47
+  }
+ ]
+}
