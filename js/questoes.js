@@ -53,7 +53,6 @@ async function carregarQuestoes() {
   estado.q = new Map();
   for (const c of Object.values(estado.cadernos)) for (const q of c.questoes) { q.caderno = c.id; estado.q.set(q.id, q); }
   try { await organizarCompartilhadosQ(); } catch {}         // quem recebe: listas e cadernos do app nas pastas compartilhadas
-  if (typeof importarEntradaDono === "function") importarEntradaDono().then(n => { if (n && typeof redesenharListasLS === "function") redesenharListasLS(); }).catch(() => {});   // dono: cadernos novos que vieram no lote
 }
 
 /* ---------- respostas, rodadas e situação ----------
