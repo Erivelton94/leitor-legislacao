@@ -4,9 +4,9 @@
  "numero": "Decreto-Lei nº 2.848/1940",
  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
  "versao": "2026-10-09",
- "hash": "0d92d906844292bd9ebf18c62721dbfb457a35b98c7244323637a8a0efe0e70f",
- "etag": "\"a682e-65d69ff7d88a1\"",
- "last_modified": "Fri, 09 Oct 2026 15:28:19 GMT",
+ "hash": "5ee7da8eafd71116e00381f7bee85c948668b09a79d0d030d8d25883abad917b",
+ "etag": "\"a6a19-662335a3912b9\"",
+ "last_modified": "Wed, 09 Dec 2026 13:22:36 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "DECRETO-LEI No 2.848, DE 7 DE DEZEMBRO DE 1940",
@@ -28,7 +28,7 @@
   "(Redação dada pela Lei nº 7.209, de 11.7.1984)",
   "Anterioridade da Lei"
  ],
- "ultimo_download_completo": "2026-11-28T11:33:08-03:00",
+ "ultimo_download_completo": "2026-12-13T10:21:58-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal. (Redação dada pela Lei nº 7.209, de 11.7.1984)\nLei penal no tempo",
@@ -1001,13 +1001,13 @@
    "ordem": 193
   },
   "181": {
-   "texto": "Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo: (Vide Lei nº 10.741, de 2003)\nI - do cônjuge, na constância da sociedade conjugal;\nII - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.",
-   "hash": "3597a3d49c37cb4fd899922bafddf32cb078a0d0fd1df56af5d5bd2858248220",
+   "texto": "Art. 181 - É isento de pena quem comete qualquer dos crimes previstos neste título, em prejuízo: (Vide Lei nº 10.741, de 2003) (Vide ADPF 1185) (Vide ADPF 1241)\nI - do cônjuge, na constância da sociedade conjugal;\nII - de ascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.",
+   "hash": "c64039a108997a1476924d89a9507e94135c1d6d4d736402b52910277576f0d8",
    "ordem": 194
   },
   "182": {
-   "texto": "Art. 182 - Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo: (Vide Lei nº 10.741, de 2003)\nI - do cônjuge desquitado ou judicialmente separado;\nII - de irmão, legítimo ou ilegítimo;\nIII - de tio ou sobrinho, com quem o agente coabita.",
-   "hash": "cb8a20eac1ef08b059a9125594a7bf0160e54ad9978374f01c2376397b684149",
+   "texto": "Art. 182 - Somente se procede mediante representação, se o crime previsto neste título é cometido em prejuízo: (Vide Lei nº 10.741, de 2003) (Vide ADPF 1185) (Vide ADPF 1241)\nI - do cônjuge desquitado ou judicialmente separado;\nII - de irmão, legítimo ou ilegítimo;\nIII - de tio ou sobrinho, com quem o agente coabita.",
+   "hash": "99631570f4c1ecb7d832583d08719882d84243d1715f4b91584bbd3a349221c3",
    "ordem": 195
   },
   "183": {

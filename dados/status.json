@@ -4,10 +4,10 @@
   "numero": "Lei nº 7.210/1984",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:34:15-03:00",
+  "ultima_tentativa": "2026-12-13T10:23:59-03:00",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (219 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:34:15-03:00",
+  "ultima_verificacao_ok": "2026-12-13T10:23:59-03:00",
   "diagnostico": {
    "tamanho_pagina_kb": 300.3,
    "fonte_envia_etag": true,
@@ -26,12 +26,12 @@
   "numero": "Decreto-Lei nº 2.848/1940",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:33:08-03:00",
+  "ultima_tentativa": "2026-12-13T10:21:58-03:00",
   "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (434 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:33:08-03:00",
+  "mensagem": "Sem alterações no texto da lei (434 artigos conferidos; o Planalto só atualizou notas de referência).",
+  "ultima_verificacao_ok": "2026-12-13T10:21:58-03:00",
   "diagnostico": {
-   "tamanho_pagina_kb": 667.6,
+   "tamanho_pagina_kb": 668.0,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 0,
@@ -39,7 +39,7 @@
   },
   "versao": "2026-10-09",
   "n_artigos": 434,
-  "hash": "0d92d906844292bd9ebf18c62721dbfb457a35b98c7244323637a8a0efe0e70f",
+  "hash": "5ee7da8eafd71116e00381f7bee85c948668b09a79d0d030d8d25883abad917b",
   "area": "Códigos",
   "apelidos": "cp",
   "ultima_alteracao": "2026-10-09T12:41:21-03:00"
@@ -49,7 +49,7 @@
   "numero": "Lei nº 11.340/2006",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:34:25-03:00",
+  "ultima_tentativa": "2026-12-13T10:24:36-03:00",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (57 artigos conferidos no texto completo).",
   "diagnostico": {
@@ -62,7 +62,7 @@
   "versao": "2026-09-29",
   "n_artigos": 57,
   "hash": "075d6cf82e794e3a7c578678ca8117d7320aacde9a90d1a7c01226b22dad3d11",
-  "ultima_verificacao_ok": "2026-11-28T11:34:25-03:00",
+  "ultima_verificacao_ok": "2026-12-13T10:24:36-03:00",
   "area": "Legislação penal especial",
   "apelidos": "violência doméstica mulher"
  },
@@ -72,22 +72,22 @@
   "area": "Constituição",
   "apelidos": "constituição cf 88 carta magna adct",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:31:53-03:00",
+  "ultima_tentativa": "2026-12-13T10:18:11-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 1471.8,
+   "tamanho_pagina_kb": 1507.4,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
-   "artigos_com_numero_repetido": 129,
+   "artigos_com_numero_repetido": 131,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-10-17",
-  "n_artigos": 414,
-  "hash": "74e99e9cae04e7ef8a5d428a2f3c2628f7bfeb30a960283ade5e04fa0543d885",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (414 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:31:53-03:00",
-  "ultima_alteracao": "2026-10-17T09:36:38-03:00"
+  "versao": "2026-12-13",
+  "n_artigos": 418,
+  "hash": "f108bd7fce674cd16edd5936a43f1de3ce7c94f7887e3ad3f5f9e07e2804ddff",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "14 alterado(s), 4 incluído(s), 0 removido(s): Art. 5, Art. 15, Art. 22, Art. 23, Art. 24, Art. 40, Art. 49, Art. 84, Art. 103-B, Art. 130-A, Art. 143, Art. 144, Art. 76#2, Art. 138#2, Art. 144-A …",
+  "ultima_verificacao_ok": "2026-12-13T10:18:11-03:00",
+  "ultima_alteracao": "2026-12-13T10:18:11-03:00"
  },
  "cpp": {
   "nome": "Código de Processo Penal",
@@ -95,7 +95,7 @@
   "area": "Códigos",
   "apelidos": "cpp processo penal",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:33:48-03:00",
+  "ultima_tentativa": "2026-12-13T10:23:03-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 887.3,
@@ -117,7 +117,7 @@
   "hash": "76fb51fcbde62b3bed4882231dfa3ef654df782d27c05e9ebdd21fe2688129eb",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (846 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:33:48-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:23:03-03:00"
  },
  "lindb": {
   "nome": "Lei de Introdução às Normas do Direito Brasileiro",
@@ -147,10 +147,10 @@
   "area": "Códigos",
   "apelidos": "cc",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:05:28-03:00",
+  "ultima_tentativa": "2026-12-13T10:23:14-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 902.2,
+   "tamanho_pagina_kb": 902.8,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 1076,
@@ -187,12 +187,13 @@
     1029
    ]
   },
-  "versao": "2026-09-29",
+  "versao": "2026-12-13",
   "n_artigos": 2083,
-  "hash": "3aca2ebbc8a65d820fb9780a897fbfef5766c6726c4cc789531ac62f772474e9",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (2083 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:05:28-03:00"
+  "hash": "4677aa12f9af0ec79b6362acba09be9d576bcf667d24c6d0b915df2732b8ad80",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "1 alterado(s), 0 incluído(s), 0 removido(s): Art. 206",
+  "ultima_verificacao_ok": "2026-12-13T10:23:14-03:00",
+  "ultima_alteracao": "2026-12-13T10:23:14-03:00"
  },
  "cpc": {
   "nome": "Código de Processo Civil",
@@ -259,7 +260,7 @@
   "area": "Trânsito e PRF",
   "apelidos": "ctb trânsito",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:55:08-03:00",
+  "ultima_tentativa": "2026-12-13T10:30:37-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 771.8,
@@ -273,7 +274,7 @@
   "hash": "3b88be9dd423a4d37769611994d5f524febd062127964332c5175ad4ed2a4076",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (391 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:55:08-03:00",
+  "ultima_verificacao_ok": "2026-12-13T10:30:37-03:00",
   "ultima_alteracao": "2026-11-10T12:11:06-03:00"
  },
  "cdc": {
@@ -304,7 +305,7 @@
   "area": "Códigos",
   "apelidos": "clt trabalho",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:05:42-03:00",
+  "ultima_tentativa": "2026-12-13T10:23:30-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 1496.4,
@@ -329,10 +330,10 @@
   },
   "versao": "2026-09-29",
   "n_artigos": 1015,
-  "hash": "d981ce376da28cb05e911c95798af640232ad5cbc008cfcf09ac9b8c03efbb24",
+  "hash": "f424e9a9c1696dee4244f08bc25f04e7939b8db0d571446659b0c8a1ad5004d8",
   "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (1015 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:05:42-03:00"
+  "mensagem": "Sem alterações no texto da lei (1015 artigos conferidos; o Planalto só atualizou notas de referência).",
+  "ultima_verificacao_ok": "2026-12-13T10:23:30-03:00"
  },
  "cpm": {
   "nome": "Código Penal Militar",
@@ -362,7 +363,7 @@
   "area": "Penal e processo penal militar",
   "apelidos": "cppm militar",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:12:02-03:00",
+  "ultima_tentativa": "2026-12-13T10:31:52-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del1002compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 702.0,
@@ -380,7 +381,7 @@
   "hash": "47667f6f2b1d71faeceb7d934de9069e470e154d14e9c61d4712cb48153f69e6",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (716 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:12:02-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:31:52-03:00"
  },
  "codigo-eleitoral": {
   "nome": "Código Eleitoral",
@@ -410,21 +411,22 @@
   "area": "Legislação penal especial",
   "apelidos": "tóxicos entorpecentes tráfico",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:34:40-03:00",
+  "ultima_tentativa": "2026-12-13T10:25:03-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 253.0,
+   "tamanho_pagina_kb": 257.6,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
-   "artigos_com_numero_repetido": 1,
+   "artigos_com_numero_repetido": 2,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-09-29",
-  "n_artigos": 100,
-  "hash": "ee05453788813325cef9ae2d53bf323a075297dac99102b6098f545410bc9d04",
-  "status": "ERRO_VERIFICACAO",
-  "mensagem": "Não foi possível acessar a fonte: ('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",
-  "ultima_verificacao_ok": "2026-11-10T12:06:23-03:00"
+  "versao": "2026-12-13",
+  "n_artigos": 101,
+  "hash": "f5b64d8b96ef1d5fcdb95148c1b64daf3f7d8818f2bc5a2a20306f5fbeb61b40",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "2 alterado(s), 1 incluído(s), 0 removido(s): Art. 63, Art. 63-C, Art. 64#2",
+  "ultima_verificacao_ok": "2026-12-13T10:25:03-03:00",
+  "ultima_alteracao": "2026-12-13T10:25:03-03:00"
  },
  "hediondos": {
   "nome": "Lei dos Crimes Hediondos",
@@ -432,7 +434,7 @@
   "area": "Legislação penal especial",
   "apelidos": "hediondo",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:36:34-03:00",
+  "ultima_tentativa": "2026-12-13T10:25:18-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 34.0,
@@ -477,7 +479,7 @@
   "hash": "4022a5fae5c12efa851c878829b13593b9be1eaa85123b54809cfb30d208eded",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (19 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:36:34-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:25:18-03:00"
  },
  "abuso-autoridade": {
   "nome": "Lei de Abuso de Autoridade",
@@ -485,7 +487,7 @@
   "area": "Legislação penal especial",
   "apelidos": "abuso",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:37:26-03:00",
+  "ultima_tentativa": "2026-12-13T10:25:31-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 74.3,
@@ -499,7 +501,7 @@
   "hash": "c578d98adce7f3cd45f379b358e117217ed14ac8f775cdcf313abefad01245a5",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (48 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:37:26-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:25:31-03:00"
  },
  "desarmamento": {
   "nome": "Estatuto do Desarmamento",
@@ -507,7 +509,7 @@
   "area": "Legislação penal especial",
   "apelidos": "armas arma de fogo porte posse",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:38:11-03:00",
+  "ultima_tentativa": "2026-12-13T10:25:43-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 105.4,
@@ -521,7 +523,7 @@
   "hash": "89959a0c1d54d6584052a1ad3c1ce2fd42b796c718bbefe61199366c33297f75",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (41 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:38:11-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:25:43-03:00"
  },
  "tortura": {
   "nome": "Lei de Tortura",
@@ -529,7 +531,7 @@
   "area": "Legislação penal especial",
   "apelidos": "tortura",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:39:29-03:00",
+  "ultima_tentativa": "2026-12-13T10:25:57-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 9.1,
@@ -543,7 +545,7 @@
   "hash": "342e2639a29206776b871f53e532c2f1468e7d9fa9d944365c98cd3a23f3d7e6",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (4 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:39:29-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:25:57-03:00"
  },
  "organizacoes-criminosas": {
   "nome": "Lei das Organizações Criminosas",
@@ -551,7 +553,7 @@
   "area": "Legislação penal especial",
   "apelidos": "orcrim colaboração premiada infiltração",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:41:14-03:00",
+  "ultima_tentativa": "2026-12-13T10:26:12-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 89.7,
@@ -596,7 +598,7 @@
   "hash": "3f291866f5fe74498be59a9acfca7891e76a8eb7456f68edd0a61987769484eb",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (37 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:41:14-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:26:12-03:00"
  },
  "lavagem": {
   "nome": "Lei de Lavagem de Dinheiro",
@@ -604,7 +606,7 @@
   "area": "Crimes econômicos e financeiros",
   "apelidos": "lavagem capitais",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:09:31-03:00",
+  "ultima_tentativa": "2026-12-13T10:28:46-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9613compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 81.2,
@@ -618,7 +620,7 @@
   "hash": "5d69e447b5f2cce4da51a8e38e1b30163b9ac04f2bac987eebbefbb4bbe7bfa1",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (29 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:09:31-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:28:46-03:00"
  },
  "crimes-ambientais": {
   "nome": "Lei de Crimes Ambientais",
@@ -626,7 +628,7 @@
   "area": "Legislação penal especial",
   "apelidos": "meio ambiente",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:44:18-03:00",
+  "ultima_tentativa": "2026-12-13T10:26:58-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 117.2,
@@ -640,7 +642,7 @@
   "hash": "05ea24e37c21e68b6db8f3424d29be2a36d075cfd739df2997e8ec2794371ce2",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (87 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:44:18-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:26:58-03:00"
  },
  "racismo": {
   "nome": "Lei dos Crimes de Racismo",
@@ -648,7 +650,7 @@
   "area": "Legislação penal especial",
   "apelidos": "preconceito raça cor injúria racial",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:42:00-03:00",
+  "ultima_tentativa": "2026-12-13T10:26:31-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 21.9,
@@ -662,7 +664,7 @@
   "hash": "afaf1c1f29ff2b02de3554157c6a1621efa48abde9f98b1521727d3bea82b274",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (27 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:42:00-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:26:31-03:00"
  },
  "juizados": {
   "nome": "Lei dos Juizados Especiais Cíveis e Criminais",
@@ -670,7 +672,7 @@
   "area": "Processo penal e investigação",
   "apelidos": "jecrim transação penal sursis processual",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:47:34-03:00",
+  "ultima_tentativa": "2026-12-13T10:27:35-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 87.1,
@@ -684,7 +686,7 @@
   "hash": "c6489c2238d6c7c49c1b16c3f4e11a2a33705afb297df92d9d49116565d49f5c",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (99 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:47:34-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:27:35-03:00"
  },
  "interceptacao": {
   "nome": "Lei de Interceptação Telefônica",
@@ -736,7 +738,7 @@
   "area": "Processo penal e investigação",
   "apelidos": "temporária",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:48:34-03:00",
+  "ultima_tentativa": "2026-12-13T10:27:55-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l7960.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 14.0,
@@ -750,7 +752,7 @@
   "hash": "f12c5414107553854866ab656f975619223546235345d59645635d3f53eb9303",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (7 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:48:34-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:27:55-03:00"
  },
  "identificacao-criminal": {
   "nome": "Lei de Identificação Criminal",
@@ -868,7 +870,7 @@
   "area": "Legislação penal especial",
   "apelidos": "genocídio",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:07:52-03:00",
+  "ultima_tentativa": "2026-12-13T10:26:42-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l2889.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 8.5,
@@ -882,7 +884,7 @@
   "hash": "b8b19a5a9f0e8a14c0bbd6234884ba68f1ba4a18c119b581a0811e650dcfb7a1",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (7 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:07:52-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:26:42-03:00"
  },
  "henry-borel": {
   "nome": "Lei Henry Borel",
@@ -890,7 +892,7 @@
   "area": "Grupos vulneráveis",
   "apelidos": "violência doméstica criança adolescente",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:54:09-03:00",
+  "ultima_tentativa": "2026-12-13T10:29:35-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14344.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 92.8,
@@ -904,7 +906,7 @@
   "hash": "d95fff5b06f3458b12c1b53b0d638e0ef5e766cdd02a0ce271adabd185b0db2c",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (34 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-28T11:54:09-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:29:35-03:00"
  },
  "escuta-protegida": {
   "nome": "Escuta Protegida de Crianças e Adolescentes",
@@ -912,7 +914,7 @@
   "area": "Processo penal e investigação",
   "apelidos": "depoimento especial",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:09:18-03:00",
+  "ultima_tentativa": "2026-12-13T10:28:33-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13431.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 51.9,
@@ -926,7 +928,7 @@
   "hash": "e334744960826e966fa01f68a29c133b4f79e67b98d7056f992891fc5f67f8de",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (29 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:09:18-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:28:33-03:00"
  },
  "crimes-responsabilidade": {
   "nome": "Lei dos Crimes de Responsabilidade",
@@ -956,7 +958,7 @@
   "area": "Processo penal e investigação",
   "apelidos": "delegado",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:50:37-03:00",
+  "ultima_tentativa": "2026-12-13T10:28:07-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12830.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 7.4,
@@ -968,9 +970,9 @@
   "versao": "2026-09-29",
   "n_artigos": 4,
   "hash": "9c437efbc9ea4ef0de7757477855c103f416241fc2399e7b731d09d318039cb1",
-  "status": "ERRO_VERIFICACAO",
-  "mensagem": "Não foi possível acessar a fonte: ('Connection aborted.', ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None))",
-  "ultima_verificacao_ok": "2026-11-10T12:08:52-03:00"
+  "status": "ATUALIZADA",
+  "mensagem": "Sem alterações (4 artigos conferidos no texto completo).",
+  "ultima_verificacao_ok": "2026-12-13T10:28:07-03:00"
  },
  "trafico-pessoas": {
   "nome": "Lei do Tráfico de Pessoas",
@@ -1097,7 +1099,7 @@
   "area": "Processo penal e investigação",
   "apelidos": "colegiado",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:09:06-03:00",
+  "ultima_tentativa": "2026-12-13T10:28:20-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12694.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 35.1,
@@ -1111,7 +1113,7 @@
   "hash": "cc7cd2d475582c9af00cacdacf21a47ed6067029e8d89f66b2ab92cf167eb9c9",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (12 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:09:06-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:28:20-03:00"
  },
  "presidios-federais": {
   "nome": "Presídios Federais de Segurança Máxima",
@@ -1141,21 +1143,22 @@
   "area": "Carreiras policiais e segurança pública",
   "apelidos": "força nacional",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:11:49-03:00",
+  "ultima_tentativa": "2026-12-13T10:31:35-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11473compilado.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 61.5,
+   "tamanho_pagina_kb": 52.4,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 0,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-09-29",
+  "versao": "2026-12-13",
   "n_artigos": 11,
-  "hash": "37f72e53276d1e3dcc98b0bb46839d2e28ed3cb305d266e65555c83b8d10c8a9",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (11 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:11:49-03:00"
+  "hash": "790e18909fd743ab5fc6181cbf1a17c2294ef687ad72884896777d67a9ea8670",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "3 alterado(s), 0 incluído(s), 0 removido(s): Art. 2, Art. 4, Art. 5",
+  "ultima_verificacao_ok": "2026-12-13T10:31:35-03:00",
+  "ultima_alteracao": "2026-12-13T10:31:35-03:00"
  },
  "atribuicoes-pf": {
   "nome": "Atribuições da Polícia Federal (crimes interestaduais e internacionais)",
@@ -1207,7 +1210,7 @@
   "area": "Carreiras policiais e segurança pública",
   "apelidos": "polícia federal carreira",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:11:38-03:00",
+  "ultima_tentativa": "2026-12-13T10:31:16-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9266.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 31.7,
@@ -1223,7 +1226,7 @@
   "hash": "7b2561a6b7d645691d0e2778f28bc8149c0b05d735efd964ee4593942c6d62c6",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (21 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:11:38-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:31:16-03:00"
  },
  "disque-denuncia": {
   "nome": "Disque-Denúncia e Recompensa por Informações",
@@ -1253,7 +1256,7 @@
   "area": "Legislação penal especial",
   "apelidos": "órgãos transplante",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:08:13-03:00",
+  "ultima_tentativa": "2026-12-13T10:27:17-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9434compilado.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 34.6,
@@ -1267,7 +1270,7 @@
   "hash": "fa190196d295fb57fc973c289d5f6b67c50e1f24510ec51137f06865a67455e2",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (29 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:08:13-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:27:17-03:00"
  },
  "ordem-economica": {
   "nome": "Crimes contra a Ordem Econômica",
@@ -1407,7 +1410,7 @@
   "area": "Leis alteradoras",
   "apelidos": "stalking perseguição",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:12:13-03:00",
+  "ultima_tentativa": "2026-12-13T10:32:27-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14132.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 14.0,
@@ -1452,7 +1455,7 @@
   "hash": "d1057bb0e5ef271592b5390c51e9beaf04ddbe9e6e7c40368620b85ec3a09200",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (5 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:12:13-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:32:27-03:00"
  },
  "fraudes-eletronicas": {
   "nome": "Lei das Fraudes Eletrônicas",
@@ -1460,7 +1463,7 @@
   "area": "Crimes cibernéticos",
   "apelidos": "fraude eletrônica estelionato",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:09:42-03:00",
+  "ultima_tentativa": "2026-12-13T10:29:00-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14155.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 20.4,
@@ -1474,7 +1477,7 @@
   "hash": "edd673bac12e543bccce0b0f3a897c8afc16ad8c91be76d8cf81af65519333b8",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (3 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:09:42-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:29:00-03:00"
  },
  "mariana-ferrer": {
   "nome": "Lei Mariana Ferrer",
@@ -1670,10 +1673,10 @@
   "area": "Grupos vulneráveis",
   "apelidos": "eca criança adolescente ato infracional",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-28T11:53:19-03:00",
+  "ultima_tentativa": "2026-12-13T10:29:14-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 522.0,
+   "tamanho_pagina_kb": 522.6,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 5,
@@ -1682,9 +1685,9 @@
   "versao": "2026-11-28",
   "n_artigos": 334,
   "hash": "a7353e7ea9304ee71b640ae8ce7a057c153572e4ee27c6304723b0673b788283",
-  "status": "ALTERACAO_DETECTADA",
-  "mensagem": "3 alterado(s), 0 incluído(s), 0 removido(s): Art. 54, Art. 56, Art. 57",
-  "ultima_verificacao_ok": "2026-11-28T11:53:19-03:00",
+  "status": "ATUALIZADA",
+  "mensagem": "Sem alterações (334 artigos conferidos no texto completo).",
+  "ultima_verificacao_ok": "2026-12-13T10:29:14-03:00",
   "ultima_alteracao": "2026-11-28T11:53:19-03:00"
  },
  "pessoa-idosa": {
@@ -1759,7 +1762,7 @@
   "area": "Direitos humanos e tratados",
   "apelidos": "estrangeiro migrante",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:10:54-03:00",
+  "ultima_tentativa": "2026-12-13T10:30:16-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 473.3,
@@ -1804,7 +1807,7 @@
   "hash": "9067da67fce8a37e0513cc0e208e5f815286b4a33f868bce7756099a932f74a6",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (126 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:10:54-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:30:16-03:00"
  },
  "lei-8112": {
   "nome": "Regime Jurídico dos Servidores Públicos Federais",
@@ -1909,7 +1912,7 @@
   "area": "Administrativo",
   "apelidos": "improbidade",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:12:34-03:00",
+  "ultima_tentativa": "2026-12-13T10:32:51-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 169.9,
@@ -1923,7 +1926,7 @@
   "hash": "c547e6d48d40d922da100083bc0402d796e5a5809e86fc3efaec787a7b33ced0",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (35 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:12:34-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:32:51-03:00"
  },
  "acesso-informacao": {
   "nome": "Lei de Acesso à Informação",
@@ -1997,21 +2000,22 @@
   "area": "Administrativo",
   "apelidos": "lrf",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:12:47-03:00",
+  "ultima_tentativa": "2026-12-13T10:33:05-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 248.9,
+   "tamanho_pagina_kb": 249.1,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 0,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-09-29",
+  "versao": "2026-12-13",
   "n_artigos": 83,
-  "hash": "942ca5bc9abd366cafea8ee95187490a15550dcbf7d926d7ace1af12c178f78c",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (83 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:12:47-03:00"
+  "hash": "26897e938189af68339fbc1f9983d195bbc9aaab272dd979d45ce3c449b9888f",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "1 alterado(s), 0 incluído(s), 0 removido(s): Art. 17",
+  "ultima_verificacao_ok": "2026-12-13T10:33:05-03:00",
+  "ultima_alteracao": "2026-12-13T10:33:05-03:00"
  },
  "concessoes": {
   "nome": "Lei de Concessões e Permissões",
@@ -2085,7 +2089,7 @@
   "area": "Administrativo",
   "apelidos": "usuário ouvidoria",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:13:03-03:00",
+  "ultima_tentativa": "2026-12-13T10:33:34-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 68.3,
@@ -2099,7 +2103,7 @@
   "hash": "9acd72cdeff3abc4907b0c47365f4bd108c034ccfb016fd7b66d802439f4f427",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (26 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:13:03-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:33:34-03:00"
  },
  "mandado-seguranca": {
   "nome": "Lei do Mandado de Segurança",
@@ -2173,10 +2177,10 @@
   "area": "Administrativo",
   "apelidos": "habeas data",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:13:15-03:00",
+  "ultima_tentativa": "2026-12-13T10:33:54-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 16.9,
+   "tamanho_pagina_kb": 15.4,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 0,
@@ -2187,7 +2191,7 @@
   "hash": "04cc7536468a9ba974197447d55bc94076816e2664f341dd5a62bc0de280c165",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (23 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:13:15-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:33:54-03:00"
  },
  "adi-adc": {
   "nome": "Lei da ADI e da ADC",
@@ -2261,21 +2265,22 @@
   "area": "Saúde pública",
   "apelidos": "sus 8080",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:13:28-03:00",
+  "ultima_tentativa": "2026-12-13T10:34:09-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 161.1,
+   "tamanho_pagina_kb": 162.0,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 1,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-09-29",
+  "versao": "2026-12-13",
   "n_artigos": 90,
-  "hash": "11f437502b263ff3d5092c63e89259783cba8b2bb1acad97820f3633bf94485a",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (90 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:13:28-03:00"
+  "hash": "dd6768dd4ef3ffc70e5e5683e2a436514bef0693ad303bcebbc556abcf6e822d",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "1 alterado(s), 0 incluído(s), 0 removido(s): Art. 5",
+  "ultima_verificacao_ok": "2026-12-13T10:34:09-03:00",
+  "ultima_alteracao": "2026-12-13T10:34:09-03:00"
  },
  "lei-8142": {
   "nome": "Participação da Comunidade na Gestão do SUS",
@@ -2349,10 +2354,10 @@
   "area": "Saúde pública",
   "apelidos": "financiamento",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:13:44-03:00",
+  "ultima_tentativa": "2026-12-13T10:34:21-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm",
   "diagnostico": {
-   "tamanho_pagina_kb": 83.9,
+   "tamanho_pagina_kb": 82.4,
    "fonte_envia_etag": true,
    "fonte_envia_last_modified": true,
    "artigos_com_numero_repetido": 0,
@@ -2363,7 +2368,7 @@
   "hash": "db99e6562f3820720adc0b73af211a68987e5ff1fb76ca1bfad0f9381f6ebbcd",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (48 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:13:44-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:34:21-03:00"
  },
  "anvisa": {
   "nome": "Sistema Nacional de Vigilância Sanitária (Anvisa)",
@@ -2504,7 +2509,7 @@
   "area": "Grupos vulneráveis",
   "apelidos": "bullying cyberbullying intimidação sistemática escolas hediondos",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:10:21-03:00",
+  "ultima_tentativa": "2026-12-13T10:29:46-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14811.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 33.1,
@@ -2549,7 +2554,7 @@
   "hash": "a6561c81619963c3c42ad0253d25620dff1bfb9af3bf9d6558611db58954a723",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (11 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:10:21-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:29:46-03:00"
  },
  "pacto-san-jose": {
   "nome": "Pacto de San José da Costa Rica (Convenção Americana sobre Direitos Humanos)",
@@ -2579,7 +2584,7 @@
   "area": "Direitos humanos e tratados",
   "apelidos": "pidcp pacto civis políticos onu",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:10:30-03:00",
+  "ultima_tentativa": "2026-12-13T10:29:57-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 93.5,
@@ -2588,12 +2593,13 @@
    "artigos_com_numero_repetido": 2,
    "artigos_ausentes_na_sequencia": []
   },
-  "versao": "2026-10-02",
+  "versao": "2026-12-13",
   "n_artigos": 55,
-  "hash": "ddac3d00a02e7f2d2b8e9da7963258df6c92ad4aa88333551b3baf06e7144436",
-  "status": "ATUALIZADA",
-  "mensagem": "Sem alterações (55 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:10:30-03:00"
+  "hash": "c53726476ef37a7feecfdd95ecac14b51b080bfec6b2d0625bb90f33679ad47f",
+  "status": "ALTERACAO_DETECTADA",
+  "mensagem": "2 alterado(s), 0 incluído(s), 0 removido(s): Art. 28, Art. 39",
+  "ultima_verificacao_ok": "2026-12-13T10:29:57-03:00",
+  "ultima_alteracao": "2026-12-13T10:29:57-03:00"
  },
  "convencao-tortura-onu": {
   "nome": "Convenção contra a Tortura (ONU)",
@@ -2733,7 +2739,7 @@
   "area": "Trânsito e PRF",
   "apelidos": "prf competências rodovias federais",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:11:23-03:00",
+  "ultima_tentativa": "2026-12-13T10:30:59-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/decreto/1995/d1655.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 10.1,
@@ -2747,7 +2753,7 @@
   "hash": "ebf9ed434a1c4fcc3e5d3406f91bde51d91c4d16b43393caef250c4ca749d802",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (1 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:11:23-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:30:59-03:00"
  },
  "policia-penal-federal": {
   "nome": "Polícia Penal Federal (Lei 14.875)",
@@ -2777,7 +2783,7 @@
   "area": "Leis alteradoras",
   "apelidos": "estupro estupro de vulnerável dignidade sexual",
   "fonte": "Planalto — texto compilado",
-  "ultima_tentativa": "2026-11-10T12:12:21-03:00",
+  "ultima_tentativa": "2026-12-13T10:32:38-03:00",
   "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12015.htm",
   "diagnostico": {
    "tamanho_pagina_kb": 38.0,
@@ -2822,6 +2828,6 @@
   "hash": "8a333f6a174003203e2f5106a6eb1ddf6d957a70af0b91bbf6f3f64e4672cd2b",
   "status": "ATUALIZADA",
   "mensagem": "Sem alterações (20 artigos conferidos no texto completo).",
-  "ultima_verificacao_ok": "2026-11-10T12:12:21-03:00"
+  "ultima_verificacao_ok": "2026-12-13T10:32:38-03:00"
  }
 }

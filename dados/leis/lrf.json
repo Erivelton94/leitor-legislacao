@@ -3,10 +3,10 @@
  "nome": "Lei de Responsabilidade Fiscal",
  "numero": "Lei Complementar nº 101/2000",
  "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
- "versao": "2026-09-29",
- "hash": "942ca5bc9abd366cafea8ee95187490a15550dcbf7d926d7ace1af12c178f78c",
- "etag": "\"3dd72-65a0f6764a015\"",
- "last_modified": "Thu, 27 Aug 2026 23:07:45 GMT",
+ "versao": "2026-12-13",
+ "hash": "26897e938189af68339fbc1f9983d195bbc9aaab272dd979d45ce3c449b9888f",
+ "etag": "\"3de70-6610859ebe7a8\"",
+ "last_modified": "Tue, 24 Nov 2026 16:39:16 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "LEI COMPLEMENTAR Nº 101, DE 4 DE MAIO DE 2000",
@@ -16,7 +16,7 @@
   "CAPÍTULO I",
   "DISPOSIÇÕES PRELIMINARES"
  ],
- "ultimo_download_completo": "2026-11-10T12:12:47-03:00",
+ "ultimo_download_completo": "2026-12-13T10:33:05-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1o Esta Lei Complementar estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal, com amparo no Capítulo II do Título VI da Constituição.\n§ 1o A responsabilidade na gestão fiscal pressupõe a ação planejada e transparente, em que se previnem riscos e corrigem desvios capazes de afetar o equilíbrio das contas públicas, mediante o cumprimento de metas de resultados entre receitas e despesas e a obediência a limites e condições no que tange a renúncia de receita, geração de despesas com pessoal, da seguridade social e outras, dívidas consolidada e mobiliária, operações de crédito, inclusive por antecipação de receita, concessão de garantia e inscrição em Restos a Pagar.\n§ 2o As disposições desta Lei Complementar obrigam a União, os Estados, o Distrito Federal e os Municípios.\n§ 3o Nas referências:\nI - à União, aos Estados, ao Distrito Federal e aos Municípios, estão compreendidos:\na) o Poder Executivo, o Poder Legislativo, neste abrangidos os Tribunais de Contas, o Poder Judiciário e o Ministério Público;\nb) as respectivas administrações diretas, fundos, autarquias, fundações e empresas estatais dependentes;\nII - a Estados entende-se considerado o Distrito Federal;\nIII - a Tribunais de Contas estão incluídos: Tribunal de Contas da União, Tribunal de Contas do Estado e, quando houver, Tribunal de Contas dos Municípios e Tribunal de Contas do Município.",
@@ -104,8 +104,8 @@
    "ordem": 16
   },
   "17": {
-   "texto": "Art. 17. Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a dois exercícios. (Vide ADI 6357)\n§ 1o Os atos que criarem ou aumentarem despesa de que trata o caput deverão ser instruídos com a estimativa prevista no inciso I do art. 16 e demonstrar a origem dos recursos para seu custeio. (Vide Lei Complementar nº 176, de 2020)\n§ 2o Para efeito do atendimento do § 1o, o ato será acompanhado de comprovação de que a despesa criada ou aumentada não afetará as metas de resultados fiscais previstas no anexo referido no § 1o do art. 4o, devendo seus efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa. (Vide Lei Complementar nº 176, de 2020)\n§ 3o Para efeito do § 2o, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. (Vide Lei Complementar nº 176, de 2020)\n§ 4o A comprovação referida no § 2o, apresentada pelo proponente, conterá as premissas e metodologia de cálculo utilizadas, sem prejuízo do exame de compatibilidade da despesa com as demais normas do plano plurianual e da lei de diretrizes orçamentárias. (Vide Lei Complementar nº 176, de 2020)\n§ 5o A despesa de que trata este artigo não será executada antes da implementação das medidas referidas no § 2o, as quais integrarão o instrumento que a criar ou aumentar. (Vide Lei Complementar nº 176, de 2020)\n§ 6o O disposto no § 1o não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de remuneração de pessoal de que trata o inciso X do art. 37 da Constituição.\n§ 7o Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado.\nSeção II\nDas Despesas com Pessoal\nSubseção I\nDefinições e Limites",
-   "hash": "14db85fbb55371098bdec84059c7b3bbdfe3587632dd7606ab19220cc9857cf5",
+   "texto": "Art. 17. Considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período superior a dois exercícios. (Vide ADI 6357) (Vide Lei Complementar nº 239, de 2026) Produção de efeitos\n§ 1o Os atos que criarem ou aumentarem despesa de que trata o caput deverão ser instruídos com a estimativa prevista no inciso I do art. 16 e demonstrar a origem dos recursos para seu custeio. (Vide Lei Complementar nº 176, de 2020)\n§ 2o Para efeito do atendimento do § 1o, o ato será acompanhado de comprovação de que a despesa criada ou aumentada não afetará as metas de resultados fiscais previstas no anexo referido no § 1o do art. 4o, devendo seus efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa. (Vide Lei Complementar nº 176, de 2020)\n§ 3o Para efeito do § 2o, considera-se aumento permanente de receita o proveniente da elevação de alíquotas, ampliação da base de cálculo, majoração ou criação de tributo ou contribuição. (Vide Lei Complementar nº 176, de 2020)\n§ 4o A comprovação referida no § 2o, apresentada pelo proponente, conterá as premissas e metodologia de cálculo utilizadas, sem prejuízo do exame de compatibilidade da despesa com as demais normas do plano plurianual e da lei de diretrizes orçamentárias. (Vide Lei Complementar nº 176, de 2020)\n§ 5o A despesa de que trata este artigo não será executada antes da implementação das medidas referidas no § 2o, as quais integrarão o instrumento que a criar ou aumentar. (Vide Lei Complementar nº 176, de 2020)\n§ 6o O disposto no § 1o não se aplica às despesas destinadas ao serviço da dívida nem ao reajustamento de remuneração de pessoal de que trata o inciso X do art. 37 da Constituição.\n§ 7o Considera-se aumento de despesa a prorrogação daquela criada por prazo determinado.\nSeção II\nDas Despesas com Pessoal\nSubseção I\nDefinições e Limites",
+   "hash": "c04ff65e3c09e5a2cbb838763275e894f29f9772fa13339bd15ee7b3f0d5c317",
    "ordem": 17
   },
   "18": {

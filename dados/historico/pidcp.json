@@ -1,0 +1,21 @@
+[
+ {
+  "detectado_em": "2026-12-13T10:29:57-03:00",
+  "versao_anterior": "2026-10-02",
+  "versao_nova": "2026-12-13",
+  "alterados": [
+   {
+    "artigo": "28",
+    "antes": "ARTIGO 28\n1. Constituir-se-á um Comitê de Diretores Humanos (doravante denominado o \"Comitê\" no presente Pacto). O Comitê será composto de dezoito membros e desempenhará as funções descritas adiante.\n2. O Comitê será integrado por nacionais dos Estados Partes do presente Pacto, os quais deverão ser pessoas de elevada reputação moral e reconhecida competência em matéria de direitos humanos, levando-se em consideração a utilidade da participação de algumas pessoas com experiência jurídica.\n3. Os membros do Comitê serão eleitos e exercerão suas funções a título pessoal.",
+    "depois": "ARTIGO 28\n1. Constituir-se-á um Comitê de Direitos Humanos (doravante denominado o \"Comitê\" no presente Pacto). O Comitê será composto de dezoito membros e desempenhará as funções descritas adiante.\n2. O Comitê será integrado por nacionais dos Estados Partes do presente Pacto, os quais deverão ser pessoas de elevada reputação moral e reconhecida competência em matéria de direitos humanos, levando-se em consideração a utilidade da participação de algumas pessoas com experiência jurídica.\n3. Os membros do Comitê serão eleitos e exercerão suas funções a título pessoal."
+   },
+   {
+    "artigo": "39",
+    "antes": "ARTIGO 39\n1. O Comitê elegerá sua mesa para um período de dois anos. Os membros da mesa poderão ser reeleitos.\n2. O próprio Comitê estabelecerá suas regras de procedimento; estas, contudo, deverão conter, entre outras, as seguintes disposições:\na) O quorum será de doze membros;\nb) As decisões do Comitê serão tomadas por maioria de votos dos membros presentes.",
+    "depois": "ARTIGO 39\n1. O Comitê elegerá sua mesa para um período de dois anos. Os membros da mesa poderão ser reeleitos.\n2. O próprio Comitê estabelecerá suas regras de procedimento; estas, contudo, deverão conter, entre outras, as seguintes disposições:\na) O quorum será de doze membros;\nb) As decisões do Comitê serão tomadas por maioria de votos do membros presentes."
+   }
+  ],
+  "incluidos": [],
+  "removidos": []
+ }
+]

@@ -3,10 +3,10 @@
  "nome": "Lei Orgânica da Saúde",
  "numero": "Lei nº 8.080/1990",
  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm",
- "versao": "2026-09-29",
- "hash": "11f437502b263ff3d5092c63e89259783cba8b2bb1acad97820f3633bf94485a",
- "etag": "\"27e6a-6571bdade5800\"",
- "last_modified": "Tue, 21 Jul 2026 09:43:28 GMT",
+ "versao": "2026-12-13",
+ "hash": "dd6768dd4ef3ffc70e5e5683e2a436514bef0693ad303bcebbc556abcf6e822d",
+ "etag": "\"28213-662090ab4976b\"",
+ "last_modified": "Mon, 07 Dec 2026 10:53:54 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "LEI Nº 8.080, DE 19 DE SETEMBRO DE 1990.",
@@ -15,11 +15,12 @@
   "Vide Lei 14.758, de 2023 Vigência",
   "Vide Lei nº 14.977, de 2024 Vigência",
   "Vide Lei nº 15.390, de 2026) Vigência",
+  "Vide Lei nº 15.573, de 2026 Vigência",
   "Dispõe sobre as condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços correspondentes e dá outras providências.",
   "O PRESIDENTE DA REPÚBLICA, faço saber que o Congresso Nacional decreta e eu sanciono a seguinte lei:",
   "DISPOSIÇÃO PRELIMINAR"
  ],
- "ultimo_download_completo": "2026-11-10T12:13:28-03:00",
+ "ultimo_download_completo": "2026-12-13T10:34:09-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1º Esta lei regula, em todo o território nacional, as ações e serviços de saúde, executados isolada ou conjuntamente, em caráter permanente ou eventual, por pessoas naturais ou jurídicas de direito Público ou privado.\nTÍTULO I\nDAS DISPOSIÇÕES GERAIS",
@@ -42,8 +43,8 @@
    "ordem": 3
   },
   "5": {
-   "texto": "Art. 5º São objetivos do Sistema Único de Saúde SUS:\nI - a identificação e divulgação dos fatores condicionantes e determinantes da saúde;\nII - a formulação de política de saúde destinada a promover, nos campos econômico e social, a observância do disposto no § 1º do art. 2º desta lei;\nIII - a assistência às pessoas por intermédio de ações de promoção, proteção e recuperação da saúde, com a realização integrada das ações assistenciais e das atividades preventivas.",
-   "hash": "ea9309e39743c398ca88d0f8433029a5eac3261ee7d2d052487cf4a58e5f4417",
+   "texto": "Art. 5º São objetivos do Sistema Único de Saúde SUS:\nI - a identificação e divulgação dos fatores condicionantes e determinantes da saúde;\nII - a formulação de política de saúde destinada a promover, nos campos econômico e social, a observância do disposto no § 1º do art. 2º desta lei;\nIII – a assistência às pessoas por intermédio de ações de promoção, proteção e recuperação da saúde, com a realização integrada das ações assistenciais e das atividades preventivas e com o estímulo ao autocuidado responsável. (Redação dada pela Lei nº 15.571, de 2026)",
+   "hash": "61bebbabfc12b2a643c3c8ae2cbf27fc801351b0537a5985852b01d75399646d",
    "ordem": 4
   },
   "6": {

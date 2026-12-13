@@ -4,9 +4,9 @@
  "numero": "Decreto-Lei nº 5.452/1943",
  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
  "versao": "2026-09-29",
- "hash": "d981ce376da28cb05e911c95798af640232ad5cbc008cfcf09ac9b8c03efbb24",
- "etag": "\"175baf-65d6aaddb6666\"",
- "last_modified": "Fri, 09 Oct 2026 16:17:05 GMT",
+ "hash": "f424e9a9c1696dee4244f08bc25f04e7939b8db0d571446659b0c8a1ad5004d8",
+ "etag": "\"175b5b-6623765886ac8\"",
+ "last_modified": "Wed, 09 Dec 2026 18:12:06 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "DECRETO-LEI Nº 5.452, DE 1º DE MAIO DE 1943",
@@ -20,7 +20,7 @@
   "O PRESIDENTE DA REPÚBLICA, usando da atribuição que lhe confere o art. 180 da Constituição,",
   "DECRETA:"
  ],
- "ultimo_download_completo": "2026-11-10T12:05:42-03:00",
+ "ultimo_download_completo": "2026-12-13T10:23:30-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1º Fica aprovada a Consolidação das Leis do Trabalho, que a este decreto-lei acompanha, com as alterações por ela introduzidas na legislação vigente.\nParágrafo único. Continuam em vigor as disposições legais transitórias ou de emergência, bem como as que não tenham aplicação em todo o território nacional.",
@@ -4573,8 +4573,8 @@
    "ordem": 909
   },
   "840": {
-   "texto": "Art. 840 - A reclamação poderá ser escrita ou verbal.\n§ 1o Sendo escrita, a reclamação deverá conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos de que resulte o dissídio, o pedido, que deverá ser certo, determinado e com indicação de seu valor, a data e a assinatura do reclamante ou de seu representante. (Redação dada pela Lei nº 13.467, de 2017)\n§ 2o Se verbal, a reclamação será reduzida a termo, em duas vias datadas e assinadas pelo escrivão ou secretário, observado, no que couber, o disposto no § 1o deste artigo. (Redação dada pela Lei nº 13.467, de 2017)\n§ 3o Os pedidos que não atendam ao disposto no § 1o deste artigo serão julgados extintos sem resolução do mérito. (Incluído pela Lei nº 13.467, de 2017)",
-   "hash": "69806cd5e3a71f8052c48d042e4a631112fa0a17e342c2969679f07aabf37c10",
+   "texto": "Art. 840 - A reclamação poderá ser escrita ou verbal.\n§ 1o Sendo escrita, a reclamação deverá conter a designação do juízo, a qualificação das partes, a breve exposição dos fatos de que resulte o dissídio, o pedido, que deverá ser certo, determinado e com indicação de seu valor, a data e a assinatura do reclamante ou de seu representante. (Redação dada pela Lei nº 13.467, de 2017) (Vide ADI 6002)\n§ 2o Se verbal, a reclamação será reduzida a termo, em duas vias datadas e assinadas pelo escrivão ou secretário, observado, no que couber, o disposto no § 1o deste artigo. (Redação dada pela Lei nº 13.467, de 2017)\n§ 3o Os pedidos que não atendam ao disposto no § 1o deste artigo serão julgados extintos sem resolução do mérito. (Incluído pela Lei nº 13.467, de 2017) (Vide ADI 6002)",
+   "hash": "eec99834c521a7cdd51fc0c87628ddf5d05e0bdcd450240203d58423fba8f7d0",
    "ordem": 910
   },
   "841": {

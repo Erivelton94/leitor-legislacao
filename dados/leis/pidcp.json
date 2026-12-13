@@ -3,10 +3,10 @@
  "nome": "Pacto Internacional sobre Direitos Civis e Políticos",
  "numero": "Decreto nº 592/1992",
  "url": "https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm",
- "versao": "2026-10-02",
- "hash": "ddac3d00a02e7f2d2b8e9da7963258df6c92ad4aa88333551b3baf06e7144436",
- "etag": "\"16fba-65028aff8a3e6\"",
- "last_modified": "Thu, 23 Apr 2026 23:05:41 GMT",
+ "versao": "2026-12-13",
+ "hash": "c53726476ef37a7feecfdd95ecac14b51b080bfec6b2d0625bb90f33679ad47f",
+ "etag": "\"16fb8-661a6f10f5b77\"",
+ "last_modified": "Wed, 02 Dec 2026 13:51:37 GMT",
  "versao_leitor": 5,
  "preambulo": [
   "DECRETO No 592, DE 6 DE JULHO DE 1992.",
@@ -18,7 +18,7 @@
   "Considerando que o Pacto ora promulgado entrou em vigor, para o Brasil, em 24 de abril de 1992, na forma de seu artigo 49, parágrafo 2;",
   "DECRETA:"
  ],
- "ultimo_download_completo": "2026-11-10T12:10:30-03:00",
+ "ultimo_download_completo": "2026-12-13T10:29:57-03:00",
  "artigos": {
   "1": {
    "texto": "Art. 1° O Pacto Internacional sobre Direitos Civis e Políticos, apenso por cópia ao presente Decreto, será executado e cumprido tão inteiramente como nele se contém.",
@@ -166,8 +166,8 @@
    "ordem": 28
   },
   "28": {
-   "texto": "ARTIGO 28\n1. Constituir-se-á um Comitê de Diretores Humanos (doravante denominado o \"Comitê\" no presente Pacto). O Comitê será composto de dezoito membros e desempenhará as funções descritas adiante.\n2. O Comitê será integrado por nacionais dos Estados Partes do presente Pacto, os quais deverão ser pessoas de elevada reputação moral e reconhecida competência em matéria de direitos humanos, levando-se em consideração a utilidade da participação de algumas pessoas com experiência jurídica.\n3. Os membros do Comitê serão eleitos e exercerão suas funções a título pessoal.",
-   "hash": "0f6213c9de01b088cb7e441d2683fb681c6f002f83ff42246e4182110c9424f3",
+   "texto": "ARTIGO 28\n1. Constituir-se-á um Comitê de Direitos Humanos (doravante denominado o \"Comitê\" no presente Pacto). O Comitê será composto de dezoito membros e desempenhará as funções descritas adiante.\n2. O Comitê será integrado por nacionais dos Estados Partes do presente Pacto, os quais deverão ser pessoas de elevada reputação moral e reconhecida competência em matéria de direitos humanos, levando-se em consideração a utilidade da participação de algumas pessoas com experiência jurídica.\n3. Os membros do Comitê serão eleitos e exercerão suas funções a título pessoal.",
+   "hash": "c1e8297354989473ecda9ace51fdfef58123a5050c99d6cd23da43f390906b05",
    "ordem": 29
   },
   "29": {
@@ -221,8 +221,8 @@
    "ordem": 39
   },
   "39": {
-   "texto": "ARTIGO 39\n1. O Comitê elegerá sua mesa para um período de dois anos. Os membros da mesa poderão ser reeleitos.\n2. O próprio Comitê estabelecerá suas regras de procedimento; estas, contudo, deverão conter, entre outras, as seguintes disposições:\na) O quorum será de doze membros;\nb) As decisões do Comitê serão tomadas por maioria de votos dos membros presentes.",
-   "hash": "6203f95e14bf2b1398e56037fb3a5e1f4bd4a41b1844c4d85c8669d9fe78c09c",
+   "texto": "ARTIGO 39\n1. O Comitê elegerá sua mesa para um período de dois anos. Os membros da mesa poderão ser reeleitos.\n2. O próprio Comitê estabelecerá suas regras de procedimento; estas, contudo, deverão conter, entre outras, as seguintes disposições:\na) O quorum será de doze membros;\nb) As decisões do Comitê serão tomadas por maioria de votos do membros presentes.",
+   "hash": "7d7205be1a888fbc27e1d9ceae33532f4528c619d554fcc85264231393fa0910",
    "ordem": 40
   },
   "40": {
