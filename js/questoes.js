@@ -390,11 +390,15 @@ function mostrarQuestao(i, mapa = mapaRespostas()) {
       ? `<p class="res-q ok">✓ Você acertou!`
       : `<p class="res-q erro">✗ Você errou. Resposta: <strong>${esc(letraExibida(q, q.gabarito))}</strong>.`) +
       `</p>
-      <div class="acoes-linha"><button class="botao primario" id="ver-resolucao">📖 Ver resolução</button></div>
+      <div class="acoes-linha"><button class="botao primario" id="ver-resolucao">📖 Ver resolução</button>
+        <button class="botao" id="perguntar-ia" title="Abre a IA com a questão já escrita">🤖 Explicar com ${esc(IAS[iaEscolhida()].nome)}</button>
+        <button class="botao" id="trocar-ia" title="Escolher a IA ou só copiar a pergunta">⋯ Outra IA</button></div>
       ${botoesArtigosQ(q)}
       <p class="contagem">Respondida em ${dataHora(r.em)}. Para resolver de novo, use “Redefinir esta lista”.</p>
       ${temResolucao(q) ? `<div class="resolucao-ls">${htmlResolucao(q)}</div>` : ""}`;
     $("#ver-resolucao").onclick = () => mostrarResolucao(q);
+    $("#perguntar-ia").onclick = () => perguntarIA(q, r, iaEscolhida());
+    $("#trocar-ia").onclick = () => painelIA(q, r);
   };
   if (atual) exibirResultado(atual);
 
@@ -450,6 +454,74 @@ function mostrarQuestao(i, mapa = mapaRespostas()) {
     telaCaderno("filtro", "me", "questoes", prox.id); window.scrollTo(0, 0);
   };
   $("#q-colecoes").onclick = () => painelColecoesDaQuestao(q, () => { const b = $("#q-colecoes"); if (b) b.textContent = rotuloBotaoListas(q); });
+}
+
+/* "Explicar com IA": monta a pergunta (enunciado, alternativas, gabarito e o que você marcou),
+   copia para a área de transferência e abre a IA escolhida com o texto já escrito.
+   Não usa chave nem servidor: cada pessoa usa a própria conta da IA. */
+const IAS = {
+  chatgpt: { nome: "ChatGPT", url: t => "https://chatgpt.com/?q=" + encodeURIComponent(t), inicio: "https://chatgpt.com/" },
+  claude: { nome: "Claude", url: t => "https://claude.ai/new?q=" + encodeURIComponent(t), inicio: "https://claude.ai/new" },
+  gemini: { nome: "Gemini", url: null, inicio: "https://gemini.google.com/app" }
+};
+const LIMITE_LINK_IA = 6000; // acima disso o link fica longo demais; abre a IA vazia e você cola
+function iaEscolhida() { const v = lerLS("ia-questoes", "chatgpt"); return IAS[v] ? v : "chatgpt"; }
+function perguntaParaIA(q, r) {
+  const ce = q.tipo === "CE";
+  const vf = ce && q.alternativas?.some(a => /^Verdadeiro$/i.test(a.texto));   // questões de lei seca
+  const rot = letra => vf ? (letra === "C" ? "Verdadeiro" : "Falso") : letraExibida(q, letra);
+  const prova = [q.banca, q.ano, q.cargo, q.orgao || q.instituicao].filter(Boolean).filter((x, k, a) => a.indexOf(x) === k).join(", ");
+  const artigos = (q.refs || []).filter(x => x.lei).map(x => `${rotuloArt(x.art)}${x.disp ? ", " + x.disp : ""} da ${nomeLei(x.lei)}`).join("; ") || q.referencia || "";
+  const assunto = [q.assunto, q.pastaLS, q.assuntoLS, q.subassuntoLS].filter(Boolean).join(" › ");
+  const linhas = [
+    `Estou estudando para concurso e resolvi esta questão${prova ? ` (${prova})` : ""}. Explique de forma detalhada e didática, em português do Brasil:`,
+    vf ? "1. Se a afirmação é verdadeira ou falsa e por quê, comparando com a letra da lei (cite o artigo e o trecho);"
+      : ce ? "1. Se o item está certo ou errado e por quê, citando o artigo da lei ou a fonte;"
+      : "1. Por que a alternativa correta está correta, citando o artigo da lei ou a fonte;",
+    ce ? `2. Qual palavra ou trecho torna a afirmação ${vf ? "verdadeira ou falsa" : "certa ou errada"} (o que a banca trocou, tirou ou acrescentou em relação à lei);`
+      : "2. Por que cada uma das outras alternativas está errada;",
+    "3. Qual é a pegadinha ou o ponto que a banca costuma cobrar sobre esse assunto.",
+    ""
+  ];
+  if (q.materia && !vf) linhas.push(`Matéria: ${q.materia}`);
+  if (assunto) linhas.push(`Assunto: ${assunto}`);
+  if (artigos) linhas.push(`Artigo cobrado: ${artigos}`);
+  linhas.push("", vf ? "Afirmação:" : "Enunciado:", ...q.enunciado, "");
+  if (!ce) { linhas.push("Alternativas:"); q.alternativas.forEach(a => linhas.push(`${a.letra}) ${a.texto}`)); linhas.push(""); }
+  linhas.push(`Gabarito oficial: ${rot(q.gabarito)}`);
+  if (r) linhas.push(r.correta ? `Eu marquei ${rot(r.marcada)} e acertei.`
+    : `Eu marquei ${rot(r.marcada)} e errei. Explique também onde está o meu erro.`);
+  return linhas.join("\n");
+}
+function perguntarIA(q, r, qual) {
+  const ia = IAS[qual] || IAS.chatgpt;
+  const texto = perguntaParaIA(q, r);
+  // copia e abre no mesmo toque (o iPad só deixa abrir outra aba/app a partir do toque)
+  try { navigator.clipboard.writeText(texto).catch(() => {}); } catch {}
+  const link = ia.url ? ia.url(texto) : null;
+  const preenche = link && link.length <= LIMITE_LINK_IA;
+  window.open(preenche ? link : ia.inicio, "_blank", "noopener");
+  mostrarAvisoRapido(preenche ? `Abrindo o ${ia.nome}. A pergunta também foi copiada: se não aparecer escrita, é só colar.`
+    : `Pergunta copiada. No ${ia.nome}, toque no campo de mensagem e cole.`);
+}
+function painelIA(q, r) {
+  const atual = iaEscolhida();
+  abrirPainel(`<h2>🤖 Explicar com IA ${botaoFechar}</h2>
+    <p class="contagem">O app envia a questão, as alternativas, o gabarito e o que você marcou. Você usa a sua própria conta da IA, sem custo para o app. A escolha fica salva para as próximas questões.</p>
+    <div class="acoes" style="flex-direction:column;align-items:stretch">
+      ${Object.entries(IAS).map(([k, ia]) => `<button class="botao ${k === atual ? "primario" : ""}" data-ia="${k}">${k === atual ? "✓ " : ""}${esc(ia.nome)}${ia.url ? "" : " (abre e você cola a pergunta)"}</button>`).join("")}
+      <button class="botao" id="copiar-pergunta-ia">📋 Só copiar a pergunta (para usar em outra IA)</button>
+    </div>`);
+  $$("[data-ia]").forEach(b => b.onclick = () => {
+    gravarLS("ia-questoes", b.dataset.ia);
+    fecharPainel();
+    const btn = $("#perguntar-ia"); if (btn) btn.textContent = `🤖 Explicar com ${IAS[b.dataset.ia].nome}`;
+    perguntarIA(q, r, b.dataset.ia);
+  });
+  $("#copiar-pergunta-ia").onclick = async () => {
+    try { await navigator.clipboard.writeText(perguntaParaIA(q, r)); $("#copiar-pergunta-ia").textContent = "✓ Pergunta copiada"; }
+    catch { $("#copiar-pergunta-ia").textContent = "Não foi possível copiar"; }
+  };
 }
 
 /* resolução comentada: a lista pode trazer marcações simples, que viram negrito, riscado, grifo,

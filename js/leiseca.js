@@ -785,9 +785,13 @@ function mostrarQuestaoLS(lista, i) {
     $$(".vf-btn").forEach(b => { b.disabled = true; b.classList.toggle("certa", b.dataset.vf === q.gabarito); b.classList.toggle("errada", b.dataset.vf === r.marcada && !r.correta); b.classList.toggle("marcada", b.dataset.vf === r.marcada); });
     $("#resultado-ls").innerHTML = `<p class="res-q ${r.correta ? "ok" : "erro"}">${r.correta ? "✓ Você acertou!" : `✗ Você errou. Gabarito: <strong>${q.gabarito === "C" ? "Verdadeiro" : "Falso"}</strong>.`}
         <button class="link" id="ls-de-novo">Responder de novo</button></p>
+      <div class="acoes-linha"><button class="botao" id="perguntar-ia" title="Abre a IA com a questão já escrita">🤖 Explicar com ${esc(IAS[iaEscolhida()].nome)}</button>
+        <button class="botao" id="trocar-ia" title="Escolher a IA ou só copiar a pergunta">⋯ Outra IA</button></div>
       <div class="resolucao-ls"><h3>Resolução</h3>${q.resolucaoFormato === "rica" ? htmlResolucao(q) : textoResolucaoLS(q.resolucao || [])}
         ${refsLink.length ? `<div class="artigos-q"><p class="contagem">Ler o artigo na lei:</p><div class="acoes-linha">${refsLink.map((r, k) => `<button class="botao btn-artigo" data-ref="${k}">📖 ${esc(rotuloRef(r))}</button>`).join("")}</div></div>` : ""}</div>`;
     $("#ls-de-novo").onclick = async () => { await redefinirQuestoes([q.id]); mostrarQuestaoLS(lista, i); };
+    $("#perguntar-ia").onclick = () => perguntarIA(q, r, iaEscolhida());
+    $("#trocar-ia").onclick = () => painelIA(q, r);
     ligarRefs();
   };
   if (typeof mostrarAvisoLeiAlterada === "function") mostrarAvisoLeiAlterada(q, $("#aviso-alt-lei"));
